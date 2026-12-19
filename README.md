@@ -1,0 +1,17 @@
+# Análise de Dados — portfólio
+
+Sou o Yan, analista de dados em Salvador. Trabalho com Power BI, DAX, SQL e Python, e uso este repositório para estudar em público: um projeto por vez, com avanço aos poucos, do jeito que eu faria numa demanda real.
+
+Aqui não tem dado de cliente. Quando o dado é sintético ou público, eu deixo isso escrito no projeto.
+
+## Projetos
+
+| Projeto | O que eu queria responder | Ferramentas |
+|---|---|---|
+| [01 — Vendas de uma lojinha](projetos/01-vendas-lojinha/) | De onde vem o faturamento e se o desconto ajuda | SQL, Python, Power BI |
+
+## O que eu uso no dia a dia
+
+Power BI e DAX para dashboard, SQL para consultar e validar, Python (pandas) para limpar e analisar, Excel quando a planilha é o caminho mais curto. Também estudo qualidade de dados e testes A/B.
+
+Contato pelo [LinkedIn](https://www.linkedin.com/in/yanfariasrodriguesmacedo).

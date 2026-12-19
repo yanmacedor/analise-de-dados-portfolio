@@ -1,0 +1,601 @@
+id_venda,data,produto,canal,quantidade,preco_unitario,desconto_pct,valor_total
+44,2026-09-01,Camiseta basica,loja,1,49.9,0,49.9
+212,2026-09-01,Tenis casual,site,1,199.9,10,179.91
+297,2026-09-01,Calca jeans,site,1,129.9,10,116.91
+307,2026-09-01,Calca jeans,instagram,1,129.9,0,129.9
+505,2026-09-01,Vestido floral,loja,1,119.9,10,107.91
+579,2026-09-01,Tenis casual,whatsapp,2,199.9,0,399.8
+551,2026-09-02,Calca jeans,whatsapp,3,129.9,5,370.22
+554,2026-09-02,Camiseta basica,whatsapp,3,49.9,15,127.24
+43,2026-09-03,Mochila,instagram,3,149.9,0,449.7
+136,2026-09-03,Vestido floral,whatsapp,3,119.9,0,359.7
+553,2026-09-03,Camiseta basica,site,3,49.9,10,134.73
+93,2026-09-04,Camiseta basica,whatsapp,1,49.9,0,49.9
+129,2026-09-04,Bone,site,1,39.9,15,33.91
+138,2026-09-04,Calca jeans,instagram,1,129.9,0,129.9
+360,2026-09-04,Tenis casual,whatsapp,1,199.9,15,169.91
+407,2026-09-04,Tenis casual,whatsapp,3,199.9,10,539.73
+4,2026-09-05,Camiseta basica,instagram,1,49.9,0,49.9
+45,2026-09-05,Tenis casual,instagram,1,199.9,10,179.91
+94,2026-09-05,Camiseta basica,whatsapp,3,49.9,5,142.21
+182,2026-09-05,Calca jeans,whatsapp,1,129.9,15,110.42
+244,2026-09-05,Mochila,instagram,1,149.9,15,127.42
+378,2026-09-05,Tenis casual,instagram,1,199.9,0,199.9
+11,2026-09-06,Vestido floral,loja,2,119.9,10,215.82
+257,2026-09-06,Camiseta basica,loja,1,49.9,5,47.4
+306,2026-09-06,Calca jeans,loja,2,129.9,10,233.82
+333,2026-09-06,Calca jeans,instagram,2,129.9,5,246.81
+379,2026-09-06,Tenis casual,site,1,199.9,10,179.91
+390,2026-09-06,Vestido floral,site,1,119.9,10,107.91
+506,2026-09-06,Bone,loja,1,39.9,15,33.91
+566,2026-09-06,Camiseta basica,loja,1,49.9,10,44.91
+26,2026-09-07,Camiseta basica,instagram,1,49.9,15,42.41
+290,2026-09-07,Tenis casual,whatsapp,3,199.9,0,599.7
+301,2026-09-07,Calca jeans,loja,1,129.9,10,116.91
+354,2026-09-07,Vestido floral,loja,2,119.9,0,239.8
+366,2026-09-07,Calca jeans,site,2,129.9,15,220.83
+454,2026-09-07,Mochila,site,2,149.9,0,299.8
+472,2026-09-07,Vestido floral,instagram,3,119.9,0,359.7
+473,2026-09-07,Camiseta basica,site,2,49.9,0,99.8
+525,2026-09-07,Tenis casual,whatsapp,2,199.9,10,359.82
+571,2026-09-07,Camiseta basica,loja,2,49.9,0,99.8
+61,2026-09-08,Camiseta basica,instagram,3,49.9,5,142.21
+62,2026-09-08,Mochila,loja,1,149.9,0,149.9
+228,2026-09-08,Tenis casual,site,1,199.9,0,199.9
+458,2026-09-08,Vestido floral,instagram,1,119.9,10,107.91
+502,2026-09-08,Bone,site,1,39.9,10,35.91
+552,2026-09-08,Mochila,site,3,149.9,5,427.22
+562,2026-09-08,Vestido floral,instagram,1,119.9,15,101.92
+38,2026-09-09,Mochila,site,1,149.9,0,149.9
+123,2026-09-09,Bone,site,2,39.9,0,79.8
+147,2026-09-09,Mochila,site,1,149.9,0,149.9
+211,2026-09-09,Tenis casual,whatsapp,2,199.9,0,399.8
+267,2026-09-09,Mochila,instagram,1,149.9,10,134.91
+279,2026-09-09,Calca jeans,whatsapp,1,129.9,10,116.91
+298,2026-09-09,Calca jeans,instagram,1,129.9,0,129.9
+336,2026-09-09,Tenis casual,site,1,199.9,10,179.91
+367,2026-09-09,Camiseta basica,loja,2,49.9,10,89.82
+394,2026-09-09,Calca jeans,site,1,129.9,0,129.9
+404,2026-09-09,Mochila,whatsapp,3,149.9,0,449.7
+409,2026-09-09,Tenis casual,site,2,199.9,15,339.83
+68,2026-09-10,Camiseta basica,loja,2,49.9,10,89.82
+69,2026-09-10,Mochila,whatsapp,1,149.9,10,134.91
+144,2026-09-10,Mochila,whatsapp,1,149.9,0,149.9
+234,2026-09-10,Bone,whatsapp,1,39.9,10,35.91
+249,2026-09-10,Calca jeans,site,1,129.9,15,110.42
+278,2026-09-10,Camiseta basica,instagram,1,49.9,10,44.91
+311,2026-09-10,Bone,loja,1,39.9,5,37.9
+328,2026-09-10,Vestido floral,site,1,119.9,10,107.91
+402,2026-09-10,Bone,site,1,39.9,15,33.91
+425,2026-09-10,Vestido floral,site,1,119.9,0,119.9
+441,2026-09-10,Bone,whatsapp,3,39.9,5,113.71
+498,2026-09-10,Mochila,instagram,1,149.9,0,149.9
+534,2026-09-10,Calca jeans,instagram,3,129.9,15,331.25
+549,2026-09-10,Vestido floral,site,1,119.9,0,119.9
+132,2026-09-11,Vestido floral,site,2,119.9,0,239.8
+190,2026-09-11,Mochila,whatsapp,1,149.9,5,142.41
+287,2026-09-11,Camiseta basica,whatsapp,2,49.9,0,99.8
+338,2026-09-11,Mochila,whatsapp,1,149.9,0,149.9
+363,2026-09-11,Camiseta basica,instagram,1,49.9,0,49.9
+385,2026-09-11,Vestido floral,site,2,119.9,0,239.8
+416,2026-09-11,Tenis casual,whatsapp,1,199.9,15,169.91
+468,2026-09-11,Tenis casual,whatsapp,2,199.9,15,339.83
+510,2026-09-11,Vestido floral,whatsapp,3,119.9,0,359.7
+563,2026-09-11,Bone,whatsapp,2,39.9,15,67.83
+576,2026-09-11,Mochila,loja,1,149.9,0,149.9
+577,2026-09-11,Tenis casual,instagram,1,199.9,5,189.91
+55,2026-09-12,Calca jeans,site,1,129.9,5,123.41
+159,2026-09-12,Tenis casual,instagram,1,199.9,5,189.91
+195,2026-09-12,Bone,whatsapp,1,39.9,5,37.9
+206,2026-09-12,Calca jeans,loja,1,129.9,5,123.41
+245,2026-09-12,Tenis casual,site,1,199.9,15,169.91
+357,2026-09-12,Calca jeans,loja,2,129.9,0,259.8
+403,2026-09-12,Vestido floral,whatsapp,1,119.9,15,101.92
+477,2026-09-12,Vestido floral,loja,3,119.9,0,359.7
+561,2026-09-12,Bone,site,2,39.9,5,75.81
+10,2026-09-13,Tenis casual,whatsapp,1,199.9,10,179.91
+166,2026-09-13,Calca jeans,whatsapp,1,129.9,0,129.9
+258,2026-09-13,Calca jeans,site,3,129.9,0,389.7
+345,2026-09-13,Mochila,loja,3,149.9,15,382.25
+443,2026-09-13,Bone,whatsapp,1,39.9,0,39.9
+474,2026-09-13,Vestido floral,instagram,1,119.9,0,119.9
+517,2026-09-13,Mochila,loja,1,149.9,5,142.41
+74,2026-09-14,Vestido floral,whatsapp,3,119.9,0,359.7
+291,2026-09-14,Mochila,instagram,3,149.9,0,449.7
+387,2026-09-14,Camiseta basica,whatsapp,1,49.9,15,42.41
+438,2026-09-14,Bone,whatsapp,1,39.9,0,39.9
+580,2026-09-14,Calca jeans,site,1,129.9,0,129.9
+582,2026-09-14,Camiseta basica,loja,1,49.9,0,49.9
+81,2026-09-15,Camiseta basica,loja,1,49.9,10,44.91
+172,2026-09-15,Camiseta basica,loja,2,49.9,5,94.81
+305,2026-09-15,Tenis casual,whatsapp,3,199.9,5,569.72
+365,2026-09-15,Tenis casual,loja,1,199.9,0,199.9
+483,2026-09-15,Tenis casual,site,1,199.9,15,169.91
+42,2026-09-16,Calca jeans,whatsapp,1,129.9,0,129.9
+188,2026-09-16,Bone,site,1,39.9,15,33.91
+204,2026-09-16,Camiseta basica,instagram,3,49.9,0,149.7
+406,2026-09-16,Calca jeans,site,1,129.9,0,129.9
+511,2026-09-16,Calca jeans,instagram,3,129.9,5,370.22
+70,2026-09-17,Tenis casual,whatsapp,1,199.9,0,199.9
+83,2026-09-17,Camiseta basica,loja,1,49.9,0,49.9
+218,2026-09-17,Mochila,loja,3,149.9,0,449.7
+288,2026-09-17,Mochila,whatsapp,1,149.9,10,134.91
+341,2026-09-17,Vestido floral,site,3,119.9,0,359.7
+411,2026-09-17,Tenis casual,site,1,199.9,5,189.91
+413,2026-09-17,Bone,loja,3,39.9,0,119.7
+417,2026-09-17,Vestido floral,loja,1,119.9,10,107.91
+23,2026-09-18,Calca jeans,whatsapp,3,129.9,10,350.73
+375,2026-09-18,Camiseta basica,whatsapp,1,49.9,10,44.91
+482,2026-09-18,Mochila,instagram,2,149.9,0,299.8
+550,2026-09-18,Vestido floral,instagram,1,119.9,0,119.9
+570,2026-09-18,Vestido floral,whatsapp,1,119.9,10,107.91
+591,2026-09-18,Tenis casual,whatsapp,1,199.9,5,189.91
+109,2026-09-19,Camiseta basica,site,1,49.9,0,49.9
+112,2026-09-19,Vestido floral,site,1,119.9,0,119.9
+220,2026-09-19,Bone,site,1,39.9,0,39.9
+229,2026-09-19,Calca jeans,instagram,3,129.9,5,370.22
+361,2026-09-19,Calca jeans,site,1,129.9,0,129.9
+444,2026-09-19,Calca jeans,site,3,129.9,10,350.73
+455,2026-09-19,Vestido floral,loja,1,119.9,0,119.9
+522,2026-09-19,Vestido floral,site,3,119.9,0,359.7
+543,2026-09-19,Camiseta basica,site,1,49.9,10,44.91
+59,2026-09-20,Calca jeans,loja,1,129.9,0,129.9
+149,2026-09-20,Bone,whatsapp,1,39.9,15,33.91
+213,2026-09-20,Bone,whatsapp,3,39.9,5,113.71
+347,2026-09-20,Calca jeans,instagram,1,129.9,15,110.42
+457,2026-09-20,Bone,site,1,39.9,5,37.9
+18,2026-09-21,Bone,instagram,2,39.9,0,79.8
+31,2026-09-21,Bone,whatsapp,1,39.9,15,33.91
+117,2026-09-21,Vestido floral,whatsapp,2,119.9,5,227.81
+142,2026-09-21,Tenis casual,loja,1,199.9,10,179.91
+353,2026-09-21,Calca jeans,whatsapp,3,129.9,0,389.7
+405,2026-09-21,Vestido floral,instagram,1,119.9,0,119.9
+432,2026-09-21,Tenis casual,whatsapp,3,199.9,15,509.75
+448,2026-09-21,Bone,whatsapp,3,39.9,15,101.74
+130,2026-09-22,Bone,loja,1,39.9,10,35.91
+230,2026-09-22,Calca jeans,site,1,129.9,10,116.91
+318,2026-09-22,Camiseta basica,loja,3,49.9,15,127.24
+389,2026-09-22,Vestido floral,site,2,119.9,0,239.8
+419,2026-09-22,Vestido floral,whatsapp,3,119.9,15,305.75
+586,2026-09-22,Calca jeans,whatsapp,1,129.9,0,129.9
+87,2026-09-23,Vestido floral,instagram,1,119.9,5,113.91
+167,2026-09-23,Tenis casual,instagram,1,199.9,15,169.91
+180,2026-09-23,Mochila,loja,1,149.9,0,149.9
+246,2026-09-23,Calca jeans,whatsapp,1,129.9,10,116.91
+270,2026-09-23,Camiseta basica,loja,1,49.9,0,49.9
+272,2026-09-23,Tenis casual,site,1,199.9,0,199.9
+478,2026-09-23,Bone,site,1,39.9,0,39.9
+556,2026-09-23,Camiseta basica,instagram,1,49.9,10,44.91
+567,2026-09-23,Tenis casual,instagram,1,199.9,0,199.9
+595,2026-09-23,Bone,site,1,39.9,0,39.9
+133,2026-09-24,Camiseta basica,whatsapp,1,49.9,5,47.4
+343,2026-09-24,Calca jeans,instagram,1,129.9,5,123.41
+548,2026-09-24,Mochila,loja,1,149.9,10,134.91
+575,2026-09-24,Vestido floral,site,3,119.9,15,305.75
+165,2026-09-25,Calca jeans,whatsapp,2,129.9,0,259.8
+201,2026-09-25,Mochila,site,1,149.9,10,134.91
+351,2026-09-25,Tenis casual,site,3,199.9,5,569.72
+433,2026-09-25,Calca jeans,site,2,129.9,10,233.82
+456,2026-09-25,Camiseta basica,site,2,49.9,0,99.8
+462,2026-09-25,Calca jeans,whatsapp,1,129.9,10,116.91
+236,2026-09-26,Bone,instagram,2,39.9,0,79.8
+76,2026-09-27,Vestido floral,site,1,119.9,10,107.91
+9,2026-09-28,Tenis casual,site,1,199.9,0,199.9
+40,2026-09-28,Mochila,whatsapp,1,149.9,15,127.42
+134,2026-09-28,Bone,site,1,39.9,0,39.9
+304,2026-09-28,Mochila,site,1,149.9,0,149.9
+536,2026-09-28,Calca jeans,site,1,129.9,15,110.42
+565,2026-09-28,Vestido floral,whatsapp,3,119.9,5,341.72
+25,2026-09-29,Calca jeans,loja,3,129.9,5,370.22
+113,2026-09-29,Calca jeans,loja,3,129.9,5,370.22
+137,2026-09-29,Vestido floral,loja,1,119.9,15,101.92
+344,2026-09-29,Calca jeans,whatsapp,1,129.9,0,129.9
+463,2026-09-29,Tenis casual,instagram,1,199.9,15,169.91
+494,2026-09-29,Calca jeans,site,2,129.9,0,259.8
+512,2026-09-29,Camiseta basica,site,1,49.9,0,49.9
+528,2026-09-29,Tenis casual,loja,1,199.9,5,189.91
+216,2026-09-30,Bone,site,1,39.9,0,39.9
+225,2026-09-30,Vestido floral,loja,1,119.9,5,113.91
+232,2026-09-30,Bone,whatsapp,1,39.9,5,37.9
+268,2026-09-30,Tenis casual,loja,1,199.9,10,179.91
+350,2026-09-30,Mochila,site,1,149.9,0,149.9
+514,2026-09-30,Calca jeans,instagram,2,129.9,0,259.8
+519,2026-09-30,Mochila,instagram,1,149.9,0,149.9
+574,2026-09-30,Tenis casual,site,3,199.9,5,569.72
+86,2026-10-01,Calca jeans,loja,1,129.9,5,123.41
+108,2026-10-01,Vestido floral,instagram,1,119.9,0,119.9
+139,2026-10-01,Calca jeans,loja,2,129.9,15,220.83
+359,2026-10-01,Bone,instagram,1,39.9,0,39.9
+370,2026-10-01,Mochila,loja,2,149.9,0,299.8
+489,2026-10-01,Bone,whatsapp,1,39.9,0,39.9
+557,2026-10-01,Calca jeans,whatsapp,3,129.9,10,350.73
+2,2026-10-02,Calca jeans,loja,1,129.9,15,110.42
+118,2026-10-02,Vestido floral,site,1,119.9,10,107.91
+316,2026-10-02,Bone,loja,3,39.9,5,113.71
+398,2026-10-02,Camiseta basica,instagram,1,49.9,15,42.41
+518,2026-10-02,Vestido floral,site,1,119.9,5,113.91
+537,2026-10-02,Vestido floral,instagram,3,119.9,15,305.75
+77,2026-10-03,Camiseta basica,site,1,49.9,15,42.41
+163,2026-10-03,Calca jeans,instagram,1,129.9,15,110.42
+199,2026-10-03,Tenis casual,loja,1,199.9,5,189.91
+308,2026-10-03,Tenis casual,loja,1,199.9,0,199.9
+321,2026-10-03,Calca jeans,instagram,1,129.9,10,116.91
+546,2026-10-03,Bone,instagram,2,39.9,5,75.81
+66,2026-10-04,Calca jeans,whatsapp,1,129.9,0,129.9
+179,2026-10-04,Vestido floral,instagram,1,119.9,0,119.9
+184,2026-10-04,Vestido floral,instagram,3,119.9,15,305.75
+221,2026-10-04,Tenis casual,site,3,199.9,15,509.75
+251,2026-10-04,Mochila,whatsapp,1,149.9,5,142.41
+400,2026-10-04,Tenis casual,whatsapp,2,199.9,0,399.8
+453,2026-10-04,Vestido floral,instagram,3,119.9,10,323.73
+88,2026-10-05,Calca jeans,loja,1,129.9,5,123.41
+186,2026-10-05,Calca jeans,instagram,1,129.9,0,129.9
+189,2026-10-05,Mochila,site,3,149.9,5,427.22
+296,2026-10-05,Vestido floral,whatsapp,1,119.9,0,119.9
+356,2026-10-05,Bone,site,3,39.9,0,119.7
+382,2026-10-05,Camiseta basica,site,1,49.9,5,47.4
+15,2026-10-06,Bone,whatsapp,1,39.9,0,39.9
+46,2026-10-06,Vestido floral,instagram,2,119.9,0,239.8
+53,2026-10-06,Bone,site,1,39.9,0,39.9
+78,2026-10-06,Camiseta basica,instagram,1,49.9,0,49.9
+135,2026-10-06,Bone,site,1,39.9,0,39.9
+152,2026-10-06,Bone,site,1,39.9,5,37.9
+155,2026-10-06,Mochila,loja,1,149.9,10,134.91
+168,2026-10-06,Camiseta basica,whatsapp,1,49.9,10,44.91
+194,2026-10-06,Calca jeans,site,3,129.9,5,370.22
+239,2026-10-06,Camiseta basica,loja,3,49.9,15,127.24
+261,2026-10-06,Camiseta basica,site,1,49.9,0,49.9
+264,2026-10-06,Calca jeans,loja,1,129.9,5,123.41
+269,2026-10-06,Calca jeans,whatsapp,1,129.9,10,116.91
+391,2026-10-06,Vestido floral,site,1,119.9,0,119.9
+515,2026-10-06,Calca jeans,site,1,129.9,0,129.9
+588,2026-10-06,Bone,loja,1,39.9,5,37.9
+58,2026-10-07,Bone,site,3,39.9,15,101.74
+71,2026-10-07,Calca jeans,whatsapp,2,129.9,10,233.82
+75,2026-10-07,Mochila,whatsapp,1,149.9,15,127.42
+107,2026-10-07,Mochila,loja,3,149.9,0,449.7
+120,2026-10-07,Calca jeans,whatsapp,1,129.9,0,129.9
+337,2026-10-07,Tenis casual,whatsapp,3,199.9,0,599.7
+352,2026-10-07,Bone,site,3,39.9,10,107.73
+381,2026-10-07,Tenis casual,whatsapp,1,199.9,15,169.91
+476,2026-10-07,Tenis casual,loja,1,199.9,15,169.91
+481,2026-10-07,Bone,site,3,39.9,10,107.73
+508,2026-10-07,Bone,site,1,39.9,0,39.9
+14,2026-10-08,Camiseta basica,site,1,49.9,0,49.9
+369,2026-10-08,Bone,whatsapp,1,39.9,10,35.91
+431,2026-10-08,Bone,instagram,3,39.9,5,113.71
+485,2026-10-08,Mochila,site,1,149.9,0,149.9
+544,2026-10-08,Calca jeans,instagram,1,129.9,0,129.9
+584,2026-10-08,Bone,instagram,2,39.9,0,79.8
+104,2026-10-09,Tenis casual,whatsapp,1,199.9,5,189.91
+480,2026-10-09,Mochila,whatsapp,3,149.9,0,449.7
+523,2026-10-09,Tenis casual,instagram,1,199.9,10,179.91
+560,2026-10-09,Vestido floral,loja,1,119.9,15,101.92
+90,2026-10-10,Calca jeans,instagram,1,129.9,0,129.9
+143,2026-10-10,Mochila,instagram,2,149.9,5,284.81
+160,2026-10-10,Vestido floral,site,3,119.9,0,359.7
+187,2026-10-10,Mochila,site,3,149.9,0,449.7
+205,2026-10-10,Mochila,site,1,149.9,10,134.91
+340,2026-10-10,Mochila,whatsapp,2,149.9,15,254.83
+388,2026-10-10,Bone,site,3,39.9,15,101.74
+540,2026-10-10,Tenis casual,site,1,199.9,10,179.91
+20,2026-10-11,Bone,instagram,1,39.9,0,39.9
+95,2026-10-11,Bone,loja,3,39.9,10,107.73
+164,2026-10-11,Camiseta basica,instagram,3,49.9,15,127.24
+223,2026-10-11,Vestido floral,loja,2,119.9,10,215.82
+285,2026-10-11,Bone,whatsapp,1,39.9,15,33.91
+429,2026-10-11,Calca jeans,whatsapp,2,129.9,0,259.8
+460,2026-10-11,Calca jeans,whatsapp,2,129.9,10,233.82
+196,2026-10-12,Vestido floral,whatsapp,1,119.9,0,119.9
+215,2026-10-12,Calca jeans,site,1,129.9,10,116.91
+415,2026-10-12,Vestido floral,whatsapp,1,119.9,0,119.9
+488,2026-10-12,Calca jeans,site,1,129.9,0,129.9
+573,2026-10-12,Camiseta basica,site,1,49.9,5,47.4
+594,2026-10-12,Mochila,whatsapp,1,149.9,5,142.41
+214,2026-10-13,Mochila,site,3,149.9,5,427.22
+266,2026-10-13,Calca jeans,instagram,1,129.9,10,116.91
+446,2026-10-13,Bone,instagram,3,39.9,5,113.71
+451,2026-10-13,Vestido floral,whatsapp,1,119.9,5,113.91
+51,2026-10-14,Camiseta basica,instagram,1,49.9,0,49.9
+153,2026-10-14,Camiseta basica,instagram,2,49.9,0,99.8
+171,2026-10-14,Calca jeans,site,1,129.9,0,129.9
+332,2026-10-14,Vestido floral,instagram,1,119.9,10,107.91
+335,2026-10-14,Vestido floral,whatsapp,3,119.9,0,359.7
+572,2026-10-14,Mochila,site,3,149.9,10,404.73
+92,2026-10-15,Vestido floral,whatsapp,3,119.9,5,341.72
+146,2026-10-15,Mochila,whatsapp,2,149.9,15,254.83
+374,2026-10-15,Calca jeans,whatsapp,1,129.9,10,116.91
+428,2026-10-15,Bone,loja,1,39.9,0,39.9
+465,2026-10-15,Mochila,loja,1,149.9,0,149.9
+467,2026-10-15,Calca jeans,whatsapp,1,129.9,0,129.9
+16,2026-10-16,Calca jeans,loja,1,129.9,15,110.42
+49,2026-10-16,Bone,loja,2,39.9,5,75.81
+84,2026-10-16,Calca jeans,loja,1,129.9,15,110.42
+85,2026-10-16,Mochila,instagram,2,149.9,10,269.82
+162,2026-10-16,Vestido floral,whatsapp,2,119.9,0,239.8
+271,2026-10-16,Calca jeans,loja,3,129.9,0,389.7
+326,2026-10-16,Mochila,site,1,149.9,0,149.9
+547,2026-10-16,Calca jeans,site,1,129.9,15,110.42
+558,2026-10-16,Tenis casual,whatsapp,2,199.9,0,399.8
+36,2026-10-17,Tenis casual,instagram,1,199.9,0,199.9
+98,2026-10-17,Bone,whatsapp,1,39.9,15,33.91
+274,2026-10-17,Mochila,site,3,149.9,0,449.7
+334,2026-10-17,Tenis casual,site,1,199.9,5,189.91
+392,2026-10-17,Mochila,instagram,1,149.9,0,149.9
+589,2026-10-17,Tenis casual,site,1,199.9,15,169.91
+34,2026-10-18,Calca jeans,loja,3,129.9,10,350.73
+82,2026-10-18,Mochila,site,3,149.9,0,449.7
+141,2026-10-18,Calca jeans,loja,3,129.9,10,350.73
+286,2026-10-18,Calca jeans,loja,2,129.9,0,259.8
+300,2026-10-18,Tenis casual,loja,1,199.9,10,179.91
+373,2026-10-18,Tenis casual,loja,1,199.9,0,199.9
+396,2026-10-18,Tenis casual,instagram,2,199.9,0,399.8
+509,2026-10-18,Bone,site,2,39.9,5,75.81
+542,2026-10-18,Tenis casual,instagram,2,199.9,0,399.8
+12,2026-10-19,Camiseta basica,whatsapp,3,49.9,0,149.7
+28,2026-10-19,Mochila,whatsapp,2,149.9,10,269.82
+57,2026-10-19,Camiseta basica,site,2,49.9,0,99.8
+217,2026-10-19,Bone,loja,1,39.9,5,37.9
+237,2026-10-19,Mochila,whatsapp,1,149.9,10,134.91
+280,2026-10-19,Mochila,site,3,149.9,0,449.7
+299,2026-10-19,Bone,instagram,2,39.9,0,79.8
+310,2026-10-19,Mochila,whatsapp,1,149.9,10,134.91
+527,2026-10-19,Calca jeans,instagram,3,129.9,5,370.22
+533,2026-10-19,Vestido floral,loja,3,119.9,10,323.73
+539,2026-10-19,Bone,whatsapp,3,39.9,15,101.74
+545,2026-10-19,Mochila,whatsapp,1,149.9,5,142.41
+96,2026-10-20,Mochila,loja,1,149.9,0,149.9
+122,2026-10-20,Vestido floral,instagram,1,119.9,15,101.92
+210,2026-10-20,Calca jeans,instagram,3,129.9,10,350.73
+372,2026-10-20,Bone,site,1,39.9,15,33.91
+530,2026-10-20,Calca jeans,whatsapp,1,129.9,0,129.9
+578,2026-10-20,Tenis casual,loja,1,199.9,0,199.9
+22,2026-10-21,Vestido floral,whatsapp,2,119.9,0,239.8
+67,2026-10-21,Calca jeans,whatsapp,1,129.9,5,123.41
+131,2026-10-21,Mochila,loja,3,149.9,15,382.25
+317,2026-10-21,Tenis casual,whatsapp,1,199.9,0,199.9
+435,2026-10-21,Mochila,instagram,2,149.9,0,299.8
+538,2026-10-21,Calca jeans,whatsapp,3,129.9,0,389.7
+568,2026-10-21,Camiseta basica,instagram,1,49.9,0,49.9
+597,2026-10-21,Tenis casual,instagram,1,199.9,10,179.91
+41,2026-10-22,Vestido floral,site,1,119.9,5,113.91
+91,2026-10-22,Tenis casual,whatsapp,1,199.9,0,199.9
+277,2026-10-22,Bone,site,1,39.9,5,37.9
+314,2026-10-22,Camiseta basica,site,1,49.9,0,49.9
+439,2026-10-22,Tenis casual,loja,1,199.9,5,189.91
+559,2026-10-22,Bone,instagram,3,39.9,0,119.7
+48,2026-10-23,Calca jeans,site,1,129.9,0,129.9
+181,2026-10-23,Bone,whatsapp,3,39.9,5,113.71
+197,2026-10-23,Vestido floral,site,2,119.9,0,239.8
+475,2026-10-23,Vestido floral,instagram,2,119.9,5,227.81
+102,2026-10-24,Vestido floral,instagram,2,119.9,15,203.83
+124,2026-10-24,Camiseta basica,site,1,49.9,5,47.4
+127,2026-10-24,Mochila,instagram,3,149.9,10,404.73
+260,2026-10-24,Vestido floral,site,1,119.9,5,113.91
+358,2026-10-24,Camiseta basica,whatsapp,2,49.9,10,89.82
+426,2026-10-24,Bone,whatsapp,2,39.9,0,79.8
+185,2026-10-25,Camiseta basica,instagram,3,49.9,0,149.7
+294,2026-10-25,Mochila,loja,3,149.9,10,404.73
+486,2026-10-25,Mochila,site,1,149.9,0,149.9
+97,2026-10-26,Camiseta basica,instagram,3,49.9,10,134.73
+283,2026-10-26,Bone,whatsapp,1,39.9,5,37.9
+593,2026-10-26,Vestido floral,whatsapp,3,119.9,0,359.7
+116,2026-10-27,Mochila,site,3,149.9,5,427.22
+219,2026-10-27,Camiseta basica,loja,3,49.9,5,142.21
+262,2026-10-27,Calca jeans,whatsapp,1,129.9,0,129.9
+348,2026-10-27,Camiseta basica,instagram,2,49.9,0,99.8
+349,2026-10-27,Mochila,site,1,149.9,15,127.42
+383,2026-10-27,Bone,site,1,39.9,0,39.9
+7,2026-10-28,Mochila,instagram,1,149.9,0,149.9
+327,2026-10-28,Camiseta basica,whatsapp,1,49.9,0,49.9
+330,2026-10-28,Mochila,site,1,149.9,0,149.9
+430,2026-10-28,Calca jeans,loja,1,129.9,0,129.9
+581,2026-10-28,Mochila,site,3,149.9,10,404.73
+259,2026-10-29,Tenis casual,instagram,3,199.9,5,569.72
+276,2026-10-29,Vestido floral,site,1,119.9,0,119.9
+284,2026-10-29,Bone,loja,2,39.9,15,67.83
+312,2026-10-29,Camiseta basica,site,1,49.9,10,44.91
+503,2026-10-29,Mochila,site,1,149.9,10,134.91
+105,2026-10-30,Bone,instagram,2,39.9,15,67.83
+115,2026-10-30,Vestido floral,whatsapp,3,119.9,10,323.73
+323,2026-10-30,Mochila,whatsapp,3,149.9,5,427.22
+329,2026-10-30,Mochila,loja,3,149.9,15,382.25
+408,2026-10-30,Mochila,loja,1,149.9,10,134.91
+492,2026-10-30,Tenis casual,whatsapp,1,199.9,5,189.91
+541,2026-10-30,Camiseta basica,instagram,2,49.9,0,99.8
+599,2026-10-30,Vestido floral,whatsapp,1,119.9,5,113.91
+89,2026-10-31,Calca jeans,whatsapp,1,129.9,5,123.41
+209,2026-10-31,Calca jeans,instagram,2,129.9,10,233.82
+254,2026-10-31,Camiseta basica,whatsapp,3,49.9,10,134.73
+325,2026-10-31,Bone,loja,1,39.9,0,39.9
+56,2026-11-01,Calca jeans,instagram,2,129.9,0,259.8
+126,2026-11-01,Camiseta basica,site,1,49.9,0,49.9
+248,2026-11-01,Tenis casual,site,1,199.9,0,199.9
+424,2026-11-01,Calca jeans,site,2,129.9,0,259.8
+469,2026-11-01,Calca jeans,whatsapp,1,129.9,10,116.91
+535,2026-11-01,Calca jeans,loja,1,129.9,0,129.9
+128,2026-11-02,Calca jeans,site,1,129.9,5,123.41
+148,2026-11-02,Camiseta basica,site,2,49.9,0,99.8
+154,2026-11-02,Calca jeans,whatsapp,1,129.9,0,129.9
+157,2026-11-02,Mochila,site,1,149.9,15,127.42
+303,2026-11-02,Mochila,whatsapp,2,149.9,5,284.81
+309,2026-11-03,Vestido floral,instagram,2,119.9,0,239.8
+399,2026-11-03,Mochila,loja,2,149.9,10,269.82
+423,2026-11-03,Vestido floral,whatsapp,3,119.9,0,359.7
+434,2026-11-03,Tenis casual,loja,2,199.9,0,399.8
+437,2026-11-03,Mochila,loja,2,149.9,0,299.8
+479,2026-11-03,Calca jeans,loja,1,129.9,0,129.9
+587,2026-11-03,Calca jeans,site,1,129.9,0,129.9
+5,2026-11-04,Mochila,instagram,1,149.9,10,134.91
+32,2026-11-04,Calca jeans,whatsapp,3,129.9,0,389.7
+100,2026-11-04,Tenis casual,site,2,199.9,0,399.8
+275,2026-11-04,Calca jeans,whatsapp,3,129.9,0,389.7
+281,2026-11-04,Mochila,loja,2,149.9,0,299.8
+331,2026-11-04,Calca jeans,loja,1,129.9,5,123.41
+418,2026-11-04,Vestido floral,instagram,1,119.9,10,107.91
+445,2026-11-04,Camiseta basica,instagram,1,49.9,0,49.9
+520,2026-11-04,Tenis casual,whatsapp,1,199.9,15,169.91
+106,2026-11-05,Bone,loja,1,39.9,15,33.91
+208,2026-11-05,Vestido floral,site,1,119.9,5,113.91
+342,2026-11-05,Tenis casual,whatsapp,1,199.9,0,199.9
+156,2026-11-06,Calca jeans,site,1,129.9,0,129.9
+176,2026-11-06,Bone,whatsapp,2,39.9,5,75.81
+355,2026-11-06,Camiseta basica,instagram,1,49.9,0,49.9
+414,2026-11-06,Calca jeans,instagram,1,129.9,0,129.9
+500,2026-11-06,Bone,instagram,1,39.9,15,33.91
+247,2026-11-07,Mochila,whatsapp,1,149.9,0,149.9
+273,2026-11-07,Camiseta basica,site,1,49.9,5,47.4
+319,2026-11-07,Mochila,whatsapp,1,149.9,0,149.9
+371,2026-11-07,Tenis casual,loja,1,199.9,10,179.91
+397,2026-11-07,Tenis casual,whatsapp,2,199.9,0,399.8
+410,2026-11-07,Bone,loja,2,39.9,10,71.82
+497,2026-11-07,Bone,whatsapp,3,39.9,15,101.74
+52,2026-11-08,Bone,instagram,1,39.9,5,37.9
+496,2026-11-08,Vestido floral,loja,1,119.9,0,119.9
+532,2026-11-08,Vestido floral,whatsapp,1,119.9,0,119.9
+555,2026-11-08,Tenis casual,site,1,199.9,10,179.91
+121,2026-11-09,Camiseta basica,instagram,1,49.9,0,49.9
+263,2026-11-09,Vestido floral,site,1,119.9,0,119.9
+380,2026-11-09,Bone,instagram,1,39.9,0,39.9
+461,2026-11-09,Tenis casual,site,1,199.9,10,179.91
+507,2026-11-09,Camiseta basica,loja,1,49.9,5,47.4
+29,2026-11-10,Camiseta basica,whatsapp,1,49.9,15,42.41
+39,2026-11-10,Calca jeans,site,1,129.9,10,116.91
+54,2026-11-10,Camiseta basica,loja,1,49.9,15,42.41
+80,2026-11-10,Vestido floral,loja,2,119.9,10,215.82
+161,2026-11-10,Mochila,whatsapp,1,149.9,5,142.41
+198,2026-11-10,Camiseta basica,whatsapp,2,49.9,0,99.8
+203,2026-11-10,Calca jeans,site,1,129.9,5,123.41
+364,2026-11-10,Vestido floral,site,3,119.9,10,323.73
+114,2026-11-11,Calca jeans,instagram,1,129.9,5,123.41
+175,2026-11-11,Bone,instagram,3,39.9,10,107.73
+250,2026-11-11,Tenis casual,loja,1,199.9,5,189.91
+293,2026-11-11,Tenis casual,instagram,1,199.9,0,199.9
+459,2026-11-11,Tenis casual,site,2,199.9,10,359.82
+470,2026-11-11,Vestido floral,loja,1,119.9,0,119.9
+529,2026-11-11,Bone,instagram,2,39.9,10,71.82
+21,2026-11-12,Vestido floral,site,1,119.9,0,119.9
+37,2026-11-12,Camiseta basica,site,1,49.9,15,42.41
+64,2026-11-12,Calca jeans,loja,3,129.9,10,350.73
+140,2026-11-12,Calca jeans,whatsapp,2,129.9,15,220.83
+174,2026-11-12,Tenis casual,loja,1,199.9,0,199.9
+395,2026-11-12,Camiseta basica,site,3,49.9,0,149.7
+420,2026-11-12,Camiseta basica,loja,1,49.9,0,49.9
+440,2026-11-12,Mochila,whatsapp,1,149.9,0,149.9
+450,2026-11-12,Tenis casual,whatsapp,2,199.9,0,399.8
+564,2026-11-12,Camiseta basica,instagram,3,49.9,0,149.7
+569,2026-11-12,Bone,site,3,39.9,0,119.7
+13,2026-11-13,Calca jeans,instagram,1,129.9,0,129.9
+47,2026-11-13,Mochila,site,2,149.9,0,299.8
+170,2026-11-13,Tenis casual,site,2,199.9,5,379.81
+173,2026-11-13,Vestido floral,instagram,1,119.9,0,119.9
+193,2026-11-13,Camiseta basica,site,1,49.9,5,47.4
+313,2026-11-13,Bone,loja,2,39.9,0,79.8
+422,2026-11-13,Bone,loja,3,39.9,15,101.74
+466,2026-11-13,Vestido floral,site,3,119.9,5,341.72
+499,2026-11-13,Mochila,whatsapp,1,149.9,0,149.9
+521,2026-11-13,Mochila,whatsapp,1,149.9,0,149.9
+585,2026-11-13,Mochila,site,1,149.9,15,127.42
+596,2026-11-13,Calca jeans,whatsapp,1,129.9,5,123.41
+24,2026-11-14,Bone,whatsapp,3,39.9,5,113.71
+60,2026-11-14,Vestido floral,whatsapp,3,119.9,0,359.7
+125,2026-11-14,Vestido floral,site,1,119.9,10,107.91
+436,2026-11-14,Tenis casual,whatsapp,1,199.9,0,199.9
+490,2026-11-14,Vestido floral,whatsapp,3,119.9,0,359.7
+501,2026-11-14,Bone,site,1,39.9,10,35.91
+151,2026-11-15,Tenis casual,loja,1,199.9,0,199.9
+177,2026-11-15,Bone,loja,1,39.9,10,35.91
+449,2026-11-15,Tenis casual,site,3,199.9,10,539.73
+598,2026-11-15,Mochila,loja,1,149.9,15,127.42
+35,2026-11-16,Tenis casual,loja,2,199.9,0,399.8
+63,2026-11-16,Camiseta basica,loja,1,49.9,5,47.4
+583,2026-11-16,Mochila,loja,1,149.9,5,142.41
+590,2026-11-16,Mochila,loja,1,149.9,5,142.41
+17,2026-11-17,Vestido floral,instagram,1,119.9,10,107.91
+191,2026-11-17,Tenis casual,instagram,1,199.9,0,199.9
+240,2026-11-17,Vestido floral,instagram,2,119.9,0,239.8
+241,2026-11-17,Tenis casual,instagram,1,199.9,15,169.91
+295,2026-11-17,Vestido floral,instagram,1,119.9,0,119.9
+386,2026-11-17,Calca jeans,whatsapp,3,129.9,0,389.7
+393,2026-11-17,Vestido floral,instagram,2,119.9,0,239.8
+427,2026-11-17,Calca jeans,whatsapp,1,129.9,15,110.42
+447,2026-11-17,Mochila,whatsapp,1,149.9,0,149.9
+495,2026-11-17,Tenis casual,site,2,199.9,15,339.83
+72,2026-11-18,Vestido floral,whatsapp,3,119.9,0,359.7
+103,2026-11-18,Mochila,loja,1,149.9,5,142.41
+110,2026-11-18,Camiseta basica,instagram,2,49.9,5,94.81
+150,2026-11-18,Mochila,site,2,149.9,5,284.81
+178,2026-11-18,Vestido floral,instagram,1,119.9,0,119.9
+255,2026-11-18,Calca jeans,site,1,129.9,15,110.42
+471,2026-11-18,Vestido floral,instagram,3,119.9,0,359.7
+516,2026-11-18,Camiseta basica,loja,1,49.9,0,49.9
+65,2026-11-19,Camiseta basica,whatsapp,2,49.9,15,84.83
+99,2026-11-19,Tenis casual,whatsapp,1,199.9,15,169.91
+224,2026-11-19,Camiseta basica,whatsapp,1,49.9,15,42.41
+231,2026-11-19,Vestido floral,instagram,1,119.9,5,113.91
+242,2026-11-19,Tenis casual,loja,1,199.9,15,169.91
+442,2026-11-19,Vestido floral,instagram,3,119.9,0,359.7
+592,2026-11-19,Bone,whatsapp,1,39.9,5,37.9
+119,2026-11-20,Calca jeans,loja,1,129.9,5,123.41
+202,2026-11-20,Bone,whatsapp,1,39.9,0,39.9
+243,2026-11-20,Vestido floral,site,1,119.9,0,119.9
+324,2026-11-20,Tenis casual,loja,1,199.9,5,189.91
+368,2026-11-20,Mochila,instagram,3,149.9,0,449.7
+377,2026-11-20,Calca jeans,site,1,129.9,0,129.9
+524,2026-11-20,Vestido floral,site,2,119.9,10,215.82
+1,2026-11-21,Camiseta basica,whatsapp,1,49.9,15,42.41
+33,2026-11-21,Mochila,instagram,3,149.9,0,449.7
+79,2026-11-21,Tenis casual,site,1,199.9,15,169.91
+226,2026-11-21,Vestido floral,instagram,1,119.9,5,113.91
+235,2026-11-21,Bone,whatsapp,1,39.9,5,37.9
+253,2026-11-21,Tenis casual,instagram,1,199.9,15,169.91
+30,2026-11-22,Tenis casual,site,1,199.9,0,199.9
+158,2026-11-22,Vestido floral,loja,2,119.9,5,227.81
+207,2026-11-22,Calca jeans,whatsapp,2,129.9,15,220.83
+320,2026-11-22,Calca jeans,instagram,1,129.9,0,129.9
+376,2026-11-22,Calca jeans,site,2,129.9,15,220.83
+421,2026-11-22,Mochila,instagram,1,149.9,15,127.42
+484,2026-11-22,Tenis casual,whatsapp,1,199.9,0,199.9
+531,2026-11-22,Camiseta basica,loja,2,49.9,0,99.8
+6,2026-11-23,Vestido floral,instagram,3,119.9,5,341.72
+222,2026-11-23,Camiseta basica,site,1,49.9,15,42.41
+282,2026-11-23,Vestido floral,instagram,3,119.9,15,305.75
+322,2026-11-23,Camiseta basica,site,1,49.9,15,42.41
+339,2026-11-23,Vestido floral,loja,2,119.9,0,239.8
+491,2026-11-23,Tenis casual,loja,1,199.9,0,199.9
+73,2026-11-24,Camiseta basica,loja,1,49.9,0,49.9
+200,2026-11-24,Mochila,loja,2,149.9,5,284.81
+265,2026-11-24,Calca jeans,loja,3,129.9,0,389.7
+292,2026-11-24,Bone,whatsapp,1,39.9,0,39.9
+346,2026-11-24,Tenis casual,site,3,199.9,0,599.7
+233,2026-11-25,Camiseta basica,instagram,2,49.9,0,99.8
+289,2026-11-25,Camiseta basica,site,2,49.9,0,99.8
+487,2026-11-25,Camiseta basica,site,1,49.9,0,49.9
+3,2026-11-26,Vestido floral,site,3,119.9,0,359.7
+50,2026-11-26,Vestido floral,site,1,119.9,0,119.9
+192,2026-11-26,Mochila,whatsapp,3,149.9,0,449.7
+252,2026-11-26,Vestido floral,site,1,119.9,10,107.91
+302,2026-11-26,Camiseta basica,site,1,49.9,5,47.4
+504,2026-11-26,Tenis casual,whatsapp,1,199.9,5,189.91
+513,2026-11-26,Vestido floral,site,3,119.9,5,341.72
+19,2026-11-27,Tenis casual,loja,1,199.9,0,199.9
+27,2026-11-27,Bone,site,3,39.9,0,119.7
+145,2026-11-27,Mochila,loja,1,149.9,10,134.91
+412,2026-11-27,Mochila,instagram,1,149.9,0,149.9
+227,2026-11-28,Tenis casual,whatsapp,1,199.9,0,199.9
+315,2026-11-28,Tenis casual,loja,1,199.9,5,189.91
+384,2026-11-28,Bone,whatsapp,1,39.9,10,35.91
+401,2026-11-28,Bone,instagram,1,39.9,0,39.9
+452,2026-11-28,Vestido floral,site,1,119.9,10,107.91
+464,2026-11-28,Vestido floral,site,2,119.9,0,239.8
+493,2026-11-28,Camiseta basica,instagram,1,49.9,0,49.9
+600,2026-11-28,Camiseta basica,site,2,49.9,15,84.83
+8,2026-11-29,Bone,instagram,1,39.9,0,39.9
+101,2026-11-29,Tenis casual,instagram,3,199.9,0,599.7
+111,2026-11-29,Bone,instagram,2,39.9,5,75.81
+169,2026-11-29,Calca jeans,loja,2,129.9,0,259.8
+183,2026-11-29,Bone,instagram,1,39.9,15,33.91
+238,2026-11-29,Tenis casual,site,1,199.9,15,169.91
+256,2026-11-29,Tenis casual,instagram,2,199.9,0,399.8
+362,2026-11-29,Calca jeans,loja,2,129.9,5,246.81
+526,2026-11-29,Bone,whatsapp,2,39.9,0,79.8
