@@ -9,6 +9,8 @@ Aqui não tem dado de cliente. Quando o dado é sintético ou público, eu deixo
 | Projeto | O que eu queria responder | Ferramentas |
 |---|---|---|
 | [01 — Vendas de uma lojinha](projetos/01-vendas-lojinha/) | De onde vem o faturamento e se o desconto ajuda | SQL, Python, Power BI |
+| [02 — Rede varejista](projetos/02-rede-varejista/) | Quais lojas puxam o resultado de uma rede com 30 lojas | SQL |
+| [03 — Espera em ambulatório](projetos/03-espera-ambulatorio/) | Por que a espera da tarde é maior e onde as faltas pesam | SQL |
 
 ## O que eu uso no dia a dia
 
