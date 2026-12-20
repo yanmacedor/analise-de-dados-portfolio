@@ -3,6 +3,7 @@
 
 ![Dashboard do projeto](imagens/dashboard.png)
 
+
 Dados sintéticos, criados para estudo. Imaginei uma rede com 30 lojas em cinco regiões, vendendo cinco categorias, de julho a dezembro de 2026. São 5.000 vendas, R$ 1.164.122,69 de faturamento e ticket médio de R$ 232,82.
 
 ## O que eu olhei

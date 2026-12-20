@@ -3,6 +3,7 @@
 
 ![Dashboard do projeto](imagens/dashboard.png)
 
+
 Dados sintéticos, sem nenhum paciente real. Simulei 3.000 agendamentos de agosto a novembro de 2026 em cinco especialidades, com tempo de espera em minutos e marcação de falta.
 
 ## O que eu olhei
