@@ -1,8 +1,6 @@
 # Vendas de uma lojinha: de onde vem o faturamento?
 
 
-![Dashboard do projeto](imagens/dashboard.png)
-
 Projeto de estudo com dados sintéticos, gerados por mim para praticar análise sem expor dado de cliente nenhum. A ideia é simples: uma loja pequena que vende na loja física, no Instagram, no WhatsApp e pelo site. Quero responder três perguntas:
 
 1. Qual canal traz mais faturamento?
@@ -18,13 +16,13 @@ Projeto de estudo com dados sintéticos, gerados por mim para praticar análise 
 - [x] Geração e conferência da base
 - [x] Consultas SQL por canal e produto
 - [x] Consulta SQL de desconto (ajuda ou só come margem?)
-- [ ] Análise em Python com gráficos
+- [x] Análise em Python: desconto cruzado com produto (`python/analise_desconto.py`)
 - [ ] Dashboard (Power BI) documentado com as medidas DAX
 - [ ] Conclusões
 
 ## Como reproduzir
 
-As consultas ficam em `sql/` e rodam em qualquer banco que aceite SQL padrão (testei a lógica em SQLite). O notebook de análise vai em `notebooks/`.
+As consultas ficam em `sql/` e rodam em qualquer banco que aceite SQL padrão (testei a lógica em SQLite). A análise em Python fica em `python/` e roda com pandas: `python python/analise_desconto.py`, da raiz do projeto.
 
 ## O que as consultas mostraram até aqui
 
@@ -38,4 +36,17 @@ Rodei as três consultas em `sql/` sobre a base sintética (600 vendas, set–no
 
 Por canal, quem mais concede desconto em valor é o site (R$ 1.747,07), mas quem mais usa desconto em proporção de pedidos é a loja física (62,5% dos pedidos, desconto médio de 5,7%).
 
-Próximo passo: repetir essa leitura em Python (pandas), cruzando desconto com produto para ver se o efeito some ou se confirma, e gerar os gráficos.
+## O desconto se confirma dentro de cada produto?
+
+Era a dúvida que ficou do SQL: e se o desconto estivesse concentrado nos produtos baratos, e o ticket menor fosse efeito do mix? Rodei `python/analise_desconto.py` (pandas) cruzando desconto com produto. Antes, conferi a base: nos 600 pedidos, o `valor_total` bate com quantidade x preço - desconto, sem divergência.
+
+Não é efeito de mix. O desconto está espalhado por todos os produtos (de 48,6% dos pedidos do vestido floral a 62,8% dos do boné) e, dentro do mesmo produto, o comportamento se divide:
+
+- Nos itens mais baratos, o desconto até acompanha um pouco mais de unidade: boné vai de 1,51 para 1,76 unidade por pedido e o ticket sobe de R$ 60,42 para R$ 63,60; calça jeans vai de 1,49 para 1,65 e o ticket fica praticamente igual (R$ 193,58 sem desconto, R$ 193,95 com).
+- Nos itens caros, é o contrário: tênis casual cai de 1,49 para 1,38 unidade e o ticket despenca de R$ 297,41 para R$ 248,15 (-16,6%); vestido floral, de 1,87 para 1,71 unidade e ticket de R$ 224,26 para R$ 185,14 (-17,4%); mochila, de 1,72 para 1,65 e ticket de R$ 257,44 para R$ 223,82 (-13,1%).
+
+Ou seja: onde o desconto custa mais em reais, ele não traz unidade a mais — só reduz o valor do pedido. Mês a mês o quadro é estável (setembro a novembro, faturamento entre R$ 33.637,52 e R$ 37.089,35), então não parece um mês fora da curva puxando o resultado.
+
+Cuidado de sempre: base sintética e associação, não experimento. Numa loja real, o próximo passo seria testar: segurar o desconto nos itens caros por algumas semanas e comparar conversão e ticket com o período anterior, em vez de decidir só pela média histórica.
+
+Próximo passo do projeto: documentar o dashboard em Power BI com as medidas DAX (faturamento, ticket, % de pedidos com desconto) usando essas mesmas definições.
