@@ -1,7 +1,7 @@
 # Ambulatório: por que a tarde espera mais?
 
 
-![Dashboard do projeto](imagens/dashboard.png)
+![Dashboard: espera no ambulatório aumenta à tarde em todas as especialidades](imagens/dashboard.png)
 
 
 Dados sintéticos, sem nenhum paciente real. Simulei 3.000 agendamentos de agosto a novembro de 2026 em cinco especialidades, com tempo de espera em minutos e marcação de falta.

@@ -1,7 +1,7 @@
 # Vendas de uma lojinha: de onde vem o faturamento?
 
 
-![Dashboard do projeto](imagens/dashboard.png)
+![Dashboard: WhatsApp lidera a receita e o desconto reduz o ticket da lojinha](imagens/dashboard.png)
 
 
 Projeto de estudo com dados sintéticos, gerados por mim para praticar análise sem expor dado de cliente nenhum. A ideia é simples: uma loja pequena que vende na loja física, no Instagram, no WhatsApp e pelo site. Quero responder três perguntas:
