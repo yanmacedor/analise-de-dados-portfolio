@@ -17,6 +17,7 @@ Projeto de estudo com dados sintéticos, gerados por mim para praticar análise 
 ## O que já fiz
 
 - [x] Geração e conferência da base
+- [x] Script gerador da base, com seed (`python/gerar_base.py`)
 - [x] Consultas SQL por canal e produto
 - [x] Consulta SQL de desconto (ajuda ou só come margem?)
 - [x] Análise em Python: desconto cruzado com produto (`python/analise_desconto.py`)
@@ -25,7 +26,7 @@ Projeto de estudo com dados sintéticos, gerados por mim para praticar análise 
 
 ## Como reproduzir
 
-As consultas ficam em `sql/` e rodam em qualquer banco que aceite SQL padrão (testei a lógica em SQLite). A análise em Python fica em `python/` e roda com pandas: `python python/analise_desconto.py`, da raiz do projeto.
+As consultas ficam em `sql/` e rodam em qualquer banco que aceite SQL padrão (testei a lógica em SQLite). A análise em Python fica em `python/` e roda com pandas: `python python/analise_desconto.py`, da raiz do projeto. Para gerar uma base equivalente (mesmo esquema e regras, outra amostra), `python python/gerar_base.py` — só biblioteca padrão, seed 42 por padrão, saída em `dados/vendas_gerada.csv`.
 
 ## O que as consultas mostraram até aqui
 
@@ -52,4 +53,12 @@ Ou seja: onde o desconto custa mais em reais, ele não traz unidade a mais — s
 
 Cuidado de sempre: base sintética e associação, não experimento. Numa loja real, o próximo passo seria testar: segurar o desconto nos itens caros por algumas semanas e comparar conversão e ticket com o período anterior, em vez de decidir só pela média histórica.
 
-Próximo passo do projeto: documentar o dashboard em Power BI com as medidas DAX (faturamento, ticket, % de pedidos com desconto) usando essas mesmas definições.
+## E a base, dá para reproduzir?
+
+Pergunta que eu mesmo me fiz relendo o projeto: o `vendas.csv` estava aqui, mas o script que gerou ele, não. Sem o gerador, ninguém — nem eu daqui a três meses — sabe quais regras desenharam a base.
+
+Escrevi então o `python/gerar_base.py`: mesmo esquema, mesmos produtos e preços fixos, canais e faixas de desconto com pesos calibrados pelas proporções da base publicada, e seed fixa (42) para a saída ser sempre a mesma. Rodei duas vezes e conferi: arquivo idêntico. Com outra seed sai outra amostra comparável.
+
+Um cuidado deliberado: o script **não** sobrescreve o `dados/vendas.csv`. A base publicada foi gerada antes de eu versionar o gerador, e é ela que sustenta todos os números citados acima — regenerar por cima invalidaria as conferências. Como checagem de sanidade, a base gerada com a seed 42 fecha em R$ 104.826,73 de faturamento e ticket de R$ 174,71, perto dos R$ 106.304,16 / R$ 177,17 da publicada, com 54,0% dos pedidos com desconto (55,0% na original). Perto o bastante para confiar que as regras são as mesmas; diferente o bastante para eu não fingir que é a mesma base.
+
+Próximo passo: um notebook de análise exploratória sobre esta base, e depois fechar o projeto com as conclusões. Se você trabalha com varejo e quer trocar ideia sobre desconto que não traz unidade, me chama — é o tipo de problema que eu gosto de destrinchar.
