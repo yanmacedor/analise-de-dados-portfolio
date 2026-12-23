@@ -21,12 +21,14 @@ Projeto de estudo com dados sintéticos, gerados por mim para praticar análise 
 - [x] Consultas SQL por canal e produto
 - [x] Consulta SQL de desconto (ajuda ou só come margem?)
 - [x] Análise em Python: desconto cruzado com produto (`python/analise_desconto.py`)
+- [x] Notebook de exploração inicial (`notebooks/01_exploracao.ipynb`)
+- [x] Testes de qualidade da base (`python/testes_qualidade.py`)
 - [ ] Dashboard (Power BI) documentado com as medidas DAX
 - [ ] Conclusões
 
 ## Como reproduzir
 
-As consultas ficam em `sql/` e rodam em qualquer banco que aceite SQL padrão (testei a lógica em SQLite). A análise em Python fica em `python/` e roda com pandas: `python python/analise_desconto.py`, da raiz do projeto. Para gerar uma base equivalente (mesmo esquema e regras, outra amostra), `python python/gerar_base.py` — só biblioteca padrão, seed 42 por padrão, saída em `dados/vendas_gerada.csv`.
+As consultas ficam em `sql/` e rodam em qualquer banco que aceite SQL padrão (testei a lógica em SQLite). A análise em Python fica em `python/` e roda com pandas: `python python/analise_desconto.py`, da raiz do projeto. Para gerar uma base equivalente (mesmo esquema e regras, outra amostra), `python python/gerar_base.py` — só biblioteca padrão, seed 42 por padrão, saída em `dados/vendas_gerada.csv`. Antes de confiar em qualquer número, `python python/testes_qualidade.py` confere a base (só biblioteca padrão).
 
 ## O que as consultas mostraram até aqui
 
@@ -61,4 +63,14 @@ Escrevi então o `python/gerar_base.py`: mesmo esquema, mesmos produtos e preço
 
 Um cuidado deliberado: o script **não** sobrescreve o `dados/vendas.csv`. A base publicada foi gerada antes de eu versionar o gerador, e é ela que sustenta todos os números citados acima — regenerar por cima invalidaria as conferências. Como checagem de sanidade, a base gerada com a seed 42 fecha em R$ 104.826,73 de faturamento e ticket de R$ 174,71, perto dos R$ 106.304,16 / R$ 177,17 da publicada, com 54,0% dos pedidos com desconto (55,0% na original). Perto o bastante para confiar que as regras são as mesmas; diferente o bastante para eu não fingir que é a mesma base.
 
-Próximo passo: um notebook de análise exploratória sobre esta base, e depois fechar o projeto com as conclusões. Se você trabalha com varejo e quer trocar ideia sobre desconto que não traz unidade, me chama — é o tipo de problema que eu gosto de destrinchar.
+Se você trabalha com varejo e quer trocar ideia sobre desconto que não traz unidade, me chama — é o tipo de problema que eu gosto de destrinchar.
+
+## E se a base mudar sem eu perceber?
+
+Foi a pergunta depois do gerador: a base está versionada e os números do README foram conferidos nela, mas nada impedia uma edição futura — uma linha duplicada, um `valor_total` digitado errado — de passar em silêncio e deixar o dashboard mentindo com cara de certo.
+
+Escrevi então o `python/testes_qualidade.py`, só com biblioteca padrão. Ele confere o que sustenta as conclusões: 600 vendas com `id_venda` de 1 a 600 sem repetir, nenhum campo vazio, canais/produtos/faixas de desconto dentro do domínio combinado, preço único por produto, datas dentro de set–nov/2026, `valor_total` fechando com preço × quantidade × (1 − desconto) linha a linha, e o total de R$ 106.304,16 que cito aqui em cima.
+
+Teste que nunca falha não prova nada, então adulterei cópias da base de propósito: troquei um `valor_total` por 999,99 e dupliquei um `id_venda`. Nas duas, o script parou apontando a linha. Na base de verdade, passa limpo.
+
+Uma decisão consciente: o total esperado está fixo no teste. Se um dia eu regenerar a base, o teste vai falhar — e é para falhar mesmo, me obrigando a reconferir cada número citado antes de atualizar a expectativa. Próximo passo aqui: fechar as conclusões do projeto.
