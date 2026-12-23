@@ -23,3 +23,7 @@ Sobre o limiar: 70% é média empírica de frota. Pela energia dos combustíveis
 Cruzando etanol e gasolina no mesmo posto, só 13 postos da amostra tinham os dois preços na janela. Paridade mediana de 76,9%: só 1 posto abaixo de 70% e 3 abaixo de 73%. Ou seja, mesmo caçando posto, etanol compensando é exceção nesta janela, não regra.
 
 Bairro ajuda mais: etanol médio de R$ 4,45 na Costa Azul e R$ 4,57 em Brotas/Nazaré, contra média da cidade de R$ 4,70. E bandeira branca aparece com gasolina média de R$ 6,18, abaixo de Vibra (R$ 6,41) e Ipiranga (R$ 6,49), mas a amostra é pequena e bairro confunde, então não fecho conclusão ainda.
+
+## O que ainda falta para fechar
+
+A janela de quatro semanas é curta. O próximo passo é a série mensal de 2026 da ANP para ver se a paridade de 73,8% é o normal do ano ou um momento, e normalizar os nomes de bairro antes de comparar regiões da cidade. Também quero custo por 1.000 km nos limiares de 68%, 70%, 73% e 75%, porque a regra dos 70% sozinha esconde o consumo real de cada carro.
