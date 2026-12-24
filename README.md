@@ -12,6 +12,7 @@ Aqui não tem dado de cliente. Quando o dado é sintético ou público, eu deixo
 | [02 — Rede varejista](projetos/02-rede-varejista/) | Quais lojas puxam o resultado de uma rede com 30 lojas | SQL |
 | [03 — Espera em ambulatório](projetos/03-espera-ambulatorio/) | Por que a espera da tarde é maior e onde as faltas pesam | SQL |
 | [04 — Etanol em Salvador](projetos/04-etanol-salvador/) | Etanol compensa em Salvador? Preços reais da ANP, paridade por posto e bairro | Python, SQL |
+| [05 — Marketing, leads e CRM](projetos/05-marketing-leads-crm/) | Qual canal traz cliente, não só lead? Funil Meta/Google/LinkedIn até o ganho no CRM | Python, SQL |
 
 ## O que eu uso no dia a dia
 
