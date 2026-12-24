@@ -74,3 +74,13 @@ Escrevi então o `python/testes_qualidade.py`, só com biblioteca padrão. Ele c
 Teste que nunca falha não prova nada, então adulterei cópias da base de propósito: troquei um `valor_total` por 999,99 e dupliquei um `id_venda`. Nas duas, o script parou apontando a linha. Na base de verdade, passa limpo.
 
 Uma decisão consciente: o total esperado está fixo no teste. Se um dia eu regenerar a base, o teste vai falhar — e é para falhar mesmo, me obrigando a reconferir cada número citado antes de atualizar a expectativa. Próximo passo aqui: fechar as conclusões do projeto.
+
+## Fechando a lojinha: o que eu faria com isso
+
+Juntando as peças: R$ 106.304,16 em 600 pedidos, ticket de R$ 177,17. WhatsApp (29,1% do faturamento) e site (28,2%) puxam a receita; a loja física fica com 20,5%. Tênis casual, mochila e calça jeans concentram a maior parte do valor.
+
+O achado que muda decisão continua sendo o desconto: nos itens caros ele derruba o ticket de 13% a 17% sem trazer unidade a mais; nos baratos, acompanha um pouco mais de unidade. Se eu fosse o dono, testaria segurar o desconto acima de certo preço por algumas semanas, medindo conversão e ticket contra o período anterior, e manteria o desconto nos itens de entrada, onde ele parece trabalhar.
+
+O que aprendi no caminho foi menos sobre varejo e mais sobre método: número citado precisa de base reproduzível (gerador com seed), de teste que falhe quando a base muda, e de cuidado para não chamar associação de causa. Base sintética, então nada aqui prova comportamento de cliente real — prova o raciocínio que eu levaria para a base de verdade.
+
+Se você tem uma loja e desconfia que o desconto está só comendo margem, me chama no LinkedIn: a gente destrincha por produto antes de cortar qualquer coisa.
