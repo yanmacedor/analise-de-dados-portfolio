@@ -9,3 +9,7 @@ Leitura inicial: Pix virou meio de pagamento do varejo (mediana P2B de R$ 25 na 
 Fontes: Relatório de Gestão do Pix 2023-2025 e Estatísticas de Meios de Pagamentos do BCB. Próximo passo: baixar a série mensal aberta e montar a comparação mês a mês.
 
 Trabalha com cobrança ou tesouraria e quer trocar ideia sobre mix Pix/boleto? Me chama no LinkedIn.
+
+## Ticket médio do boleto
+
+Com os agregados de 2025, o boleto médio fecha em torno de R$ 1.583 (R$ 6,46 trilhões / 4,08 bilhões), contra mediana P2B do Pix de R$ 25. São usos diferentes: Pix no varejo de ticket baixo, boleto na cobrança de ticket alto com vencimento. Os agregados estão em `dados/agregados_bcb.csv` com fonte por linha.
