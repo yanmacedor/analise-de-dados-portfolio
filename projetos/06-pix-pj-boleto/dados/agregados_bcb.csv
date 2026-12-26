@@ -1,0 +1,6 @@
+indicador,ano,valor,fonte
+pix_p2b_pct_transacoes,2025,43,BCB Relatorio Gestao Pix
+pix_b2b_pct_valor,2025,47,BCB Relatorio Gestao Pix
+usuarios_pj_milhoes,2025,12.8,BCB Relatorio Gestao Pix
+boletos_pagos_bilhoes,2025,4.08,BCB SILOC
+boletos_valor_trilhoes,2025,6.46,BCB SILOC
