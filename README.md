@@ -19,3 +19,4 @@ Aqui não tem dado de cliente. Quando o dado é sintético ou público, eu deixo
 Power BI e DAX para dashboard, SQL para consultar e validar, Python (pandas) para limpar e analisar, Excel quando a planilha é o caminho mais curto. Também estudo qualidade de dados e testes A/B.
 
 Contato pelo [LinkedIn](https://www.linkedin.com/in/yanfariasrodriguesmacedo).
+- [06 — Pix PJ x boleto (BCB)](projetos/06-pix-pj-boleto/README.md): o boleto morreu? Agregados do Banco Central.
