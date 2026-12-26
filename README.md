@@ -20,3 +20,4 @@ Power BI e DAX para dashboard, SQL para consultar e validar, Python (pandas) par
 
 Contato pelo [LinkedIn](https://www.linkedin.com/in/yanfariasrodriguesmacedo).
 - [06 — Pix PJ x boleto (BCB)](projetos/06-pix-pj-boleto/README.md): o boleto morreu? Agregados do Banco Central.
+- [07 — SLA de logística](projetos/07-sla-logistica/README.md): a transportadora barata sai cara?
