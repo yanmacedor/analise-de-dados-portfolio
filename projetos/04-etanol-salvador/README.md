@@ -24,6 +24,19 @@ Cruzando etanol e gasolina no mesmo posto, só 13 postos da amostra tinham os do
 
 Bairro ajuda mais: etanol médio de R$ 4,45 na Costa Azul e R$ 4,57 em Brotas/Nazaré, contra média da cidade de R$ 4,70. E bandeira branca aparece com gasolina média de R$ 6,18, abaixo de Vibra (R$ 6,41) e Ipiranga (R$ 6,49), mas a amostra é pequena e bairro confunde, então não fecho conclusão ainda.
 
-## O que ainda falta para fechar
+## Fechando a conta por 1.000 km
 
-A janela de quatro semanas é curta. O próximo passo é a série mensal de 2026 da ANP para ver se a paridade de 73,8% é o normal do ano ou um momento, e normalizar os nomes de bairro antes de comparar regiões da cidade. Também quero custo por 1.000 km nos limiares de 68%, 70%, 73% e 75%, porque a regra dos 70% sozinha esconde o consumo real de cada carro.
+Paridade em percentual não paga boleto, então traduzi para custo por distância em `python/custo_por_1000km.py`, usando as médias já publicadas aqui (etanol R$ 4,70/L, gasolina R$ 6,37/L) e uma premissa ilustrativa de 11 km/L na gasolina. O consumo no etanol entra como razão desse valor, porque é aí que os carros diferem:
+
+| Razão etanol/gasolina | Equilíbrio do etanol | Custo do etanol/1.000 km | Contra a gasolina (R$ 579,09) |
+|---|---|---|---|
+| 68% | R$ 4,33/L | R$ 628,34 | +R$ 49,25 |
+| 70% | R$ 4,46/L | R$ 610,39 | +R$ 31,30 |
+| 73% | R$ 4,65/L | R$ 585,31 | +R$ 6,21 |
+| 75% | R$ 4,78/L | R$ 569,70 | -R$ 9,39 |
+
+O que isso muda na leitura: na média da cidade, o etanol só compensa para um carro bem eficiente no etanol (razão de 75%). Mas o preço de equilíbrio mostra onde caçar: abaixo de R$ 4,46/L o etanol já empata na regra clássica dos 70%, e a média da Costa Azul na amostra foi R$ 4,45/L (paridade de 69,9% contra a gasolina média). O posto mais barato, a R$ 4,21/L, fica em 66,1% de paridade e compensa em qualquer um dos cenários. A decisão, então, não é "etanol ou gasolina em Salvador", é "neste posto, com o consumo do meu carro".
+
+Limite que continua valendo: quatro semanas de amostra da ANP não são o ano. Para dizer se a paridade de 73,8% é o normal de Salvador eu precisaria da série mensal de 2026 inteira e de normalizar os nomes de bairro antes de comparar regiões. Também não medi consumo de carro nenhum aqui: os 11 km/L e as razões são cenários, e o preço de equilíbrio é a parte que não depende dessa premissa.
+
+Se você trabalha com preço, varejo ou dado público e quer trocar ideia sobre como transformar uma regra de bolso em conta conferível, me chama no LinkedIn.
