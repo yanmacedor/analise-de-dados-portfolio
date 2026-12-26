@@ -24,3 +24,7 @@ Se eu fosse o analista dessa operação, minha recomendação seria testar mover
 Base sintética com regras que eu mesmo desenhei (score maior no LinkedIn, menor no Meta), então o resultado mostra o método, não o mercado. Numa operação real eu ligaria UTM + ID do lead no CRM, trataria deduplicação e janela de atribuição, e separaria custo de mídia de custo de ferramenta/equipe no CAC.
 
 Trabalha com marketing ou CRM e quer trocar ideia sobre funil e atribuição? Me chama no LinkedIn.
+
+## E por segmento?
+
+Recortei o mesmo funil por segmento (`sql/02_funil_por_segmento.sql`): saúde qualifica melhor (41,5% de MQL, 381 leads), varejo vem logo atrás (40,2%) mas fecha só 11 ganhos, o menor número. Ou seja, qualificar não é fechar: varejo gera MQL que não vira contrato na mesma proporção. Numa operação real eu investigaria tempo de resposta do vendedor por segmento antes de culpar a mídia.
