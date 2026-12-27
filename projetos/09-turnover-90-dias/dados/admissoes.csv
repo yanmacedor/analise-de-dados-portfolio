@@ -1,0 +1,1201 @@
+id_colaborador,data_admissao,area,turno,canal_contratacao,faixa_salarial,data_desligamento
+1,2026-02-24,Atendimento,Tarde,Processo interno,"R$ 2,5–4 mil",
+2,2025-10-04,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-10-16
+3,2026-05-01,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",
+4,2025-08-02,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",2025-08-09
+5,2026-04-29,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,
+6,2025-11-20,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",
+7,2025-10-26,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+8,2025-07-09,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",2026-01-23
+9,2025-08-07,Atendimento,Noite,Site de vagas,R$ 4–7 mil,
+10,2026-01-26,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+11,2026-02-24,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+12,2025-09-06,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+13,2026-04-30,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",
+14,2026-04-22,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-07-21
+15,2025-11-29,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-06-14
+16,2025-09-04,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+17,2025-09-17,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",
+18,2026-05-19,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+19,2026-02-01,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,2026-02-05
+20,2026-05-02,Operações,Tarde,Indicação,"Até R$ 2,5 mil",
+21,2026-05-12,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+22,2026-01-27,Comercial,Comercial,Indicação,R$ 4–7 mil,2026-07-27
+23,2026-01-02,Atendimento,Tarde,Indicação,R$ 4–7 mil,2026-01-22
+24,2026-04-26,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+25,2025-07-18,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2025-08-20
+26,2025-08-07,Operações,Comercial,Indicação,"Até R$ 2,5 mil",2025-09-02
+27,2026-06-26,Administrativo,Comercial,Consultoria,R$ 4–7 mil,
+28,2026-01-30,Atendimento,Tarde,Processo interno,"Até R$ 2,5 mil",
+29,2026-04-25,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-04-28
+30,2026-01-30,Comercial,Comercial,Processo interno,Acima de R$ 7 mil,
+31,2026-03-21,Atendimento,Noite,Indicação,Acima de R$ 7 mil,2026-04-20
+32,2026-05-11,Operações,Noite,Indicação,"Até R$ 2,5 mil",
+33,2026-03-23,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2026-06-07
+34,2025-11-06,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-11-25
+35,2026-04-25,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+36,2026-06-30,Atendimento,Noite,Consultoria,"R$ 2,5–4 mil",2026-09-28
+37,2026-01-28,Operações,Comercial,Processo interno,R$ 4–7 mil,
+38,2026-05-16,Comercial,Comercial,Consultoria,R$ 4–7 mil,2026-08-31
+39,2026-06-28,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+40,2025-10-06,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-12-02
+41,2026-05-19,Comercial,Comercial,Consultoria,R$ 4–7 mil,2026-05-23
+42,2025-10-11,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+43,2025-07-19,Comercial,Comercial,Site de vagas,R$ 4–7 mil,2025-07-30
+44,2025-09-20,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",
+45,2025-09-05,Operações,Noite,Consultoria,"Até R$ 2,5 mil",
+46,2025-12-23,Atendimento,Tarde,Consultoria,"R$ 2,5–4 mil",
+47,2025-09-02,Operações,Noite,Consultoria,"Até R$ 2,5 mil",2025-11-15
+48,2025-12-12,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+49,2026-04-08,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+50,2025-07-18,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2025-08-01
+51,2026-03-23,Atendimento,Noite,Processo interno,Acima de R$ 7 mil,
+52,2026-02-10,Atendimento,Tarde,Consultoria,"R$ 2,5–4 mil",
+53,2025-12-07,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",
+54,2025-11-17,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+55,2025-07-23,Atendimento,Tarde,Indicação,"Até R$ 2,5 mil",
+56,2026-04-02,Atendimento,Tarde,Indicação,Acima de R$ 7 mil,
+57,2026-02-08,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+58,2025-07-16,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+59,2025-11-23,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+60,2026-03-19,Operações,Tarde,Indicação,Acima de R$ 7 mil,
+61,2026-05-12,Operações,Tarde,Consultoria,"R$ 2,5–4 mil",2026-05-20
+62,2025-09-08,Atendimento,Noite,Site de vagas,R$ 4–7 mil,2025-10-22
+63,2025-12-09,Administrativo,Comercial,Site de vagas,"R$ 2,5–4 mil",
+64,2025-10-31,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",2026-08-16
+65,2026-06-26,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",2026-07-13
+66,2026-01-01,Operações,Tarde,Site de vagas,R$ 4–7 mil,2026-01-24
+67,2025-08-06,Atendimento,Tarde,Indicação,Acima de R$ 7 mil,2026-08-14
+68,2025-09-19,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+69,2025-08-09,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+70,2026-01-08,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",2026-02-16
+71,2026-01-24,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",
+72,2026-06-26,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,
+73,2025-12-22,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+74,2026-01-24,Comercial,Comercial,Consultoria,R$ 4–7 mil,2026-02-06
+75,2026-01-24,Comercial,Comercial,Consultoria,R$ 4–7 mil,
+76,2026-05-24,Operações,Comercial,Processo interno,R$ 4–7 mil,
+77,2026-03-30,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,2026-04-23
+78,2026-01-19,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",2026-06-14
+79,2025-10-09,Operações,Comercial,Indicação,R$ 4–7 mil,2026-05-20
+80,2026-01-29,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+81,2025-08-09,Comercial,Comercial,Consultoria,"Até R$ 2,5 mil",
+82,2025-09-25,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",
+83,2026-01-21,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+84,2026-06-05,Atendimento,Comercial,Processo interno,"Até R$ 2,5 mil",
+85,2026-05-21,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,2026-07-05
+86,2026-04-24,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+87,2026-03-02,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+88,2026-02-25,Atendimento,Noite,Consultoria,"R$ 2,5–4 mil",2026-05-26
+89,2026-05-16,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",
+90,2025-09-10,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+91,2026-01-03,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+92,2025-10-31,Administrativo,Comercial,Consultoria,R$ 4–7 mil,
+93,2025-12-31,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+94,2025-10-06,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+95,2025-08-01,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",2025-08-11
+96,2026-04-04,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+97,2026-03-03,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,
+98,2025-08-08,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+99,2025-09-16,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,
+100,2025-10-03,Operações,Tarde,Consultoria,"Até R$ 2,5 mil",
+101,2026-02-07,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+102,2025-10-18,Operações,Tarde,Indicação,R$ 4–7 mil,
+103,2025-09-12,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,2025-10-17
+104,2026-04-18,Atendimento,Comercial,Consultoria,R$ 4–7 mil,
+105,2025-12-10,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",2026-03-10
+106,2026-06-12,Operações,Noite,Indicação,"R$ 2,5–4 mil",
+107,2026-01-16,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+108,2025-11-22,Operações,Tarde,Processo interno,"Até R$ 2,5 mil",
+109,2026-05-30,Atendimento,Tarde,Processo interno,R$ 4–7 mil,
+110,2025-08-11,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+111,2026-05-29,Operações,Tarde,Indicação,Acima de R$ 7 mil,
+112,2026-02-21,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+113,2026-04-02,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,2026-07-25
+114,2025-12-26,Comercial,Comercial,Processo interno,"Até R$ 2,5 mil",
+115,2026-05-24,Tecnologia,Comercial,Processo interno,"Até R$ 2,5 mil",2026-06-08
+116,2026-02-01,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+117,2025-09-24,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+118,2025-08-28,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2025-09-03
+119,2025-07-09,Administrativo,Comercial,Consultoria,"Até R$ 2,5 mil",
+120,2026-04-28,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-06-08
+121,2025-12-07,Atendimento,Noite,Site de vagas,Acima de R$ 7 mil,
+122,2026-01-23,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+123,2025-09-07,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+124,2025-10-30,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+125,2025-09-19,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+126,2026-05-23,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",
+127,2025-09-15,Operações,Tarde,Indicação,"Até R$ 2,5 mil",2026-05-02
+128,2025-08-12,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+129,2026-06-15,Operações,Comercial,Indicação,"R$ 2,5–4 mil",2026-08-11
+130,2025-12-07,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+131,2025-08-04,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+132,2025-09-01,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,2026-06-12
+133,2025-07-06,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+134,2026-05-18,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+135,2026-04-11,Administrativo,Comercial,Consultoria,"R$ 2,5–4 mil",
+136,2025-11-18,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+137,2026-05-15,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",2026-06-21
+138,2026-04-30,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",
+139,2025-08-07,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+140,2026-06-19,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,
+141,2026-05-10,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+142,2025-07-10,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+143,2026-01-10,Comercial,Comercial,Indicação,R$ 4–7 mil,
+144,2025-09-20,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+145,2025-09-11,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+146,2025-08-12,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2025-09-02
+147,2026-01-01,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+148,2026-04-18,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+149,2025-12-19,Operações,Tarde,Processo interno,"Até R$ 2,5 mil",
+150,2026-04-20,Operações,Noite,Indicação,"Até R$ 2,5 mil",
+151,2026-06-03,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,2026-07-19
+152,2025-07-09,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-07-26
+153,2025-09-27,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+154,2025-07-20,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+155,2026-02-26,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+156,2026-02-23,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+157,2025-08-28,Tecnologia,Comercial,Indicação,Acima de R$ 7 mil,
+158,2025-11-29,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,
+159,2026-04-30,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,
+160,2026-03-01,Operações,Noite,Processo interno,"R$ 2,5–4 mil",
+161,2025-08-05,Atendimento,Tarde,Processo interno,R$ 4–7 mil,
+162,2025-09-23,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+163,2025-09-05,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+164,2025-12-14,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+165,2025-12-30,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+166,2026-03-13,Operações,Noite,Site de vagas,Acima de R$ 7 mil,2026-04-30
+167,2026-06-20,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+168,2026-05-22,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",
+169,2025-07-26,Atendimento,Comercial,Processo interno,R$ 4–7 mil,
+170,2026-02-01,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+171,2025-08-31,Atendimento,Comercial,Consultoria,"R$ 2,5–4 mil",
+172,2025-11-29,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+173,2025-10-01,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+174,2025-08-07,Atendimento,Comercial,Processo interno,R$ 4–7 mil,2026-09-09
+175,2025-09-23,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+176,2025-09-16,Operações,Tarde,Indicação,Acima de R$ 7 mil,2026-08-09
+177,2025-08-02,Operações,Noite,Indicação,R$ 4–7 mil,
+178,2025-11-27,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+179,2026-02-09,Atendimento,Tarde,Indicação,R$ 4–7 mil,2026-02-28
+180,2025-10-29,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+181,2025-07-27,Operações,Comercial,Processo interno,"R$ 2,5–4 mil",
+182,2026-02-08,Operações,Tarde,Site de vagas,"Até R$ 2,5 mil",
+183,2026-04-05,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",
+184,2026-05-15,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+185,2025-11-08,Operações,Noite,Indicação,Acima de R$ 7 mil,2025-11-30
+186,2025-10-19,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+187,2025-09-13,Atendimento,Tarde,Processo interno,"Até R$ 2,5 mil",
+188,2025-08-16,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+189,2026-06-14,Administrativo,Comercial,Processo interno,"R$ 2,5–4 mil",
+190,2026-01-31,Operações,Comercial,Consultoria,R$ 4–7 mil,
+191,2025-10-20,Operações,Noite,Processo interno,"Até R$ 2,5 mil",2025-11-06
+192,2026-04-29,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+193,2026-01-10,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+194,2026-03-03,Operações,Tarde,Consultoria,Acima de R$ 7 mil,2026-03-11
+195,2026-03-08,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+196,2026-06-19,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+197,2026-04-17,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,
+198,2026-01-01,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",2026-01-10
+199,2025-08-12,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+200,2025-07-29,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+201,2025-07-17,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,2025-08-03
+202,2025-11-11,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+203,2026-06-30,Operações,Comercial,Indicação,R$ 4–7 mil,
+204,2025-10-19,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,2025-12-19
+205,2025-11-30,Atendimento,Noite,Processo interno,R$ 4–7 mil,2026-06-19
+206,2026-01-08,Comercial,Comercial,Processo interno,"Até R$ 2,5 mil",
+207,2026-03-10,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+208,2026-01-23,Operações,Tarde,Indicação,R$ 4–7 mil,
+209,2025-08-17,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+210,2025-12-05,Atendimento,Comercial,Consultoria,"Até R$ 2,5 mil",2026-09-22
+211,2025-07-28,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+212,2025-07-13,Atendimento,Comercial,Indicação,R$ 4–7 mil,2025-07-26
+213,2025-10-04,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+214,2026-04-21,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+215,2026-01-27,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,2026-06-01
+216,2026-01-14,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,2026-01-19
+217,2025-09-15,Operações,Comercial,Processo interno,R$ 4–7 mil,
+218,2025-07-01,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",
+219,2026-04-07,Operações,Comercial,Site de vagas,R$ 4–7 mil,2026-06-02
+220,2025-10-15,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+221,2026-05-15,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+222,2026-03-31,Atendimento,Comercial,Consultoria,R$ 4–7 mil,
+223,2025-09-03,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+224,2026-02-17,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+225,2025-07-28,Operações,Noite,Consultoria,Acima de R$ 7 mil,
+226,2026-06-15,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+227,2026-04-17,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+228,2025-09-21,Comercial,Comercial,Consultoria,R$ 4–7 mil,2025-10-07
+229,2026-04-26,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+230,2026-06-06,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+231,2025-07-22,Operações,Tarde,Indicação,"Até R$ 2,5 mil",2025-08-06
+232,2026-03-05,Atendimento,Noite,Consultoria,Acima de R$ 7 mil,2026-03-08
+233,2025-11-23,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+234,2026-01-16,Comercial,Comercial,Processo interno,R$ 4–7 mil,
+235,2025-09-28,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+236,2025-09-16,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+237,2025-08-11,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+238,2025-12-06,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,2026-08-26
+239,2026-01-26,Operações,Tarde,Processo interno,Acima de R$ 7 mil,
+240,2026-05-15,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,2026-05-22
+241,2026-02-12,Tecnologia,Comercial,Processo interno,"Até R$ 2,5 mil",
+242,2025-08-30,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+243,2026-03-21,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+244,2026-03-27,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+245,2025-08-21,Atendimento,Noite,Consultoria,Acima de R$ 7 mil,
+246,2026-04-22,Operações,Noite,Indicação,R$ 4–7 mil,2026-05-05
+247,2026-05-17,Atendimento,Comercial,Processo interno,R$ 4–7 mil,
+248,2025-11-13,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+249,2025-10-14,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-10-18
+250,2026-01-21,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+251,2025-10-13,Administrativo,Comercial,Consultoria,"Até R$ 2,5 mil",2025-10-20
+252,2025-12-12,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+253,2025-11-17,Atendimento,Tarde,Processo interno,R$ 4–7 mil,2025-12-03
+254,2026-03-26,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+255,2026-05-12,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+256,2026-06-19,Atendimento,Tarde,Indicação,Acima de R$ 7 mil,
+257,2026-05-04,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,2026-08-19
+258,2025-12-14,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,2026-01-04
+259,2026-02-26,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+260,2025-08-26,Comercial,Comercial,Processo interno,"R$ 2,5–4 mil",
+261,2026-03-19,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+262,2025-11-06,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+263,2025-11-21,Atendimento,Noite,Indicação,"Até R$ 2,5 mil",
+264,2025-11-01,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",2025-11-23
+265,2025-08-03,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+266,2025-10-21,Operações,Comercial,Processo interno,"R$ 2,5–4 mil",
+267,2026-06-15,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",
+268,2025-12-09,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+269,2025-12-21,Atendimento,Noite,Site de vagas,R$ 4–7 mil,
+270,2025-10-16,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+271,2025-12-24,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+272,2026-01-01,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+273,2026-05-10,Operações,Tarde,Site de vagas,"Até R$ 2,5 mil",
+274,2026-06-26,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+275,2025-08-10,Operações,Noite,Indicação,Acima de R$ 7 mil,
+276,2026-02-15,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,
+277,2025-11-27,Operações,Comercial,Processo interno,"Até R$ 2,5 mil",2026-07-01
+278,2025-11-06,Atendimento,Comercial,Processo interno,"Até R$ 2,5 mil",
+279,2026-04-29,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+280,2026-01-03,Tecnologia,Comercial,Indicação,R$ 4–7 mil,2026-01-04
+281,2025-07-12,Administrativo,Comercial,Consultoria,"Até R$ 2,5 mil",
+282,2026-06-09,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+283,2025-10-26,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+284,2026-06-01,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+285,2025-08-19,Atendimento,Noite,Site de vagas,R$ 4–7 mil,2026-02-11
+286,2026-02-28,Comercial,Comercial,Processo interno,Acima de R$ 7 mil,
+287,2025-07-13,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-07-31
+288,2026-03-17,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+289,2025-12-05,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+290,2026-04-28,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,
+291,2026-03-15,Operações,Noite,Consultoria,"R$ 2,5–4 mil",2026-06-13
+292,2025-08-30,Atendimento,Tarde,Consultoria,"Até R$ 2,5 mil",2026-02-15
+293,2025-09-19,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,
+294,2026-05-26,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+295,2025-08-27,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+296,2025-09-09,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",
+297,2025-11-10,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,2025-11-13
+298,2025-08-29,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",2025-10-26
+299,2025-10-23,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+300,2026-03-27,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+301,2026-01-04,Operações,Tarde,Processo interno,R$ 4–7 mil,
+302,2025-10-03,Operações,Tarde,Indicação,R$ 4–7 mil,
+303,2025-11-16,Operações,Comercial,Indicação,R$ 4–7 mil,
+304,2025-08-13,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+305,2025-11-24,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",
+306,2025-12-22,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",2026-07-09
+307,2025-12-19,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+308,2025-09-10,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+309,2025-08-06,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+310,2025-08-27,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+311,2026-01-29,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+312,2026-02-07,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+313,2026-03-04,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",2026-04-17
+314,2025-07-08,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+315,2026-02-17,Atendimento,Noite,Site de vagas,R$ 4–7 mil,
+316,2026-06-26,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+317,2026-04-21,Operações,Comercial,Consultoria,R$ 4–7 mil,2026-07-12
+318,2026-05-13,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,2026-05-20
+319,2026-03-07,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-03-14
+320,2025-09-15,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-10-24
+321,2025-12-30,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",2026-06-18
+322,2026-05-09,Administrativo,Comercial,Consultoria,"R$ 2,5–4 mil",
+323,2026-06-18,Atendimento,Noite,Processo interno,R$ 4–7 mil,
+324,2025-11-13,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",2025-11-28
+325,2025-11-07,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+326,2026-03-18,Operações,Comercial,Indicação,"R$ 2,5–4 mil",2026-04-03
+327,2025-09-22,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+328,2026-05-30,Operações,Comercial,Consultoria,Acima de R$ 7 mil,
+329,2025-10-19,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+330,2026-04-08,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+331,2025-08-31,Operações,Comercial,Processo interno,R$ 4–7 mil,
+332,2026-06-07,Tecnologia,Comercial,Indicação,Acima de R$ 7 mil,
+333,2026-03-24,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",
+334,2025-10-10,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+335,2026-04-12,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+336,2026-06-25,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+337,2025-07-11,Tecnologia,Comercial,Processo interno,R$ 4–7 mil,
+338,2026-03-23,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+339,2025-07-13,Operações,Noite,Processo interno,"R$ 2,5–4 mil",
+340,2026-04-23,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+341,2026-01-19,Operações,Comercial,Consultoria,R$ 4–7 mil,
+342,2025-11-01,Operações,Comercial,Processo interno,R$ 4–7 mil,
+343,2026-01-29,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,2026-02-04
+344,2025-10-03,Atendimento,Comercial,Processo interno,R$ 4–7 mil,
+345,2025-07-12,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,2025-07-21
+346,2025-07-18,Atendimento,Tarde,Indicação,"Até R$ 2,5 mil",
+347,2026-02-12,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+348,2026-01-15,Atendimento,Comercial,Processo interno,"R$ 2,5–4 mil",
+349,2025-11-24,Operações,Tarde,Site de vagas,"Até R$ 2,5 mil",
+350,2026-03-13,Atendimento,Noite,Indicação,Acima de R$ 7 mil,2026-06-11
+351,2025-10-14,Administrativo,Comercial,Indicação,"R$ 2,5–4 mil",
+352,2025-09-08,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+353,2026-06-08,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+354,2025-08-06,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+355,2025-11-18,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+356,2025-08-17,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-08-26
+357,2026-06-12,Administrativo,Comercial,Processo interno,R$ 4–7 mil,
+358,2026-03-05,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+359,2025-07-20,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",2025-10-18
+360,2025-11-22,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",2025-11-29
+361,2026-02-03,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+362,2025-12-03,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+363,2025-12-10,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+364,2026-03-09,Atendimento,Tarde,Indicação,"R$ 2,5–4 mil",2026-06-05
+365,2025-09-26,Atendimento,Tarde,Processo interno,Acima de R$ 7 mil,
+366,2025-08-19,Operações,Noite,Indicação,"Até R$ 2,5 mil",2026-07-21
+367,2026-01-11,Atendimento,Noite,Site de vagas,Acima de R$ 7 mil,
+368,2026-02-22,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,2026-03-07
+369,2026-04-02,Operações,Comercial,Indicação,"R$ 2,5–4 mil",2026-07-27
+370,2025-10-08,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+371,2026-03-04,Atendimento,Comercial,Indicação,R$ 4–7 mil,2026-03-17
+372,2026-06-19,Administrativo,Comercial,Site de vagas,"R$ 2,5–4 mil",
+373,2026-06-30,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+374,2025-07-23,Operações,Comercial,Consultoria,R$ 4–7 mil,2026-07-11
+375,2026-01-21,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",
+376,2025-11-10,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+377,2025-11-11,Operações,Tarde,Consultoria,"R$ 2,5–4 mil",
+378,2026-02-09,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+379,2026-03-09,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",2026-04-18
+380,2025-10-26,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",
+381,2025-12-09,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+382,2025-08-22,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+383,2026-02-23,Operações,Noite,Site de vagas,R$ 4–7 mil,
+384,2025-08-19,Operações,Noite,Indicação,Acima de R$ 7 mil,
+385,2025-11-25,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-12-23
+386,2025-12-29,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+387,2025-08-10,Operações,Noite,Consultoria,Acima de R$ 7 mil,2025-08-29
+388,2026-05-25,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+389,2025-08-14,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",2025-09-30
+390,2025-11-17,Comercial,Comercial,Indicação,R$ 4–7 mil,
+391,2025-07-30,Operações,Tarde,Indicação,"Até R$ 2,5 mil",
+392,2025-11-07,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",2026-03-14
+393,2025-09-04,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+394,2026-05-12,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",
+395,2026-01-13,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,2026-01-29
+396,2025-11-03,Comercial,Comercial,Indicação,R$ 4–7 mil,
+397,2025-12-19,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+398,2025-10-07,Comercial,Comercial,Consultoria,R$ 4–7 mil,
+399,2026-02-17,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+400,2026-02-19,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+401,2026-03-16,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+402,2025-10-25,Tecnologia,Comercial,Indicação,Acima de R$ 7 mil,
+403,2025-08-13,Atendimento,Tarde,Indicação,R$ 4–7 mil,
+404,2025-12-24,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+405,2025-10-09,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+406,2026-01-17,Atendimento,Noite,Consultoria,R$ 4–7 mil,2026-04-17
+407,2025-11-06,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+408,2026-04-26,Atendimento,Noite,Indicação,"Até R$ 2,5 mil",
+409,2026-03-11,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,
+410,2026-02-01,Comercial,Comercial,Indicação,Acima de R$ 7 mil,2026-05-27
+411,2025-07-12,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",
+412,2026-06-19,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+413,2026-04-03,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+414,2026-05-09,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+415,2025-07-14,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+416,2025-11-27,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+417,2025-10-20,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+418,2026-05-08,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",
+419,2026-05-28,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+420,2025-10-02,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",
+421,2025-12-11,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,
+422,2026-06-22,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+423,2026-03-09,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+424,2026-06-22,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+425,2025-12-13,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-01-31
+426,2025-11-05,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+427,2025-11-15,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-11-21
+428,2026-05-15,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+429,2026-02-25,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+430,2026-05-28,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+431,2026-04-12,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,
+432,2026-04-24,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+433,2026-04-05,Operações,Comercial,Processo interno,"Até R$ 2,5 mil",
+434,2025-08-08,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+435,2025-08-26,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+436,2026-06-29,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",2026-07-19
+437,2026-02-14,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",
+438,2026-05-06,Operações,Tarde,Processo interno,R$ 4–7 mil,2026-06-21
+439,2026-05-23,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-05-30
+440,2025-07-18,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+441,2026-02-28,Comercial,Comercial,Consultoria,R$ 4–7 mil,
+442,2025-12-11,Administrativo,Comercial,Consultoria,"Até R$ 2,5 mil",
+443,2026-06-02,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+444,2026-04-29,Atendimento,Tarde,Indicação,"Até R$ 2,5 mil",
+445,2025-11-26,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+446,2026-05-18,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+447,2026-01-13,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-01-23
+448,2025-12-16,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",
+449,2026-05-26,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+450,2025-07-18,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-08-03
+451,2025-09-22,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+452,2026-05-11,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,2026-05-12
+453,2025-12-23,Operações,Tarde,Indicação,"Até R$ 2,5 mil",
+454,2026-02-16,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",2026-02-24
+455,2026-01-26,Operações,Noite,Consultoria,"Até R$ 2,5 mil",2026-02-22
+456,2026-05-11,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",2026-07-03
+457,2025-11-26,Atendimento,Tarde,Consultoria,"R$ 2,5–4 mil",
+458,2026-06-27,Operações,Noite,Processo interno,R$ 4–7 mil,2026-07-31
+459,2025-08-20,Operações,Comercial,Consultoria,"R$ 2,5–4 mil",
+460,2025-12-22,Comercial,Comercial,Consultoria,"Até R$ 2,5 mil",
+461,2026-01-02,Comercial,Comercial,Consultoria,R$ 4–7 mil,
+462,2026-06-01,Administrativo,Comercial,Consultoria,R$ 4–7 mil,
+463,2026-06-01,Atendimento,Tarde,Indicação,R$ 4–7 mil,2026-07-03
+464,2025-11-15,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",
+465,2025-10-06,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+466,2025-07-01,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+467,2026-02-06,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+468,2026-06-10,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+469,2026-04-02,Operações,Tarde,Consultoria,"R$ 2,5–4 mil",
+470,2026-02-01,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+471,2025-07-30,Atendimento,Tarde,Processo interno,"R$ 2,5–4 mil",
+472,2026-04-07,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",
+473,2025-08-21,Operações,Tarde,Site de vagas,"Até R$ 2,5 mil",2025-08-27
+474,2026-06-24,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+475,2026-02-04,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",
+476,2025-11-24,Comercial,Comercial,Processo interno,Acima de R$ 7 mil,
+477,2025-11-12,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+478,2026-05-07,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+479,2026-01-18,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+480,2025-08-11,Comercial,Comercial,Consultoria,"Até R$ 2,5 mil",2026-06-02
+481,2026-02-13,Administrativo,Comercial,Processo interno,"R$ 2,5–4 mil",
+482,2025-11-29,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+483,2025-09-25,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+484,2026-04-17,Operações,Noite,Consultoria,Acima de R$ 7 mil,
+485,2025-07-25,Operações,Noite,Indicação,"Até R$ 2,5 mil",
+486,2026-02-26,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+487,2025-09-30,Tecnologia,Comercial,Processo interno,Acima de R$ 7 mil,
+488,2025-09-19,Operações,Tarde,Indicação,R$ 4–7 mil,
+489,2025-07-21,Operações,Comercial,Processo interno,R$ 4–7 mil,
+490,2025-09-25,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+491,2025-10-23,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+492,2026-05-26,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+493,2025-09-04,Operações,Noite,Site de vagas,Acima de R$ 7 mil,2025-09-27
+494,2026-01-27,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,
+495,2026-06-18,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+496,2026-01-13,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+497,2026-01-10,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+498,2025-08-18,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,
+499,2026-02-03,Administrativo,Comercial,Consultoria,Acima de R$ 7 mil,
+500,2025-12-14,Operações,Tarde,Consultoria,"Até R$ 2,5 mil",
+501,2025-11-01,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+502,2025-11-10,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+503,2026-04-12,Operações,Noite,Indicação,"R$ 2,5–4 mil",
+504,2026-04-22,Atendimento,Comercial,Processo interno,"Até R$ 2,5 mil",
+505,2026-02-28,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-03-12
+506,2026-03-21,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+507,2025-09-21,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+508,2025-11-21,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+509,2025-07-01,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+510,2026-04-29,Operações,Comercial,Consultoria,R$ 4–7 mil,
+511,2025-11-09,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-11-30
+512,2026-03-08,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,2026-06-06
+513,2026-06-04,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+514,2025-08-31,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+515,2025-09-04,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,2026-04-28
+516,2026-01-06,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+517,2025-09-17,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,2025-10-03
+518,2026-02-03,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+519,2025-12-07,Operações,Comercial,Site de vagas,R$ 4–7 mil,2026-09-19
+520,2025-10-27,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+521,2025-08-16,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+522,2025-11-12,Atendimento,Comercial,Indicação,R$ 4–7 mil,2026-07-13
+523,2025-09-26,Administrativo,Comercial,Processo interno,"R$ 2,5–4 mil",
+524,2026-04-27,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+525,2025-07-26,Tecnologia,Comercial,Site de vagas,Acima de R$ 7 mil,
+526,2026-01-29,Atendimento,Comercial,Consultoria,R$ 4–7 mil,2026-02-08
+527,2025-12-05,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+528,2026-01-05,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,2026-02-10
+529,2026-05-15,Atendimento,Tarde,Indicação,R$ 4–7 mil,2026-05-27
+530,2026-05-01,Operações,Comercial,Consultoria,R$ 4–7 mil,2026-07-08
+531,2026-01-31,Operações,Comercial,Indicação,Acima de R$ 7 mil,2026-03-22
+532,2026-01-16,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+533,2026-03-31,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+534,2026-04-01,Tecnologia,Comercial,Consultoria,"Até R$ 2,5 mil",
+535,2026-04-24,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",2026-05-21
+536,2025-08-27,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+537,2026-06-20,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",
+538,2026-04-28,Atendimento,Comercial,Processo interno,"Até R$ 2,5 mil",
+539,2026-04-23,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+540,2026-04-09,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+541,2025-09-07,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+542,2026-05-26,Comercial,Comercial,Indicação,R$ 4–7 mil,
+543,2025-10-16,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+544,2025-08-30,Comercial,Comercial,Indicação,R$ 4–7 mil,
+545,2026-04-24,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+546,2026-06-24,Administrativo,Comercial,Site de vagas,"R$ 2,5–4 mil",
+547,2025-08-29,Operações,Noite,Indicação,Acima de R$ 7 mil,
+548,2026-04-17,Tecnologia,Comercial,Consultoria,"Até R$ 2,5 mil",
+549,2026-03-07,Operações,Comercial,Consultoria,Acima de R$ 7 mil,2026-04-05
+550,2025-12-10,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+551,2026-01-24,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+552,2025-09-19,Atendimento,Noite,Consultoria,"R$ 2,5–4 mil",2025-10-06
+553,2026-01-29,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",
+554,2026-06-27,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+555,2026-06-05,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+556,2025-08-07,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+557,2026-05-23,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,2026-07-21
+558,2026-05-16,Atendimento,Comercial,Consultoria,"R$ 2,5–4 mil",
+559,2025-10-16,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+560,2025-12-27,Comercial,Comercial,Site de vagas,R$ 4–7 mil,2026-01-23
+561,2025-12-04,Operações,Tarde,Indicação,"Até R$ 2,5 mil",
+562,2025-12-21,Atendimento,Comercial,Consultoria,R$ 4–7 mil,
+563,2026-06-18,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+564,2026-01-25,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+565,2025-07-29,Tecnologia,Comercial,Consultoria,"Até R$ 2,5 mil",
+566,2026-05-12,Tecnologia,Comercial,Processo interno,Acima de R$ 7 mil,
+567,2025-12-08,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+568,2025-11-10,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2025-11-16
+569,2026-06-06,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+570,2025-11-07,Tecnologia,Comercial,Processo interno,"Até R$ 2,5 mil",
+571,2025-10-23,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+572,2026-03-12,Tecnologia,Comercial,Indicação,Acima de R$ 7 mil,
+573,2026-03-27,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",2026-04-17
+574,2026-04-23,Operações,Comercial,Site de vagas,R$ 4–7 mil,2026-05-17
+575,2025-11-28,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+576,2025-08-16,Operações,Noite,Indicação,Acima de R$ 7 mil,
+577,2026-05-10,Operações,Comercial,Indicação,R$ 4–7 mil,
+578,2025-07-15,Operações,Comercial,Indicação,Acima de R$ 7 mil,2025-08-12
+579,2025-10-05,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",
+580,2025-11-02,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",
+581,2025-08-24,Operações,Comercial,Processo interno,"Até R$ 2,5 mil",
+582,2025-10-19,Tecnologia,Comercial,Consultoria,"Até R$ 2,5 mil",2025-10-31
+583,2025-12-30,Operações,Noite,Consultoria,"R$ 2,5–4 mil",2026-03-30
+584,2025-08-19,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+585,2025-09-02,Atendimento,Noite,Indicação,R$ 4–7 mil,2025-09-18
+586,2026-02-15,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+587,2025-11-22,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+588,2026-05-20,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+589,2025-08-02,Administrativo,Comercial,Indicação,"R$ 2,5–4 mil",
+590,2026-02-27,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+591,2025-11-23,Atendimento,Noite,Indicação,"R$ 2,5–4 mil",2025-12-22
+592,2026-03-25,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2026-05-29
+593,2026-03-10,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",
+594,2026-02-20,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+595,2025-11-27,Operações,Tarde,Processo interno,R$ 4–7 mil,
+596,2026-04-18,Operações,Tarde,Processo interno,"Até R$ 2,5 mil",
+597,2026-03-03,Atendimento,Noite,Consultoria,Acima de R$ 7 mil,
+598,2025-09-01,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",
+599,2025-09-09,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,2025-09-12
+600,2025-08-07,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+601,2026-05-11,Tecnologia,Comercial,Processo interno,"Até R$ 2,5 mil",
+602,2025-09-08,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+603,2026-03-20,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",2026-03-28
+604,2026-01-22,Atendimento,Comercial,Consultoria,R$ 4–7 mil,2026-01-23
+605,2026-03-28,Operações,Tarde,Processo interno,R$ 4–7 mil,
+606,2026-06-13,Operações,Comercial,Consultoria,"R$ 2,5–4 mil",2026-07-09
+607,2025-11-09,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-04-07
+608,2025-10-06,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+609,2026-05-18,Operações,Comercial,Processo interno,"R$ 2,5–4 mil",
+610,2025-12-13,Comercial,Comercial,Site de vagas,R$ 4–7 mil,2026-01-12
+611,2025-10-24,Operações,Tarde,Consultoria,"Até R$ 2,5 mil",
+612,2026-03-23,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",
+613,2026-04-09,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+614,2025-07-11,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+615,2026-06-21,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",2026-07-02
+616,2025-09-27,Operações,Tarde,Indicação,Acima de R$ 7 mil,
+617,2026-03-26,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+618,2026-04-08,Atendimento,Noite,Site de vagas,R$ 4–7 mil,
+619,2026-04-08,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,2026-07-07
+620,2026-02-10,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",2026-02-11
+621,2026-03-06,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+622,2025-08-16,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+623,2025-09-24,Atendimento,Noite,Site de vagas,R$ 4–7 mil,
+624,2026-06-30,Operações,Noite,Indicação,"R$ 2,5–4 mil",2026-07-27
+625,2026-02-17,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,2026-05-18
+626,2025-12-30,Operações,Tarde,Processo interno,"Até R$ 2,5 mil",
+627,2026-04-10,Comercial,Comercial,Processo interno,Acima de R$ 7 mil,2026-05-07
+628,2025-11-16,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",
+629,2025-12-24,Administrativo,Comercial,Indicação,"R$ 2,5–4 mil",
+630,2025-11-16,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+631,2025-12-19,Operações,Noite,Site de vagas,Acima de R$ 7 mil,
+632,2026-05-15,Atendimento,Noite,Site de vagas,Acima de R$ 7 mil,2026-07-20
+633,2026-04-07,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",
+634,2025-09-02,Comercial,Comercial,Indicação,R$ 4–7 mil,2025-09-04
+635,2026-03-11,Administrativo,Comercial,Consultoria,"R$ 2,5–4 mil",
+636,2026-02-28,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+637,2025-10-31,Atendimento,Noite,Site de vagas,"Até R$ 2,5 mil",
+638,2025-09-20,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+639,2025-07-29,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-08-21
+640,2025-07-17,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,
+641,2026-05-27,Operações,Tarde,Indicação,"Até R$ 2,5 mil",
+642,2025-11-12,Operações,Comercial,Indicação,R$ 4–7 mil,
+643,2026-05-15,Operações,Tarde,Processo interno,"R$ 2,5–4 mil",
+644,2026-03-28,Comercial,Comercial,Consultoria,"Até R$ 2,5 mil",
+645,2025-10-23,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+646,2026-06-13,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+647,2026-01-24,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+648,2026-01-17,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,2026-01-31
+649,2026-04-25,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-05-12
+650,2026-04-04,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",
+651,2026-02-05,Atendimento,Tarde,Consultoria,R$ 4–7 mil,
+652,2025-10-22,Operações,Tarde,Indicação,"R$ 2,5–4 mil",
+653,2026-01-05,Administrativo,Comercial,Processo interno,Acima de R$ 7 mil,
+654,2026-02-25,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",2026-03-06
+655,2025-10-03,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+656,2026-05-02,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+657,2025-10-11,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",
+658,2026-05-22,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+659,2026-06-22,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2026-06-27
+660,2026-05-20,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+661,2025-12-08,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-12-18
+662,2025-07-06,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+663,2026-06-14,Operações,Noite,Indicação,"Até R$ 2,5 mil",
+664,2026-05-25,Administrativo,Comercial,Site de vagas,"R$ 2,5–4 mil",
+665,2026-01-10,Administrativo,Comercial,Processo interno,R$ 4–7 mil,
+666,2026-02-17,Comercial,Comercial,Processo interno,Acima de R$ 7 mil,
+667,2026-04-19,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+668,2026-01-05,Comercial,Comercial,Indicação,Acima de R$ 7 mil,2026-09-28
+669,2025-09-08,Operações,Noite,Site de vagas,R$ 4–7 mil,
+670,2026-04-09,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+671,2026-02-18,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+672,2025-11-24,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+673,2025-08-15,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+674,2025-11-02,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-11-19
+675,2025-09-29,Operações,Tarde,Indicação,"Até R$ 2,5 mil",
+676,2026-01-13,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,
+677,2026-05-15,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+678,2025-07-27,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+679,2026-02-15,Operações,Tarde,Site de vagas,R$ 4–7 mil,2026-03-12
+680,2026-06-09,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+681,2026-06-19,Comercial,Comercial,Consultoria,"Até R$ 2,5 mil",
+682,2025-10-28,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-11-08
+683,2025-09-20,Atendimento,Tarde,Consultoria,Acima de R$ 7 mil,
+684,2025-11-30,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+685,2026-01-16,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,2026-04-16
+686,2026-02-19,Atendimento,Noite,Consultoria,Acima de R$ 7 mil,
+687,2026-03-02,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,2026-05-31
+688,2025-11-28,Atendimento,Tarde,Indicação,Acima de R$ 7 mil,
+689,2026-03-24,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+690,2025-12-03,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+691,2025-08-19,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",
+692,2025-10-28,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-05-31
+693,2026-05-09,Administrativo,Comercial,Processo interno,Acima de R$ 7 mil,
+694,2026-06-19,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",
+695,2026-06-20,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+696,2026-03-09,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,2026-09-07
+697,2025-07-20,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,
+698,2025-08-25,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+699,2025-09-24,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+700,2026-06-07,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",
+701,2026-06-24,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+702,2025-07-29,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-09-11
+703,2025-08-08,Operações,Tarde,Indicação,"Até R$ 2,5 mil",
+704,2025-09-01,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+705,2026-01-14,Operações,Tarde,Consultoria,Acima de R$ 7 mil,
+706,2025-07-19,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+707,2025-08-09,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",2026-03-19
+708,2026-05-29,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,
+709,2026-02-14,Atendimento,Noite,Site de vagas,R$ 4–7 mil,2026-05-15
+710,2026-03-11,Atendimento,Noite,Indicação,"Até R$ 2,5 mil",
+711,2026-06-05,Operações,Comercial,Processo interno,"R$ 2,5–4 mil",
+712,2025-10-19,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+713,2026-06-07,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+714,2025-07-13,Comercial,Comercial,Processo interno,"R$ 2,5–4 mil",
+715,2026-02-09,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-02-10
+716,2025-09-04,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+717,2025-11-19,Operações,Comercial,Processo interno,R$ 4–7 mil,
+718,2026-05-01,Comercial,Comercial,Indicação,R$ 4–7 mil,
+719,2025-11-14,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+720,2026-01-15,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+721,2025-08-26,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+722,2025-10-17,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+723,2025-12-21,Operações,Comercial,Indicação,"Até R$ 2,5 mil",2026-01-21
+724,2025-09-25,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+725,2025-10-19,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+726,2026-01-21,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",2026-04-21
+727,2026-02-28,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",
+728,2026-06-22,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+729,2026-04-28,Operações,Tarde,Indicação,Acima de R$ 7 mil,
+730,2025-12-09,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",2026-01-01
+731,2025-07-27,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",
+732,2025-08-18,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+733,2025-10-02,Administrativo,Comercial,Site de vagas,"R$ 2,5–4 mil",
+734,2026-05-19,Administrativo,Comercial,Indicação,"R$ 2,5–4 mil",
+735,2025-12-02,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+736,2026-04-14,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+737,2025-11-23,Atendimento,Comercial,Indicação,R$ 4–7 mil,2026-05-07
+738,2025-07-03,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",
+739,2025-07-09,Operações,Comercial,Indicação,R$ 4–7 mil,2025-08-09
+740,2026-03-13,Operações,Noite,Processo interno,R$ 4–7 mil,
+741,2025-09-04,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+742,2026-03-02,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+743,2025-07-06,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+744,2025-10-06,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",2025-11-03
+745,2025-07-02,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+746,2026-06-19,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,
+747,2026-03-16,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+748,2025-08-06,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-05-17
+749,2025-10-22,Atendimento,Noite,Indicação,"Até R$ 2,5 mil",
+750,2025-07-14,Operações,Comercial,Indicação,R$ 4–7 mil,
+751,2026-03-25,Operações,Comercial,Indicação,R$ 4–7 mil,2026-04-26
+752,2025-11-21,Administrativo,Comercial,Consultoria,R$ 4–7 mil,
+753,2025-09-15,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,2025-10-01
+754,2026-03-20,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+755,2026-03-30,Atendimento,Noite,Indicação,R$ 4–7 mil,
+756,2026-03-17,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-04-19
+757,2025-10-31,Atendimento,Noite,Indicação,"Até R$ 2,5 mil",
+758,2026-06-18,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,2026-06-22
+759,2026-04-26,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-05-30
+760,2026-05-03,Atendimento,Tarde,Indicação,"R$ 2,5–4 mil",
+761,2026-02-10,Administrativo,Comercial,Indicação,"R$ 2,5–4 mil",
+762,2026-01-31,Operações,Noite,Site de vagas,R$ 4–7 mil,
+763,2026-06-24,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+764,2025-11-22,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+765,2025-12-19,Comercial,Comercial,Processo interno,"R$ 2,5–4 mil",
+766,2025-10-17,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,2025-10-31
+767,2025-10-22,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+768,2025-11-07,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,2025-11-27
+769,2025-12-24,Operações,Comercial,Indicação,R$ 4–7 mil,2026-07-24
+770,2025-09-18,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+771,2026-01-11,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+772,2026-02-05,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+773,2025-07-31,Operações,Tarde,Site de vagas,"Até R$ 2,5 mil",2025-09-30
+774,2025-08-19,Operações,Comercial,Consultoria,R$ 4–7 mil,
+775,2025-10-25,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",
+776,2026-03-26,Atendimento,Noite,Processo interno,"Até R$ 2,5 mil",2026-06-24
+777,2026-06-16,Operações,Comercial,Processo interno,"Até R$ 2,5 mil",
+778,2025-12-09,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+779,2025-07-02,Operações,Noite,Consultoria,"R$ 2,5–4 mil",
+780,2025-07-25,Administrativo,Comercial,Consultoria,Acima de R$ 7 mil,
+781,2025-08-01,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+782,2026-04-23,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+783,2025-11-08,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+784,2025-10-09,Atendimento,Comercial,Consultoria,R$ 4–7 mil,2025-12-17
+785,2026-04-22,Atendimento,Comercial,Processo interno,R$ 4–7 mil,
+786,2025-08-04,Tecnologia,Comercial,Processo interno,R$ 4–7 mil,
+787,2025-11-12,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+788,2025-08-31,Administrativo,Comercial,Consultoria,Acima de R$ 7 mil,
+789,2025-08-17,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+790,2026-04-26,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+791,2025-08-16,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",2026-01-07
+792,2026-04-01,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",2026-04-16
+793,2025-09-19,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,2026-06-08
+794,2026-04-24,Operações,Comercial,Indicação,R$ 4–7 mil,2026-05-03
+795,2026-06-30,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+796,2026-06-12,Operações,Comercial,Processo interno,"Até R$ 2,5 mil",
+797,2026-02-23,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+798,2025-10-27,Tecnologia,Comercial,Site de vagas,Acima de R$ 7 mil,
+799,2026-06-22,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+800,2026-05-19,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+801,2026-01-01,Operações,Tarde,Processo interno,"Até R$ 2,5 mil",
+802,2025-09-19,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+803,2025-11-28,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+804,2026-01-09,Operações,Comercial,Processo interno,"Até R$ 2,5 mil",
+805,2025-11-18,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,
+806,2026-05-03,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+807,2026-03-24,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+808,2025-10-20,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-01-22
+809,2025-09-08,Administrativo,Comercial,Processo interno,"Até R$ 2,5 mil",2026-04-12
+810,2026-01-18,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+811,2025-07-18,Operações,Tarde,Site de vagas,"Até R$ 2,5 mil",
+812,2026-04-19,Atendimento,Tarde,Processo interno,R$ 4–7 mil,2026-04-28
+813,2025-10-23,Atendimento,Noite,Consultoria,"Até R$ 2,5 mil",
+814,2025-08-21,Atendimento,Comercial,Indicação,R$ 4–7 mil,2025-09-03
+815,2026-05-29,Operações,Tarde,Indicação,R$ 4–7 mil,2026-07-06
+816,2026-02-01,Tecnologia,Comercial,Site de vagas,Acima de R$ 7 mil,
+817,2026-03-24,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+818,2025-11-03,Administrativo,Comercial,Processo interno,R$ 4–7 mil,
+819,2026-05-15,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+820,2026-02-04,Atendimento,Tarde,Indicação,"Até R$ 2,5 mil",
+821,2025-08-24,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+822,2025-11-26,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+823,2026-04-12,Atendimento,Tarde,Processo interno,R$ 4–7 mil,
+824,2025-09-21,Operações,Comercial,Indicação,Acima de R$ 7 mil,2025-09-22
+825,2025-10-22,Operações,Tarde,Indicação,R$ 4–7 mil,
+826,2025-08-18,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+827,2026-03-24,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+828,2026-01-15,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+829,2026-01-16,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+830,2026-04-04,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",
+831,2026-04-15,Tecnologia,Comercial,Indicação,Acima de R$ 7 mil,
+832,2025-09-23,Operações,Noite,Indicação,R$ 4–7 mil,
+833,2026-03-03,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",
+834,2026-03-22,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+835,2025-10-13,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",
+836,2026-06-04,Atendimento,Tarde,Processo interno,"Até R$ 2,5 mil",
+837,2026-01-28,Atendimento,Comercial,Consultoria,"Até R$ 2,5 mil",
+838,2025-09-06,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+839,2026-05-24,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",2026-08-14
+840,2025-07-14,Atendimento,Comercial,Consultoria,R$ 4–7 mil,
+841,2025-12-15,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+842,2025-09-30,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,
+843,2026-06-21,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,
+844,2026-03-03,Administrativo,Comercial,Processo interno,"Até R$ 2,5 mil",2026-07-21
+845,2025-08-21,Atendimento,Tarde,Site de vagas,R$ 4–7 mil,2025-09-02
+846,2026-01-07,Operações,Comercial,Consultoria,"R$ 2,5–4 mil",
+847,2025-10-14,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-11-14
+848,2026-03-25,Tecnologia,Comercial,Indicação,Acima de R$ 7 mil,
+849,2026-04-01,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-06-30
+850,2026-01-10,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,
+851,2025-08-07,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+852,2026-04-07,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+853,2026-01-02,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,2026-01-23
+854,2025-12-02,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-01-10
+855,2026-02-10,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+856,2025-12-28,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+857,2025-07-26,Operações,Comercial,Consultoria,"R$ 2,5–4 mil",2025-08-19
+858,2025-10-18,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+859,2025-10-16,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+860,2026-02-06,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+861,2025-08-28,Tecnologia,Comercial,Processo interno,R$ 4–7 mil,2026-04-13
+862,2026-01-11,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-01-27
+863,2025-11-19,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",
+864,2025-10-29,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+865,2026-01-13,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+866,2025-10-10,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+867,2025-11-11,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+868,2026-03-01,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+869,2026-05-07,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-05-16
+870,2025-10-26,Atendimento,Noite,Indicação,R$ 4–7 mil,
+871,2026-06-02,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+872,2026-05-22,Atendimento,Comercial,Consultoria,R$ 4–7 mil,
+873,2025-10-03,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+874,2025-10-20,Operações,Tarde,Processo interno,Acima de R$ 7 mil,
+875,2026-02-24,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+876,2026-06-10,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,2026-07-04
+877,2025-12-23,Operações,Comercial,Indicação,R$ 4–7 mil,
+878,2025-12-20,Atendimento,Noite,Consultoria,R$ 4–7 mil,
+879,2025-11-12,Atendimento,Comercial,Consultoria,"Até R$ 2,5 mil",
+880,2026-04-30,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+881,2025-11-25,Comercial,Comercial,Consultoria,"Até R$ 2,5 mil",
+882,2025-10-29,Operações,Noite,Indicação,R$ 4–7 mil,
+883,2025-12-15,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+884,2025-08-06,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+885,2026-03-29,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,
+886,2026-01-10,Atendimento,Tarde,Indicação,"R$ 2,5–4 mil",
+887,2025-08-24,Tecnologia,Comercial,Consultoria,"Até R$ 2,5 mil",
+888,2026-04-15,Atendimento,Noite,Processo interno,Acima de R$ 7 mil,2026-05-28
+889,2025-12-14,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+890,2025-08-01,Comercial,Comercial,Site de vagas,R$ 4–7 mil,2026-08-01
+891,2025-08-29,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+892,2025-12-20,Tecnologia,Comercial,Consultoria,R$ 4–7 mil,
+893,2026-03-03,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2026-03-29
+894,2025-08-28,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",
+895,2025-09-05,Operações,Comercial,Consultoria,Acima de R$ 7 mil,
+896,2026-05-06,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+897,2026-03-22,Atendimento,Tarde,Consultoria,R$ 4–7 mil,
+898,2026-05-05,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,2026-05-06
+899,2026-05-25,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",2026-08-23
+900,2025-12-21,Comercial,Comercial,Indicação,R$ 4–7 mil,
+901,2026-06-13,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+902,2026-03-22,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+903,2025-11-22,Operações,Comercial,Consultoria,R$ 4–7 mil,
+904,2025-09-24,Atendimento,Comercial,Consultoria,Acima de R$ 7 mil,2026-05-30
+905,2025-09-05,Atendimento,Noite,Consultoria,"R$ 2,5–4 mil",
+906,2025-08-31,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",2025-09-17
+907,2025-07-07,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+908,2026-06-29,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",2026-07-17
+909,2026-06-17,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-07-06
+910,2026-03-25,Operações,Noite,Indicação,"R$ 2,5–4 mil",
+911,2026-06-20,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+912,2026-01-09,Operações,Comercial,Consultoria,Acima de R$ 7 mil,2026-01-16
+913,2025-12-16,Tecnologia,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-07-16
+914,2025-12-30,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+915,2026-02-09,Operações,Comercial,Site de vagas,R$ 4–7 mil,2026-04-24
+916,2025-08-01,Operações,Noite,Indicação,R$ 4–7 mil,2025-08-09
+917,2026-03-24,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",2026-04-18
+918,2026-02-22,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+919,2025-10-05,Atendimento,Noite,Indicação,R$ 4–7 mil,2025-11-07
+920,2025-12-18,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+921,2026-05-02,Atendimento,Noite,Site de vagas,R$ 4–7 mil,2026-05-26
+922,2025-10-02,Tecnologia,Comercial,Consultoria,Acima de R$ 7 mil,
+923,2026-04-19,Tecnologia,Comercial,Consultoria,R$ 4–7 mil,
+924,2026-01-04,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+925,2025-10-28,Operações,Noite,Site de vagas,R$ 4–7 mil,
+926,2025-11-03,Atendimento,Comercial,Consultoria,"R$ 2,5–4 mil",
+927,2026-01-05,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+928,2026-06-23,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",2026-07-17
+929,2026-01-05,Atendimento,Comercial,Processo interno,"R$ 2,5–4 mil",
+930,2025-09-04,Operações,Comercial,Indicação,"R$ 2,5–4 mil",2025-09-16
+931,2025-08-06,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+932,2026-04-17,Comercial,Comercial,Consultoria,R$ 4–7 mil,
+933,2026-06-30,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+934,2026-02-09,Operações,Comercial,Consultoria,R$ 4–7 mil,
+935,2025-10-06,Operações,Comercial,Processo interno,R$ 4–7 mil,2025-11-28
+936,2026-03-26,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",2026-05-01
+937,2026-06-20,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+938,2026-06-02,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+939,2026-02-24,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+940,2025-11-27,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+941,2025-09-17,Atendimento,Tarde,Indicação,R$ 4–7 mil,
+942,2025-08-20,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+943,2026-05-20,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+944,2025-07-21,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+945,2026-02-07,Operações,Comercial,Processo interno,Acima de R$ 7 mil,2026-06-10
+946,2025-11-16,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+947,2025-12-14,Operações,Noite,Indicação,Acima de R$ 7 mil,
+948,2025-12-11,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+949,2026-04-14,Atendimento,Comercial,Consultoria,R$ 4–7 mil,
+950,2026-02-23,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+951,2025-11-10,Administrativo,Comercial,Consultoria,"Até R$ 2,5 mil",
+952,2025-11-16,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,
+953,2026-01-21,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",2026-07-24
+954,2025-11-15,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,
+955,2026-06-16,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-07-05
+956,2026-06-04,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+957,2026-06-19,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+958,2025-11-03,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",2025-11-13
+959,2025-07-13,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+960,2026-04-08,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-04-26
+961,2025-10-27,Atendimento,Noite,Site de vagas,Acima de R$ 7 mil,2026-01-25
+962,2025-09-12,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+963,2025-07-20,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,2025-08-14
+964,2025-11-04,Operações,Comercial,Consultoria,"Até R$ 2,5 mil",2026-01-01
+965,2026-03-01,Operações,Comercial,Consultoria,"R$ 2,5–4 mil",
+966,2025-11-15,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+967,2025-07-09,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+968,2026-01-08,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",
+969,2025-12-13,Administrativo,Comercial,Consultoria,"R$ 2,5–4 mil",
+970,2025-09-26,Comercial,Comercial,Processo interno,"Até R$ 2,5 mil",
+971,2026-05-01,Atendimento,Comercial,Consultoria,"R$ 2,5–4 mil",
+972,2026-01-02,Operações,Comercial,Indicação,"R$ 2,5–4 mil",2026-07-12
+973,2025-12-09,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,2025-12-22
+974,2026-05-19,Tecnologia,Comercial,Consultoria,"Até R$ 2,5 mil",
+975,2025-10-31,Tecnologia,Comercial,Processo interno,R$ 4–7 mil,
+976,2025-10-13,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+977,2026-02-02,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-02-21
+978,2025-09-29,Operações,Tarde,Indicação,Acima de R$ 7 mil,
+979,2026-06-27,Tecnologia,Comercial,Indicação,Acima de R$ 7 mil,
+980,2026-05-07,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+981,2025-10-28,Operações,Tarde,Processo interno,"Até R$ 2,5 mil",2025-12-02
+982,2026-01-16,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",
+983,2025-10-28,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-12-13
+984,2026-01-28,Atendimento,Noite,Consultoria,"R$ 2,5–4 mil",2026-02-05
+985,2025-07-05,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+986,2025-09-08,Atendimento,Noite,Consultoria,Acima de R$ 7 mil,2025-09-13
+987,2026-04-10,Administrativo,Comercial,Consultoria,R$ 4–7 mil,
+988,2025-09-21,Tecnologia,Comercial,Site de vagas,Acima de R$ 7 mil,2025-12-08
+989,2026-06-27,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-08-16
+990,2025-08-30,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+991,2026-03-04,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+992,2026-05-28,Operações,Comercial,Indicação,R$ 4–7 mil,
+993,2025-11-22,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+994,2026-04-15,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,
+995,2025-12-05,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+996,2025-08-27,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+997,2025-09-05,Operações,Noite,Site de vagas,"Até R$ 2,5 mil",2026-01-28
+998,2026-04-05,Operações,Noite,Site de vagas,Acima de R$ 7 mil,2026-04-09
+999,2025-09-20,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,
+1000,2025-08-28,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+1001,2026-03-02,Comercial,Comercial,Indicação,R$ 4–7 mil,
+1002,2026-03-14,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",
+1003,2025-11-17,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+1004,2025-07-16,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+1005,2025-07-08,Tecnologia,Comercial,Site de vagas,Acima de R$ 7 mil,
+1006,2026-05-21,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+1007,2026-05-03,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1008,2026-05-05,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+1009,2025-11-30,Comercial,Comercial,Indicação,R$ 4–7 mil,
+1010,2025-09-06,Operações,Noite,Processo interno,"R$ 2,5–4 mil",
+1011,2025-09-04,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+1012,2025-07-13,Administrativo,Comercial,Indicação,"R$ 2,5–4 mil",
+1013,2025-12-16,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+1014,2025-08-09,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+1015,2025-12-13,Atendimento,Noite,Indicação,Acima de R$ 7 mil,
+1016,2026-04-26,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-07-06
+1017,2026-05-29,Administrativo,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-06-19
+1018,2026-03-23,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",
+1019,2025-11-07,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+1020,2025-10-14,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+1021,2025-11-24,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,2026-09-10
+1022,2025-07-10,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1023,2025-07-23,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,
+1024,2026-06-05,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1025,2026-02-26,Atendimento,Tarde,Indicação,Acima de R$ 7 mil,
+1026,2026-02-09,Atendimento,Noite,Indicação,Acima de R$ 7 mil,
+1027,2025-07-10,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+1028,2025-07-09,Atendimento,Comercial,Consultoria,"R$ 2,5–4 mil",
+1029,2025-08-13,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+1030,2026-01-16,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+1031,2025-09-14,Atendimento,Comercial,Consultoria,"Até R$ 2,5 mil",
+1032,2025-11-01,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+1033,2025-11-04,Administrativo,Comercial,Site de vagas,"Até R$ 2,5 mil",
+1034,2025-08-01,Operações,Noite,Site de vagas,Acima de R$ 7 mil,
+1035,2026-03-04,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-04-12
+1036,2025-07-28,Comercial,Comercial,Site de vagas,"Até R$ 2,5 mil",2025-10-26
+1037,2025-10-16,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+1038,2026-01-23,Operações,Comercial,Consultoria,Acima de R$ 7 mil,
+1039,2025-09-01,Atendimento,Comercial,Indicação,"Até R$ 2,5 mil",2025-09-15
+1040,2026-01-13,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+1041,2026-06-22,Operações,Comercial,Indicação,"Até R$ 2,5 mil",2026-07-17
+1042,2025-10-20,Operações,Comercial,Indicação,R$ 4–7 mil,
+1043,2025-11-26,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-12-04
+1044,2026-01-10,Operações,Comercial,Indicação,Acima de R$ 7 mil,
+1045,2026-04-14,Atendimento,Tarde,Indicação,"Até R$ 2,5 mil",2026-04-22
+1046,2025-07-30,Atendimento,Tarde,Consultoria,Acima de R$ 7 mil,
+1047,2026-02-13,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,
+1048,2025-08-31,Operações,Comercial,Consultoria,R$ 4–7 mil,2025-09-11
+1049,2025-10-13,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+1050,2026-06-11,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+1051,2026-06-24,Operações,Tarde,Site de vagas,R$ 4–7 mil,
+1052,2025-09-19,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",2026-01-12
+1053,2025-08-04,Tecnologia,Comercial,Indicação,"R$ 2,5–4 mil",2026-01-28
+1054,2025-08-04,Comercial,Comercial,Site de vagas,Acima de R$ 7 mil,
+1055,2026-05-18,Comercial,Comercial,Consultoria,Acima de R$ 7 mil,2026-06-05
+1056,2025-10-22,Operações,Tarde,Consultoria,R$ 4–7 mil,
+1057,2026-06-04,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1058,2026-04-13,Operações,Tarde,Site de vagas,"Até R$ 2,5 mil",2026-08-08
+1059,2025-12-14,Atendimento,Tarde,Processo interno,"R$ 2,5–4 mil",
+1060,2026-05-17,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,2026-06-20
+1061,2025-10-04,Administrativo,Comercial,Processo interno,"R$ 2,5–4 mil",2025-10-10
+1062,2026-05-17,Atendimento,Noite,Indicação,"Até R$ 2,5 mil",
+1063,2026-06-22,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+1064,2026-06-25,Administrativo,Comercial,Consultoria,"Até R$ 2,5 mil",
+1065,2025-08-26,Administrativo,Comercial,Processo interno,"R$ 2,5–4 mil",
+1066,2026-02-24,Operações,Comercial,Consultoria,Acima de R$ 7 mil,
+1067,2026-03-20,Operações,Tarde,Site de vagas,Acima de R$ 7 mil,
+1068,2025-08-26,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,2026-01-21
+1069,2026-04-23,Atendimento,Tarde,Indicação,"R$ 2,5–4 mil",
+1070,2025-11-08,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+1071,2026-04-03,Atendimento,Noite,Consultoria,R$ 4–7 mil,
+1072,2026-05-14,Operações,Tarde,Consultoria,R$ 4–7 mil,
+1073,2026-02-15,Atendimento,Noite,Indicação,Acima de R$ 7 mil,2026-03-07
+1074,2025-10-03,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+1075,2025-10-13,Atendimento,Comercial,Indicação,Acima de R$ 7 mil,
+1076,2025-07-17,Atendimento,Noite,Consultoria,R$ 4–7 mil,
+1077,2025-12-28,Operações,Tarde,Indicação,R$ 4–7 mil,
+1078,2025-11-12,Atendimento,Comercial,Processo interno,R$ 4–7 mil,2026-02-09
+1079,2025-10-05,Operações,Tarde,Site de vagas,R$ 4–7 mil,2025-12-02
+1080,2026-04-24,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+1081,2025-08-05,Comercial,Comercial,Indicação,R$ 4–7 mil,
+1082,2025-09-07,Tecnologia,Comercial,Consultoria,"Até R$ 2,5 mil",
+1083,2025-08-20,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+1084,2026-05-10,Atendimento,Comercial,Site de vagas,R$ 4–7 mil,
+1085,2025-10-06,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+1086,2026-03-21,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",2026-04-08
+1087,2026-06-02,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1088,2025-07-03,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+1089,2025-09-26,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+1090,2025-10-09,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+1091,2025-10-30,Administrativo,Comercial,Consultoria,R$ 4–7 mil,
+1092,2026-05-01,Atendimento,Tarde,Site de vagas,"Até R$ 2,5 mil",
+1093,2026-05-15,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+1094,2025-07-14,Administrativo,Comercial,Consultoria,"Até R$ 2,5 mil",
+1095,2025-07-31,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+1096,2025-07-09,Comercial,Comercial,Processo interno,"Até R$ 2,5 mil",
+1097,2025-08-12,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",
+1098,2026-03-11,Atendimento,Comercial,Consultoria,"Até R$ 2,5 mil",
+1099,2026-06-04,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+1100,2026-02-23,Operações,Comercial,Site de vagas,R$ 4–7 mil,2026-03-28
+1101,2026-01-16,Administrativo,Comercial,Consultoria,Acima de R$ 7 mil,
+1102,2026-02-23,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-04-21
+1103,2025-12-18,Operações,Noite,Consultoria,R$ 4–7 mil,
+1104,2025-08-18,Comercial,Comercial,Consultoria,R$ 4–7 mil,
+1105,2026-01-27,Operações,Tarde,Consultoria,R$ 4–7 mil,
+1106,2025-10-02,Atendimento,Comercial,Consultoria,"R$ 2,5–4 mil",2025-12-04
+1107,2025-09-17,Tecnologia,Comercial,Processo interno,R$ 4–7 mil,
+1108,2025-10-28,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+1109,2025-07-05,Atendimento,Noite,Processo interno,R$ 4–7 mil,
+1110,2026-04-15,Operações,Comercial,Consultoria,"R$ 2,5–4 mil",
+1111,2025-11-17,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+1112,2025-11-05,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-11-21
+1113,2026-04-02,Comercial,Comercial,Site de vagas,R$ 4–7 mil,2026-04-12
+1114,2025-10-17,Operações,Noite,Site de vagas,R$ 4–7 mil,
+1115,2026-01-20,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+1116,2026-05-20,Operações,Comercial,Consultoria,R$ 4–7 mil,
+1117,2026-04-29,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",
+1118,2025-08-17,Administrativo,Comercial,Indicação,Acima de R$ 7 mil,
+1119,2025-11-18,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+1120,2025-09-18,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1121,2026-03-02,Administrativo,Comercial,Indicação,"Até R$ 2,5 mil",
+1122,2025-11-08,Atendimento,Comercial,Indicação,R$ 4–7 mil,2025-12-01
+1123,2025-11-28,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,
+1124,2025-09-02,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",2025-09-07
+1125,2025-07-31,Tecnologia,Comercial,Site de vagas,R$ 4–7 mil,
+1126,2026-05-20,Atendimento,Comercial,Indicação,"R$ 2,5–4 mil",
+1127,2026-02-02,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-03-17
+1128,2026-02-15,Operações,Tarde,Site de vagas,"R$ 2,5–4 mil",
+1129,2026-01-13,Operações,Comercial,Indicação,"R$ 2,5–4 mil",
+1130,2025-12-15,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+1131,2025-10-08,Administrativo,Comercial,Processo interno,Acima de R$ 7 mil,
+1132,2025-11-14,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+1133,2025-08-31,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+1134,2026-04-05,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+1135,2026-04-21,Operações,Noite,Site de vagas,"R$ 2,5–4 mil",2026-05-02
+1136,2025-07-09,Tecnologia,Comercial,Consultoria,"R$ 2,5–4 mil",
+1137,2026-04-03,Operações,Noite,Processo interno,"Até R$ 2,5 mil",
+1138,2026-06-08,Tecnologia,Comercial,Indicação,"Até R$ 2,5 mil",
+1139,2025-11-22,Operações,Comercial,Indicação,R$ 4–7 mil,
+1140,2025-10-19,Operações,Noite,Processo interno,"Até R$ 2,5 mil",2025-10-24
+1141,2026-03-15,Administrativo,Comercial,Consultoria,"R$ 2,5–4 mil",
+1142,2026-05-01,Tecnologia,Comercial,Indicação,R$ 4–7 mil,
+1143,2025-12-28,Operações,Comercial,Processo interno,Acima de R$ 7 mil,
+1144,2025-11-19,Atendimento,Noite,Processo interno,R$ 4–7 mil,
+1145,2026-06-09,Tecnologia,Comercial,Processo interno,R$ 4–7 mil,
+1146,2026-01-20,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+1147,2025-09-20,Operações,Tarde,Consultoria,"R$ 2,5–4 mil",
+1148,2025-12-25,Atendimento,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-01-02
+1149,2025-10-14,Operações,Comercial,Indicação,R$ 4–7 mil,
+1150,2025-07-24,Atendimento,Tarde,Processo interno,"R$ 2,5–4 mil",
+1151,2026-02-16,Operações,Comercial,Consultoria,R$ 4–7 mil,
+1152,2025-07-05,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+1153,2026-01-16,Atendimento,Comercial,Consultoria,"Até R$ 2,5 mil",
+1154,2025-12-01,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+1155,2025-12-02,Tecnologia,Comercial,Processo interno,"Até R$ 2,5 mil",
+1156,2025-10-07,Atendimento,Comercial,Indicação,R$ 4–7 mil,
+1157,2025-08-08,Comercial,Comercial,Indicação,"Até R$ 2,5 mil",
+1158,2026-05-09,Operações,Comercial,Site de vagas,Acima de R$ 7 mil,
+1159,2025-07-27,Atendimento,Tarde,Site de vagas,"R$ 2,5–4 mil",
+1160,2026-02-18,Operações,Comercial,Indicação,"R$ 2,5–4 mil",2026-03-14
+1161,2026-05-28,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",
+1162,2026-06-26,Comercial,Comercial,Consultoria,"R$ 2,5–4 mil",
+1163,2026-04-08,Comercial,Comercial,Indicação,Acima de R$ 7 mil,2026-07-07
+1164,2026-05-05,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",
+1165,2026-04-02,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+1166,2026-03-06,Operações,Noite,Processo interno,"R$ 2,5–4 mil",2026-04-07
+1167,2026-04-02,Comercial,Comercial,Site de vagas,R$ 4–7 mil,
+1168,2025-10-13,Operações,Comercial,Consultoria,"R$ 2,5–4 mil",
+1169,2025-10-14,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+1170,2025-07-29,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",2026-03-28
+1171,2025-09-06,Atendimento,Tarde,Site de vagas,Acima de R$ 7 mil,2025-10-13
+1172,2026-06-07,Operações,Comercial,Indicação,"R$ 2,5–4 mil",2026-07-24
+1173,2026-05-31,Atendimento,Comercial,Site de vagas,Acima de R$ 7 mil,
+1174,2025-11-16,Administrativo,Comercial,Site de vagas,Acima de R$ 7 mil,
+1175,2026-05-07,Operações,Comercial,Site de vagas,R$ 4–7 mil,
+1176,2025-10-25,Comercial,Comercial,Consultoria,R$ 4–7 mil,2026-08-09
+1177,2025-09-29,Atendimento,Comercial,Site de vagas,"Até R$ 2,5 mil",
+1178,2025-10-13,Administrativo,Comercial,Site de vagas,R$ 4–7 mil,
+1179,2026-02-09,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,2026-02-11
+1180,2026-06-22,Atendimento,Noite,Site de vagas,"R$ 2,5–4 mil",2026-07-17
+1181,2026-04-14,Atendimento,Noite,Consultoria,"R$ 2,5–4 mil",
+1182,2025-07-13,Administrativo,Comercial,Processo interno,R$ 4–7 mil,2025-10-01
+1183,2025-10-15,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-11-20
+1184,2025-08-15,Administrativo,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1185,2025-10-23,Operações,Tarde,Consultoria,"Até R$ 2,5 mil",2026-06-29
+1186,2025-09-07,Operações,Comercial,Consultoria,Acima de R$ 7 mil,
+1187,2025-11-15,Comercial,Comercial,Indicação,"R$ 2,5–4 mil",2025-11-21
+1188,2025-07-07,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+1189,2026-01-04,Tecnologia,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1190,2026-01-04,Operações,Comercial,Site de vagas,"R$ 2,5–4 mil",2026-02-12
+1191,2025-09-05,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",2025-12-04
+1192,2026-05-31,Tecnologia,Comercial,Processo interno,R$ 4–7 mil,
+1193,2025-11-14,Operações,Comercial,Site de vagas,"Até R$ 2,5 mil",
+1194,2026-04-09,Comercial,Comercial,Site de vagas,"R$ 2,5–4 mil",
+1195,2026-06-02,Administrativo,Comercial,Indicação,R$ 4–7 mil,
+1196,2025-12-02,Operações,Comercial,Indicação,"Até R$ 2,5 mil",
+1197,2025-09-11,Operações,Tarde,Indicação,Acima de R$ 7 mil,
+1198,2026-01-14,Atendimento,Comercial,Processo interno,Acima de R$ 7 mil,
+1199,2025-07-14,Comercial,Comercial,Indicação,Acima de R$ 7 mil,
+1200,2026-05-02,Tecnologia,Comercial,Site de vagas,Acima de R$ 7 mil,
