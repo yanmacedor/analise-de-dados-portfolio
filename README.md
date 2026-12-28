@@ -23,3 +23,4 @@ Contato pelo [LinkedIn](https://www.linkedin.com/in/yanfariasrodriguesmacedo).
 - [07 — SLA de logística](projetos/07-sla-logistica/README.md): a transportadora barata sai cara?
 - [08 — Onboarding A/B](projetos/08-onboarding-ab/README.md): o fluxo novo ativa mais?
 - [09 — Turnover de 90 dias](projetos/09-turnover-90-dias/README.md): onde a gente perde gente cedo?
+- [10 — IDEB em Salvador](projetos/10-ideb-salvador/README.md): melhora nos anos iniciais, trava depois.
