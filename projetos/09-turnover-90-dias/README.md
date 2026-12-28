@@ -47,3 +47,5 @@ lado — é o que eu levaria para dados reais.
 Trabalha com people analytics ou BI de RH? Me chama no
 [LinkedIn](https://www.linkedin.com/in/yanfariasrodriguesmacedo) — quero
 comparar como vocês definem essa janela.
+
+![Dashboard do projeto 09-turnover-90-dias](imagens/dashboard.png)

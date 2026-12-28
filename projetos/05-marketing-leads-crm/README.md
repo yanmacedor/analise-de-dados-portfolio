@@ -28,3 +28,5 @@ Trabalha com marketing ou CRM e quer trocar ideia sobre funil e atribuição? Me
 ## E por segmento?
 
 Recortei o mesmo funil por segmento (`sql/02_funil_por_segmento.sql`): saúde qualifica melhor (41,5% de MQL, 381 leads), varejo vem logo atrás (40,2%) mas fecha só 11 ganhos, o menor número. Ou seja, qualificar não é fechar: varejo gera MQL que não vira contrato na mesma proporção. Numa operação real eu investigaria tempo de resposta do vendedor por segmento antes de culpar a mídia.
+
+![Dashboard do projeto 05-marketing-leads-crm](imagens/dashboard.png)

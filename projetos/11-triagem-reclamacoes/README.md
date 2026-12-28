@@ -60,3 +60,5 @@ principalmente a fila de margem curta.
 Trabalha com atendimento, CX ou dados de reclamação? Me chama no
 [LinkedIn](https://www.linkedin.com/in/yanfariasrodriguesmacedo) — quero
 saber como vocês decidem o que a automação pode resolver sozinha.
+
+![Dashboard do projeto 11-triagem-reclamacoes](imagens/dashboard.png)

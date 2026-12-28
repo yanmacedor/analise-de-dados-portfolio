@@ -11,3 +11,5 @@ Com esse tamanho de amostra, a diferença dificilmente é ruído. Minha recomend
 Limitação: base sintética, sem segmentação por canal ou dispositivo. Num teste real eu pré-registraria métrica primária, duração e regra de parada antes de olhar o resultado.
 
 Trabalha com produto ou growth? Me chama no LinkedIn.
+
+![Dashboard do projeto 08-onboarding-ab](imagens/dashboard.png)

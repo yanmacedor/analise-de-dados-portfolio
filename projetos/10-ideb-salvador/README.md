@@ -7,3 +7,5 @@ A pergunta do projeto é onde a trajetória quebra. A queda entre etapas não pr
 Próximo passo: baixar IDEB por escola e Censo Escolar, cruzar infraestrutura com resultado controlando nível socioeconômico, sem conclusão causal apressada.
 
 Trabalha com educação ou dados públicos? Me chama no LinkedIn.
+
+![Dashboard do projeto 10-ideb-salvador](imagens/dashboard.png)

@@ -17,3 +17,5 @@ Trabalha com logística ou e-commerce? Me chama no LinkedIn para trocar ideia so
 ## Recorte por região
 
 SQL em `sql/02_sla_regiao.sql`. Norte (82,7%) e Nordeste (87,2%) puxam o atraso; Sul fecha 93,2%. Antes de trocar transportadora no país inteiro, eu testaria a mais rápida só nessas duas regiões e mediria custo por entrega no prazo.
+
+![Dashboard do projeto 07-sla-logistica](imagens/dashboard.png)
