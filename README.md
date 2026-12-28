@@ -24,3 +24,4 @@ Contato pelo [LinkedIn](https://www.linkedin.com/in/yanfariasrodriguesmacedo).
 - [08 — Onboarding A/B](projetos/08-onboarding-ab/README.md): o fluxo novo ativa mais?
 - [09 — Turnover de 90 dias](projetos/09-turnover-90-dias/README.md): onde a gente perde gente cedo?
 - [10 — IDEB em Salvador](projetos/10-ideb-salvador/README.md): melhora nos anos iniciais, trava depois.
+- [11 — Triagem de reclamações](projetos/11-triagem-reclamacoes/README.md): regra auditável antes de IA, com fila de revisão humana.

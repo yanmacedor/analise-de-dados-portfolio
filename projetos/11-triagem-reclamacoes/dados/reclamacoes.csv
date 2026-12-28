@@ -1,0 +1,901 @@
+id,data,canal,texto,categoria_esperada
+1,2026-09-03,telefone,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+2,2026-10-05,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega
+3,2026-09-14,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+4,2026-11-20,rede_social,"Não quero renovar, mas o plano renovou sozinho Vou procurar o Procon.",cancelamento
+5,2026-11-15,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+6,2026-11-12,telefone,O item apresenta defeito e quero a troca,produto
+7,2026-11-13,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+8,2026-10-28,email,O atendente foi grosseiro e não resolveu nada Isso já virou processo.,atendimento
+9,2026-11-06,email,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca
+10,2026-10-06,telefone,"O produto parou de funcionar com duas semanas de uso, e ainda veio cobrança estranha no cartão Isso já virou processo.",produto
+11,2026-10-10,rede_social,"Já abri três chamados e ninguém responde, e o produto ainda veio com defeito Vou procurar o Procon.",atendimento
+12,2026-10-01,telefone,"A bateria não dura nem metade do anunciado, e ainda veio cobrança estranha no cartão",produto
+13,2026-10-28,chat,"O item apresenta defeito e quero a troca, estou pensando em cancelar tudo",produto
+14,2026-09-29,chat,O desconto prometido não entrou na cobrança,cobranca
+15,2026-09-12,telefone,Quero cancelar a assinatura e não acho onde,cancelamento
+16,2026-09-10,telefone,O desconto prometido não entrou na cobrança,cobranca
+17,2026-10-08,email,"A transportadora disse que entregou, mas não chegou nada",entrega
+18,2026-11-28,email,Quero o reembolso do valor cobrado indevidamente,cobranca
+19,2026-10-14,rede_social,"O desconto prometido não entrou na cobrança, fora que a entrega atrasou bastante",cobranca
+20,2026-09-09,email,O suporte encerrou meu caso sem me avisar,atendimento
+21,2026-11-18,chat,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto
+22,2026-11-11,rede_social,"Fiquei 40 minutos na fila do chat e desligaram, fora que a entrega atrasou bastante",atendimento
+23,2026-09-15,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca
+24,2026-09-01,telefone,"Não quero renovar, mas o plano renovou sozinho",cancelamento
+25,2026-09-27,chat,"A transportadora disse que entregou, mas não chegou nada",entrega
+26,2026-10-24,telefone,O desconto prometido não entrou na cobrança,cobranca
+27,2026-11-07,telefone,Entregaram no endereço errado e fecharam o chamado,entrega
+28,2026-11-03,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+29,2026-11-27,telefone,Cada atendente passa uma informação diferente,atendimento
+30,2026-09-21,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+31,2026-11-08,telefone,O desconto prometido não entrou na cobrança,cobranca
+32,2026-09-19,telefone,Chegou um modelo diferente do que eu comprei,produto
+33,2026-11-12,rede_social,O desconto prometido não entrou na cobrança,cobranca
+34,2026-10-02,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+35,2026-11-12,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+36,2026-10-21,telefone,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto
+37,2026-11-17,email,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega
+38,2026-09-03,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+39,2026-10-31,telefone,Veio com a tela trincada dentro da caixa,produto
+40,2026-11-15,chat,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto
+41,2026-09-28,email,"A transportadora disse que entregou, mas não chegou nada",entrega
+42,2026-11-08,rede_social,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+43,2026-10-10,rede_social,O item apresenta defeito e quero a troca Vou procurar o Procon.,produto
+44,2026-09-06,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento
+45,2026-09-21,email,"A transportadora disse que entregou, mas não chegou nada Vou procurar o Procon.",entrega
+46,2026-10-31,email,"O pacote voltou para o centro de distribuição sem aviso, e o atendimento não ajudou em nada",entrega
+47,2026-09-05,telefone,Chegou um modelo diferente do que eu comprei,produto
+48,2026-11-13,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega
+49,2026-10-25,email,"Preciso encerrar o contrato sem multa indevida É urgente, uso para trabalhar.",cancelamento
+50,2026-09-09,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento
+51,2026-09-08,chat,Cada atendente passa uma informação diferente,atendimento
+52,2026-11-25,telefone,"Prazo de entrega era sexta e já passou uma semana É urgente, uso para trabalhar.",entrega
+53,2026-11-15,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento
+54,2026-10-31,email,O produto parou de funcionar com duas semanas de uso,produto
+55,2026-11-17,email,"Pedi o cancelamento e me jogaram para outra fila, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",cancelamento
+56,2026-10-05,telefone,Veio com a tela trincada dentro da caixa,produto
+57,2026-10-08,telefone,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega
+58,2026-11-12,email,"Quero cancelar a assinatura e não acho onde É urgente, uso para trabalhar.",cancelamento
+59,2026-11-29,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+60,2026-09-11,chat,Quero cancelar a assinatura e não acho onde Isso já virou processo.,cancelamento
+61,2026-09-05,telefone,"Quero cancelar a assinatura e não acho onde É urgente, uso para trabalhar.",cancelamento
+62,2026-11-22,chat,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega
+63,2026-11-26,chat,"O atendente foi grosseiro e não resolveu nada É urgente, uso para trabalhar.",atendimento
+64,2026-09-08,email,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto
+65,2026-09-06,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+66,2026-11-22,rede_social,"Fiquei 40 minutos na fila do chat e desligaram, e ainda veio cobrança estranha no cartão",atendimento
+67,2026-11-25,chat,"O desconto prometido não entrou na cobrança, e o atendimento não ajudou em nada",cobranca
+68,2026-09-19,email,O atendente foi grosseiro e não resolveu nada,atendimento
+69,2026-11-18,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+70,2026-11-26,email,O atendente foi grosseiro e não resolveu nada Vou procurar o Procon.,atendimento
+71,2026-11-14,email,Já abri três chamados e ninguém responde,atendimento
+72,2026-11-26,rede_social,O desconto prometido não entrou na cobrança,cobranca
+73,2026-10-18,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento
+74,2026-10-13,chat,"A transportadora disse que entregou, mas não chegou nada",entrega
+75,2026-09-09,telefone,O produto parou de funcionar com duas semanas de uso,produto
+76,2026-09-21,telefone,O produto parou de funcionar com duas semanas de uso,produto
+77,2026-10-14,telefone,"A transportadora disse que entregou, mas não chegou nada É urgente, uso para trabalhar.",entrega
+78,2026-10-22,rede_social,O desconto prometido não entrou na cobrança,cobranca
+79,2026-09-05,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza, e ainda veio cobrança estranha no cartão",entrega
+80,2026-11-23,telefone,"O produto parou de funcionar com duas semanas de uso É urgente, uso para trabalhar.",produto
+81,2026-11-07,telefone,Cancelei mês passado e continuam me cobrando,cancelamento
+82,2026-11-12,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto
+83,2026-10-14,email,Veio com a tela trincada dentro da caixa,produto
+84,2026-09-11,rede_social,Já abri três chamados e ninguém responde Vou procurar o Procon.,atendimento
+85,2026-09-11,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega
+86,2026-10-17,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+87,2026-11-07,telefone,"Cancelei mês passado e continuam me cobrando É urgente, uso para trabalhar.",cancelamento
+88,2026-09-23,email,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca
+89,2026-10-14,telefone,Prazo de entrega era sexta e já passou uma semana,entrega
+90,2026-10-19,telefone,O item apresenta defeito e quero a troca,produto
+91,2026-09-24,chat,"O produto parou de funcionar com duas semanas de uso, fora que a entrega atrasou bastante",produto
+92,2026-09-22,chat,Já abri três chamados e ninguém responde,atendimento
+93,2026-10-29,email,Pedi o cancelamento e me jogaram para outra fila Isso já virou processo.,cancelamento
+94,2026-10-07,chat,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento
+95,2026-10-29,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento
+96,2026-11-21,rede_social,"O produto parou de funcionar com duas semanas de uso, e ainda veio cobrança estranha no cartão",produto
+97,2026-09-25,chat,"O suporte encerrou meu caso sem me avisar É urgente, uso para trabalhar.",atendimento
+98,2026-11-02,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+99,2026-09-23,rede_social,Já abri três chamados e ninguém responde,atendimento
+100,2026-09-01,rede_social,"A transportadora disse que entregou, mas não chegou nada, e o produto ainda veio com defeito",entrega
+101,2026-09-28,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+102,2026-09-11,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+103,2026-11-09,email,"A transportadora disse que entregou, mas não chegou nada",entrega
+104,2026-11-13,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada",cobranca
+105,2026-09-11,email,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto
+106,2026-09-14,chat,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega
+107,2026-11-07,telefone,Cancelei mês passado e continuam me cobrando,cancelamento
+108,2026-09-06,email,Entregaram no endereço errado e fecharam o chamado,entrega
+109,2026-09-01,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+110,2026-10-13,email,Quero o reembolso do valor cobrado indevidamente,cobranca
+111,2026-11-29,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+112,2026-09-29,rede_social,O item apresenta defeito e quero a troca,produto
+113,2026-11-20,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada",cobranca
+114,2026-09-21,email,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto
+115,2026-11-12,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+116,2026-11-07,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+117,2026-09-08,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+118,2026-11-09,email,Cancelei mês passado e continuam me cobrando,cancelamento
+119,2026-09-21,rede_social,Já abri três chamados e ninguém responde,atendimento
+120,2026-09-30,email,Veio um valor a mais na fatura que eu não reconheço,cobranca
+121,2026-11-14,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento
+122,2026-11-09,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+123,2026-10-24,telefone,O desconto prometido não entrou na cobrança Vou procurar o Procon.,cobranca
+124,2026-11-27,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+125,2026-11-19,email,"A transportadora disse que entregou, mas não chegou nada, estou pensando em cancelar tudo",entrega
+126,2026-10-18,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca
+127,2026-09-15,telefone,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo Vou procurar o Procon.",cobranca
+128,2026-10-17,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+129,2026-11-29,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+130,2026-10-01,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+131,2026-11-04,email,Chegou um modelo diferente do que eu comprei,produto
+132,2026-11-19,rede_social,Veio com a tela trincada dentro da caixa,produto
+133,2026-10-21,chat,Chegou um modelo diferente do que eu comprei,produto
+134,2026-11-16,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+135,2026-09-17,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+136,2026-11-12,telefone,"Cada atendente passa uma informação diferente É urgente, uso para trabalhar.",atendimento
+137,2026-11-28,rede_social,Já abri três chamados e ninguém responde,atendimento
+138,2026-09-30,email,O desconto prometido não entrou na cobrança,cobranca
+139,2026-10-20,rede_social,"O desconto prometido não entrou na cobrança, e o atendimento não ajudou em nada",cobranca
+140,2026-09-03,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+141,2026-11-21,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega
+142,2026-09-15,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega
+143,2026-09-25,rede_social,O desconto prometido não entrou na cobrança,cobranca
+144,2026-11-27,chat,"Meu pedido atrasou de novo e o rastreio não atualiza, estou pensando em cancelar tudo",entrega
+145,2026-10-05,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+146,2026-10-16,email,"O suporte encerrou meu caso sem me avisar, fora que a entrega atrasou bastante Isso já virou processo.",atendimento
+147,2026-09-17,email,Entregaram no endereço errado e fecharam o chamado,entrega
+148,2026-09-30,telefone,Já abri três chamados e ninguém responde,atendimento
+149,2026-09-29,email,O pacote voltou para o centro de distribuição sem aviso Vou procurar o Procon.,entrega
+150,2026-10-28,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca
+151,2026-11-26,rede_social,Chegou um modelo diferente do que eu comprei,produto
+152,2026-11-23,chat,Já abri três chamados e ninguém responde,atendimento
+153,2026-09-27,email,O produto parou de funcionar com duas semanas de uso,produto
+154,2026-11-04,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+155,2026-11-02,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza, estou pensando em cancelar tudo",entrega
+156,2026-09-05,email,Entregaram no endereço errado e fecharam o chamado,entrega
+157,2026-09-02,rede_social,O suporte encerrou meu caso sem me avisar,atendimento
+158,2026-10-11,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+159,2026-09-12,chat,Veio com a tela trincada dentro da caixa,produto
+160,2026-10-31,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca
+161,2026-10-07,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+162,2026-10-01,email,"Pedi o cancelamento e me jogaram para outra fila, e ainda veio cobrança estranha no cartão",cancelamento
+163,2026-10-29,chat,A bateria não dura nem metade do anunciado,produto
+164,2026-11-17,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+165,2026-09-04,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+166,2026-10-02,email,Preciso encerrar o contrato sem multa indevida Isso já virou processo.,cancelamento
+167,2026-10-23,chat,"Já abri três chamados e ninguém responde, e ainda veio cobrança estranha no cartão",atendimento
+168,2026-11-23,chat,O atendente foi grosseiro e não resolveu nada,atendimento
+169,2026-09-30,telefone,Prazo de entrega era sexta e já passou uma semana,entrega
+170,2026-11-04,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+171,2026-09-19,email,"A transportadora disse que entregou, mas não chegou nada, estou pensando em cancelar tudo",entrega
+172,2026-10-27,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca
+173,2026-10-19,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto
+174,2026-09-09,chat,Já abri três chamados e ninguém responde,atendimento
+175,2026-11-21,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+176,2026-10-28,telefone,O atendente foi grosseiro e não resolveu nada,atendimento
+177,2026-11-22,email,Entregaram no endereço errado e fecharam o chamado Isso já virou processo.,entrega
+178,2026-09-20,email,"Chegou um modelo diferente do que eu comprei, e o atendimento não ajudou em nada",produto
+179,2026-11-04,rede_social,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega
+180,2026-11-10,email,"A transportadora disse que entregou, mas não chegou nada",entrega
+181,2026-09-21,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo",cobranca
+182,2026-09-23,chat,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega
+183,2026-10-29,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+184,2026-09-20,telefone,Fiquei 40 minutos na fila do chat e desligaram Vou procurar o Procon.,atendimento
+185,2026-11-02,rede_social,Preciso encerrar o contrato sem multa indevida,cancelamento
+186,2026-09-09,email,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto
+187,2026-09-21,telefone,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca
+188,2026-10-08,chat,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto
+189,2026-09-18,telefone,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega
+190,2026-10-14,chat,O produto parou de funcionar com duas semanas de uso,produto
+191,2026-11-25,telefone,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega
+192,2026-09-18,email,Prazo de entrega era sexta e já passou uma semana,entrega
+193,2026-09-04,email,Veio com a tela trincada dentro da caixa,produto
+194,2026-09-30,rede_social,Veio um valor a mais na fatura que eu não reconheço Isso já virou processo.,cobranca
+195,2026-10-11,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+196,2026-09-01,rede_social,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+197,2026-10-19,chat,"Entregaram no endereço errado e fecharam o chamado, e o produto ainda veio com defeito É urgente, uso para trabalhar.",entrega
+198,2026-11-27,email,Cancelei mês passado e continuam me cobrando,cancelamento
+199,2026-11-22,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+200,2026-11-03,email,O pacote voltou para o centro de distribuição sem aviso,entrega
+201,2026-11-19,chat,Prazo de entrega era sexta e já passou uma semana,entrega
+202,2026-11-16,email,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca
+203,2026-10-04,telefone,O suporte encerrou meu caso sem me avisar,atendimento
+204,2026-11-07,chat,A bateria não dura nem metade do anunciado,produto
+205,2026-11-09,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",cobranca
+206,2026-09-15,rede_social,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto
+207,2026-11-26,chat,"O produto parou de funcionar com duas semanas de uso, fora que a entrega atrasou bastante",produto
+208,2026-09-23,telefone,"Veio um valor a mais na fatura que eu não reconheço, e o produto ainda veio com defeito",cobranca
+209,2026-10-06,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada Vou procurar o Procon.",cobranca
+210,2026-11-14,rede_social,"Chegou um modelo diferente do que eu comprei, fora que a entrega atrasou bastante Isso já virou processo.",produto
+211,2026-10-07,email,"Não quero renovar, mas o plano renovou sozinho",cancelamento
+212,2026-11-08,email,O pacote voltou para o centro de distribuição sem aviso,entrega
+213,2026-10-21,telefone,Entregaram no endereço errado e fecharam o chamado,entrega
+214,2026-10-01,telefone,Cada atendente passa uma informação diferente,atendimento
+215,2026-09-08,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+216,2026-09-22,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+217,2026-11-03,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+218,2026-09-26,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+219,2026-11-26,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+220,2026-10-31,telefone,Quero cancelar a assinatura e não acho onde Vou procurar o Procon.,cancelamento
+221,2026-11-11,chat,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca
+222,2026-11-17,telefone,"Cobraram duas vezes no meu cartão e ninguém estorna, e o produto ainda veio com defeito",cobranca
+223,2026-11-18,rede_social,Cada atendente passa uma informação diferente Vou procurar o Procon.,atendimento
+224,2026-10-05,email,Prazo de entrega era sexta e já passou uma semana,entrega
+225,2026-11-05,chat,O desconto prometido não entrou na cobrança,cobranca
+226,2026-09-28,email,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento
+227,2026-10-30,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+228,2026-11-03,chat,A bateria não dura nem metade do anunciado Vou procurar o Procon.,produto
+229,2026-09-17,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega
+230,2026-10-13,rede_social,"O pacote voltou para o centro de distribuição sem aviso, estou pensando em cancelar tudo",entrega
+231,2026-11-04,chat,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto
+232,2026-10-25,rede_social,A bateria não dura nem metade do anunciado,produto
+233,2026-11-17,rede_social,Chegou um modelo diferente do que eu comprei,produto
+234,2026-10-08,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+235,2026-10-18,email,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão",entrega
+236,2026-11-23,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+237,2026-10-14,telefone,"Cobraram duas vezes no meu cartão e ninguém estorna É urgente, uso para trabalhar.",cobranca
+238,2026-11-19,telefone,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto
+239,2026-10-25,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+240,2026-11-08,telefone,O desconto prometido não entrou na cobrança,cobranca
+241,2026-09-26,email,O pacote voltou para o centro de distribuição sem aviso Vou procurar o Procon.,entrega
+242,2026-09-20,chat,O desconto prometido não entrou na cobrança,cobranca
+243,2026-09-24,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+244,2026-10-26,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega
+245,2026-09-02,rede_social,O item apresenta defeito e quero a troca,produto
+246,2026-09-07,email,Cada atendente passa uma informação diferente,atendimento
+247,2026-09-07,telefone,Já abri três chamados e ninguém responde,atendimento
+248,2026-10-09,chat,O desconto prometido não entrou na cobrança,cobranca
+249,2026-10-22,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+250,2026-11-17,email,"Preciso encerrar o contrato sem multa indevida, e o produto ainda veio com defeito",cancelamento
+251,2026-09-30,telefone,O produto parou de funcionar com duas semanas de uso,produto
+252,2026-11-28,email,"Pedi o cancelamento e me jogaram para outra fila, fora que a entrega atrasou bastante",cancelamento
+253,2026-10-12,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+254,2026-11-24,email,O produto parou de funcionar com duas semanas de uso,produto
+255,2026-09-22,email,O pacote voltou para o centro de distribuição sem aviso,entrega
+256,2026-11-24,telefone,"O produto parou de funcionar com duas semanas de uso, e o atendimento não ajudou em nada",produto
+257,2026-10-02,telefone,Quero cancelar a assinatura e não acho onde Vou procurar o Procon.,cancelamento
+258,2026-09-24,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+259,2026-09-23,chat,"Prazo de entrega era sexta e já passou uma semana, estou pensando em cancelar tudo",entrega
+260,2026-10-22,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca
+261,2026-09-05,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+262,2026-11-26,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+263,2026-09-05,email,"O produto parou de funcionar com duas semanas de uso É urgente, uso para trabalhar.",produto
+264,2026-10-14,chat,"O desconto prometido não entrou na cobrança É urgente, uso para trabalhar.",cobranca
+265,2026-10-08,email,Já abri três chamados e ninguém responde,atendimento
+266,2026-11-18,telefone,O suporte encerrou meu caso sem me avisar,atendimento
+267,2026-11-07,chat,A bateria não dura nem metade do anunciado Vou procurar o Procon.,produto
+268,2026-10-03,rede_social,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega
+269,2026-09-12,chat,"Cobraram duas vezes no meu cartão e ninguém estorna É urgente, uso para trabalhar.",cobranca
+270,2026-10-19,telefone,A bateria não dura nem metade do anunciado,produto
+271,2026-09-17,chat,"Chegou um modelo diferente do que eu comprei, estou pensando em cancelar tudo",produto
+272,2026-09-22,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+273,2026-11-06,chat,Prazo de entrega era sexta e já passou uma semana,entrega
+274,2026-10-17,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca
+275,2026-09-22,telefone,Prazo de entrega era sexta e já passou uma semana Isso já virou processo.,entrega
+276,2026-11-09,chat,"O produto parou de funcionar com duas semanas de uso, fora que a entrega atrasou bastante Vou procurar o Procon.",produto
+277,2026-09-15,telefone,A bateria não dura nem metade do anunciado,produto
+278,2026-11-17,email,Chegou um modelo diferente do que eu comprei,produto
+279,2026-10-14,telefone,"Paguei o boleto e mesmo assim consta em aberto, fora que a entrega atrasou bastante",cobranca
+280,2026-09-03,telefone,Entregaram no endereço errado e fecharam o chamado,entrega
+281,2026-10-25,telefone,O atendente foi grosseiro e não resolveu nada,atendimento
+282,2026-11-10,chat,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega
+283,2026-09-02,email,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca
+284,2026-10-19,email,Cancelei mês passado e continuam me cobrando Isso já virou processo.,cancelamento
+285,2026-11-22,rede_social,"O atendente foi grosseiro e não resolveu nada, estou pensando em cancelar tudo",atendimento
+286,2026-11-19,telefone,O desconto prometido não entrou na cobrança,cobranca
+287,2026-11-17,chat,O desconto prometido não entrou na cobrança,cobranca
+288,2026-11-16,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+289,2026-11-13,email,"Já abri três chamados e ninguém responde, e ainda veio cobrança estranha no cartão",atendimento
+290,2026-10-27,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+291,2026-10-25,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+292,2026-09-27,email,O atendente foi grosseiro e não resolveu nada,atendimento
+293,2026-09-10,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+294,2026-10-28,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto
+295,2026-10-08,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca
+296,2026-10-26,chat,"Cada atendente passa uma informação diferente, estou pensando em cancelar tudo",atendimento
+297,2026-10-23,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+298,2026-10-24,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+299,2026-09-23,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega
+300,2026-09-10,email,A bateria não dura nem metade do anunciado,produto
+301,2026-09-04,email,O atendente foi grosseiro e não resolveu nada,atendimento
+302,2026-11-29,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+303,2026-11-08,rede_social,"Pedi o cancelamento e me jogaram para outra fila É urgente, uso para trabalhar.",cancelamento
+304,2026-10-30,telefone,O desconto prometido não entrou na cobrança,cobranca
+305,2026-09-15,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega
+306,2026-11-18,telefone,A bateria não dura nem metade do anunciado,produto
+307,2026-11-13,rede_social,O suporte encerrou meu caso sem me avisar,atendimento
+308,2026-10-05,chat,"Meu pedido atrasou de novo e o rastreio não atualiza, e o produto ainda veio com defeito",entrega
+309,2026-11-25,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega
+310,2026-11-12,rede_social,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento
+311,2026-09-16,rede_social,O desconto prometido não entrou na cobrança,cobranca
+312,2026-10-25,chat,Já abri três chamados e ninguém responde,atendimento
+313,2026-10-02,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+314,2026-11-07,rede_social,A bateria não dura nem metade do anunciado,produto
+315,2026-10-07,telefone,O item apresenta defeito e quero a troca,produto
+316,2026-11-11,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+317,2026-10-03,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+318,2026-09-27,email,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega
+319,2026-11-19,chat,Cobraram duas vezes no meu cartão e ninguém estorna Isso já virou processo.,cobranca
+320,2026-10-02,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+321,2026-10-11,telefone,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega
+322,2026-10-19,chat,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega
+323,2026-11-19,email,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca
+324,2026-10-14,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, fora que a entrega atrasou bastante",cobranca
+325,2026-10-24,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca
+326,2026-09-21,rede_social,O suporte encerrou meu caso sem me avisar,atendimento
+327,2026-10-04,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+328,2026-09-20,chat,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito",atendimento
+329,2026-11-10,email,Já abri três chamados e ninguém responde,atendimento
+330,2026-10-14,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+331,2026-11-23,rede_social,"Veio com a tela trincada dentro da caixa, estou pensando em cancelar tudo",produto
+332,2026-10-11,rede_social,Já abri três chamados e ninguém responde,atendimento
+333,2026-11-24,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega
+334,2026-11-20,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+335,2026-11-28,telefone,Entregaram no endereço errado e fecharam o chamado,entrega
+336,2026-11-05,chat,Meu pedido atrasou de novo e o rastreio não atualiza Vou procurar o Procon.,entrega
+337,2026-10-13,chat,O suporte encerrou meu caso sem me avisar,atendimento
+338,2026-11-07,telefone,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega
+339,2026-09-03,email,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega
+340,2026-10-14,email,Quero o reembolso do valor cobrado indevidamente,cobranca
+341,2026-09-09,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+342,2026-11-09,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+343,2026-11-21,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+344,2026-11-14,rede_social,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento
+345,2026-11-28,chat,"A transportadora disse que entregou, mas não chegou nada",entrega
+346,2026-09-19,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca
+347,2026-09-15,telefone,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto
+348,2026-10-13,rede_social,Paguei o boleto e mesmo assim consta em aberto Vou procurar o Procon.,cobranca
+349,2026-09-11,rede_social,Chegou um modelo diferente do que eu comprei,produto
+350,2026-09-26,email,"Prazo de entrega era sexta e já passou uma semana, estou pensando em cancelar tudo",entrega
+351,2026-09-07,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+352,2026-10-30,rede_social,Cada atendente passa uma informação diferente,atendimento
+353,2026-09-02,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca
+354,2026-09-18,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+355,2026-10-16,email,"A transportadora disse que entregou, mas não chegou nada, e o produto ainda veio com defeito",entrega
+356,2026-11-17,telefone,O produto parou de funcionar com duas semanas de uso,produto
+357,2026-10-30,chat,"O atendente foi grosseiro e não resolveu nada, e o produto ainda veio com defeito",atendimento
+358,2026-10-11,chat,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca
+359,2026-09-10,rede_social,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca
+360,2026-10-25,email,Veio com a tela trincada dentro da caixa Isso já virou processo.,produto
+361,2026-09-13,chat,A bateria não dura nem metade do anunciado,produto
+362,2026-11-20,email,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento
+363,2026-11-27,chat,"Prazo de entrega era sexta e já passou uma semana, e ainda veio cobrança estranha no cartão",entrega
+364,2026-11-16,chat,"Quero o reembolso do valor cobrado indevidamente, e o atendimento não ajudou em nada",cobranca
+365,2026-11-03,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega
+366,2026-09-19,email,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca
+367,2026-09-21,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca
+368,2026-11-01,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+369,2026-10-08,telefone,O desconto prometido não entrou na cobrança,cobranca
+370,2026-09-15,chat,O atendente foi grosseiro e não resolveu nada,atendimento
+371,2026-09-03,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+372,2026-11-12,rede_social,Cada atendente passa uma informação diferente,atendimento
+373,2026-09-08,telefone,"Fiquei 40 minutos na fila do chat e desligaram É urgente, uso para trabalhar.",atendimento
+374,2026-11-16,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+375,2026-11-26,chat,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega
+376,2026-09-24,chat,Chegou um modelo diferente do que eu comprei,produto
+377,2026-10-07,chat,O produto parou de funcionar com duas semanas de uso,produto
+378,2026-09-08,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+379,2026-10-31,chat,"Não quero renovar, mas o plano renovou sozinho",cancelamento
+380,2026-11-21,email,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo",cobranca
+381,2026-09-25,rede_social,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+382,2026-11-15,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca
+383,2026-10-02,email,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca
+384,2026-11-15,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+385,2026-09-22,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+386,2026-11-17,email,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca
+387,2026-10-12,email,"Veio com a tela trincada dentro da caixa, e ainda veio cobrança estranha no cartão",produto
+388,2026-10-05,rede_social,Chegou um modelo diferente do que eu comprei,produto
+389,2026-10-22,chat,"O pacote voltou para o centro de distribuição sem aviso, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",entrega
+390,2026-09-05,chat,"Chegou um modelo diferente do que eu comprei, e ainda veio cobrança estranha no cartão",produto
+391,2026-09-05,email,"A transportadora disse que entregou, mas não chegou nada",entrega
+392,2026-10-27,email,"Veio um valor a mais na fatura que eu não reconheço, estou pensando em cancelar tudo",cobranca
+393,2026-11-02,email,O atendente foi grosseiro e não resolveu nada,atendimento
+394,2026-09-28,telefone,"Paguei o boleto e mesmo assim consta em aberto É urgente, uso para trabalhar.",cobranca
+395,2026-11-07,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+396,2026-11-25,email,"Não quero renovar, mas o plano renovou sozinho Isso já virou processo.",cancelamento
+397,2026-11-23,rede_social,Cada atendente passa uma informação diferente,atendimento
+398,2026-09-12,telefone,"A transportadora disse que entregou, mas não chegou nada, estou pensando em cancelar tudo É urgente, uso para trabalhar.",entrega
+399,2026-10-10,chat,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega
+400,2026-09-28,telefone,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+401,2026-10-28,telefone,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão",entrega
+402,2026-09-04,email,"O item apresenta defeito e quero a troca, e o atendimento não ajudou em nada",produto
+403,2026-09-22,rede_social,"Não quero renovar, mas o plano renovou sozinho",cancelamento
+404,2026-10-14,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+405,2026-11-20,telefone,Preciso encerrar o contrato sem multa indevida,cancelamento
+406,2026-11-01,telefone,O item apresenta defeito e quero a troca,produto
+407,2026-11-02,rede_social,Veio com a tela trincada dentro da caixa,produto
+408,2026-10-06,telefone,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega
+409,2026-10-29,chat,"O desconto prometido não entrou na cobrança, fora que a entrega atrasou bastante",cobranca
+410,2026-11-18,telefone,O atendente foi grosseiro e não resolveu nada,atendimento
+411,2026-09-27,chat,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca
+412,2026-11-18,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+413,2026-11-23,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+414,2026-09-15,email,Já abri três chamados e ninguém responde Isso já virou processo.,atendimento
+415,2026-09-06,email,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+416,2026-10-02,telefone,Prazo de entrega era sexta e já passou uma semana,entrega
+417,2026-09-26,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+418,2026-10-02,rede_social,"O suporte encerrou meu caso sem me avisar, fora que a entrega atrasou bastante",atendimento
+419,2026-10-31,chat,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca
+420,2026-11-08,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+421,2026-10-22,chat,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega
+422,2026-10-19,chat,Cancelei mês passado e continuam me cobrando,cancelamento
+423,2026-09-23,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+424,2026-10-02,email,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca
+425,2026-10-23,telefone,"A transportadora disse que entregou, mas não chegou nada, e o atendimento não ajudou em nada",entrega
+426,2026-09-14,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+427,2026-11-14,email,"Prazo de entrega era sexta e já passou uma semana É urgente, uso para trabalhar.",entrega
+428,2026-09-08,email,Entregaram no endereço errado e fecharam o chamado,entrega
+429,2026-11-05,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento
+430,2026-11-06,rede_social,"Entregaram no endereço errado e fecharam o chamado, e o atendimento não ajudou em nada",entrega
+431,2026-10-29,email,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega
+432,2026-09-18,chat,Veio com a tela trincada dentro da caixa,produto
+433,2026-09-25,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+434,2026-09-27,email,O produto parou de funcionar com duas semanas de uso,produto
+435,2026-09-01,email,"O pacote voltou para o centro de distribuição sem aviso, estou pensando em cancelar tudo É urgente, uso para trabalhar.",entrega
+436,2026-09-09,rede_social,Já abri três chamados e ninguém responde,atendimento
+437,2026-10-09,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+438,2026-09-25,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+439,2026-09-27,chat,Cancelei mês passado e continuam me cobrando,cancelamento
+440,2026-10-08,email,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento
+441,2026-09-18,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+442,2026-11-22,rede_social,O atendente foi grosseiro e não resolveu nada Isso já virou processo.,atendimento
+443,2026-10-09,chat,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca
+444,2026-11-06,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento
+445,2026-10-14,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, e o produto ainda veio com defeito É urgente, uso para trabalhar.",cobranca
+446,2026-09-13,telefone,Prazo de entrega era sexta e já passou uma semana,entrega
+447,2026-09-09,telefone,Entregaram no endereço errado e fecharam o chamado,entrega
+448,2026-11-13,rede_social,O desconto prometido não entrou na cobrança,cobranca
+449,2026-09-22,telefone,Cancelei mês passado e continuam me cobrando,cancelamento
+450,2026-11-01,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+451,2026-11-05,email,O item apresenta defeito e quero a troca,produto
+452,2026-11-21,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto
+453,2026-10-26,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+454,2026-10-13,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+455,2026-09-25,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+456,2026-11-14,email,O produto parou de funcionar com duas semanas de uso,produto
+457,2026-09-12,rede_social,"O atendente foi grosseiro e não resolveu nada, e o produto ainda veio com defeito Vou procurar o Procon.",atendimento
+458,2026-11-20,chat,"A bateria não dura nem metade do anunciado, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",produto
+459,2026-11-05,rede_social,"Prazo de entrega era sexta e já passou uma semana, e ainda veio cobrança estranha no cartão",entrega
+460,2026-09-01,email,Quero o reembolso do valor cobrado indevidamente,cobranca
+461,2026-10-16,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+462,2026-10-16,email,O desconto prometido não entrou na cobrança,cobranca
+463,2026-09-27,chat,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca
+464,2026-11-22,chat,Pedi o cancelamento e me jogaram para outra fila Vou procurar o Procon.,cancelamento
+465,2026-10-19,email,Preciso encerrar o contrato sem multa indevida,cancelamento
+466,2026-10-27,telefone,O produto parou de funcionar com duas semanas de uso,produto
+467,2026-09-23,telefone,"O item apresenta defeito e quero a troca, e ainda veio cobrança estranha no cartão",produto
+468,2026-09-07,email,Entregaram no endereço errado e fecharam o chamado,entrega
+469,2026-10-26,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+470,2026-10-26,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+471,2026-11-20,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+472,2026-09-02,chat,"Não quero renovar, mas o plano renovou sozinho",cancelamento
+473,2026-10-28,rede_social,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento
+474,2026-09-29,rede_social,O desconto prometido não entrou na cobrança Vou procurar o Procon.,cobranca
+475,2026-09-09,telefone,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+476,2026-10-18,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+477,2026-09-07,chat,"Quero cancelar a assinatura e não acho onde, e ainda veio cobrança estranha no cartão",cancelamento
+478,2026-09-07,telefone,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega
+479,2026-11-07,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+480,2026-09-30,rede_social,"O atendente foi grosseiro e não resolveu nada, fora que a entrega atrasou bastante",atendimento
+481,2026-11-09,chat,Preciso encerrar o contrato sem multa indevida,cancelamento
+482,2026-10-19,rede_social,O desconto prometido não entrou na cobrança,cobranca
+483,2026-11-19,rede_social,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca
+484,2026-10-23,rede_social,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo",cobranca
+485,2026-10-28,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+486,2026-09-03,chat,Cada atendente passa uma informação diferente,atendimento
+487,2026-10-07,chat,O desconto prometido não entrou na cobrança,cobranca
+488,2026-10-12,rede_social,"A transportadora disse que entregou, mas não chegou nada Vou procurar o Procon.",entrega
+489,2026-10-30,chat,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo",cobranca
+490,2026-09-06,rede_social,"Veio um valor a mais na fatura que eu não reconheço, e o produto ainda veio com defeito Vou procurar o Procon.",cobranca
+491,2026-09-02,telefone,"Preciso encerrar o contrato sem multa indevida, e o produto ainda veio com defeito",cancelamento
+492,2026-09-09,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+493,2026-09-19,rede_social,O item apresenta defeito e quero a troca,produto
+494,2026-10-16,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+495,2026-09-20,chat,O desconto prometido não entrou na cobrança,cobranca
+496,2026-09-06,rede_social,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega
+497,2026-11-05,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega
+498,2026-10-10,email,Prazo de entrega era sexta e já passou uma semana,entrega
+499,2026-11-24,chat,Prazo de entrega era sexta e já passou uma semana,entrega
+500,2026-10-17,email,A bateria não dura nem metade do anunciado,produto
+501,2026-10-28,telefone,Já abri três chamados e ninguém responde,atendimento
+502,2026-09-10,telefone,"O desconto prometido não entrou na cobrança, estou pensando em cancelar tudo",cobranca
+503,2026-11-08,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+504,2026-10-10,chat,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto
+505,2026-10-06,email,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega
+506,2026-09-28,telefone,"Cancelei mês passado e continuam me cobrando, e ainda veio cobrança estranha no cartão É urgente, uso para trabalhar.",cancelamento
+507,2026-11-29,email,"Prazo de entrega era sexta e já passou uma semana, e o produto ainda veio com defeito Vou procurar o Procon.",entrega
+508,2026-11-27,telefone,Entregaram no endereço errado e fecharam o chamado Isso já virou processo.,entrega
+509,2026-10-08,chat,"Pedi o cancelamento e me jogaram para outra fila, e ainda veio cobrança estranha no cartão",cancelamento
+510,2026-11-09,email,Veio um valor a mais na fatura que eu não reconheço,cobranca
+511,2026-10-14,email,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca
+512,2026-11-21,email,Quero o reembolso do valor cobrado indevidamente Isso já virou processo.,cobranca
+513,2026-10-21,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+514,2026-09-06,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+515,2026-10-19,email,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento
+516,2026-09-23,telefone,O desconto prometido não entrou na cobrança,cobranca
+517,2026-09-15,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+518,2026-11-24,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+519,2026-10-19,email,Entregaram no endereço errado e fecharam o chamado Isso já virou processo.,entrega
+520,2026-09-05,rede_social,Paguei o boleto e mesmo assim consta em aberto Vou procurar o Procon.,cobranca
+521,2026-09-18,telefone,"O suporte encerrou meu caso sem me avisar É urgente, uso para trabalhar.",atendimento
+522,2026-09-09,chat,A bateria não dura nem metade do anunciado,produto
+523,2026-10-18,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+524,2026-11-24,telefone,Cancelei mês passado e continuam me cobrando,cancelamento
+525,2026-09-10,telefone,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega
+526,2026-11-03,telefone,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto
+527,2026-10-23,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+528,2026-09-28,rede_social,A bateria não dura nem metade do anunciado,produto
+529,2026-10-20,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+530,2026-11-08,email,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca
+531,2026-09-13,email,"Meu pedido atrasou de novo e o rastreio não atualiza, e o produto ainda veio com defeito Isso já virou processo.",entrega
+532,2026-09-29,email,A bateria não dura nem metade do anunciado,produto
+533,2026-09-13,rede_social,O desconto prometido não entrou na cobrança,cobranca
+534,2026-11-28,email,Veio um valor a mais na fatura que eu não reconheço,cobranca
+535,2026-10-17,email,Cada atendente passa uma informação diferente,atendimento
+536,2026-09-02,rede_social,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca
+537,2026-09-05,chat,"O produto parou de funcionar com duas semanas de uso, e ainda veio cobrança estranha no cartão",produto
+538,2026-09-07,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+539,2026-09-12,chat,"Quero cancelar a assinatura e não acho onde É urgente, uso para trabalhar.",cancelamento
+540,2026-09-20,telefone,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca
+541,2026-10-21,chat,"Veio um valor a mais na fatura que eu não reconheço, fora que a entrega atrasou bastante",cobranca
+542,2026-10-29,rede_social,O desconto prometido não entrou na cobrança Vou procurar o Procon.,cobranca
+543,2026-11-23,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+544,2026-11-22,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento
+545,2026-09-19,email,O atendente foi grosseiro e não resolveu nada,atendimento
+546,2026-10-04,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+547,2026-10-01,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+548,2026-09-03,rede_social,Pedi o cancelamento e me jogaram para outra fila Vou procurar o Procon.,cancelamento
+549,2026-10-03,rede_social,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+550,2026-10-14,email,Prazo de entrega era sexta e já passou uma semana,entrega
+551,2026-09-09,rede_social,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto
+552,2026-10-21,chat,"Fiquei 40 minutos na fila do chat e desligaram, fora que a entrega atrasou bastante",atendimento
+553,2026-10-01,chat,Prazo de entrega era sexta e já passou uma semana,entrega
+554,2026-09-05,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto
+555,2026-11-17,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+556,2026-11-26,email,"Fiquei 40 minutos na fila do chat e desligaram, fora que a entrega atrasou bastante",atendimento
+557,2026-09-11,telefone,O item apresenta defeito e quero a troca,produto
+558,2026-10-03,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca
+559,2026-11-06,rede_social,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto
+560,2026-10-30,telefone,Entregaram no endereço errado e fecharam o chamado,entrega
+561,2026-11-19,chat,O item apresenta defeito e quero a troca,produto
+562,2026-10-02,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+563,2026-10-23,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna É urgente, uso para trabalhar.",cobranca
+564,2026-11-25,chat,O desconto prometido não entrou na cobrança,cobranca
+565,2026-09-15,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+566,2026-10-16,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+567,2026-10-08,rede_social,O desconto prometido não entrou na cobrança,cobranca
+568,2026-10-22,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+569,2026-11-21,telefone,Prazo de entrega era sexta e já passou uma semana,entrega
+570,2026-09-01,chat,"O pacote voltou para o centro de distribuição sem aviso, e o produto ainda veio com defeito",entrega
+571,2026-09-09,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+572,2026-09-14,email,Quero o reembolso do valor cobrado indevidamente,cobranca
+573,2026-11-04,rede_social,"O suporte encerrou meu caso sem me avisar, fora que a entrega atrasou bastante",atendimento
+574,2026-09-09,telefone,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega
+575,2026-09-01,email,"A transportadora disse que entregou, mas não chegou nada",entrega
+576,2026-11-29,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+577,2026-10-12,email,Quero cancelar a assinatura e não acho onde,cancelamento
+578,2026-11-11,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+579,2026-10-11,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+580,2026-09-11,email,Veio com a tela trincada dentro da caixa,produto
+581,2026-11-14,rede_social,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca
+582,2026-09-25,rede_social,Cada atendente passa uma informação diferente,atendimento
+583,2026-09-22,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+584,2026-11-22,chat,O desconto prometido não entrou na cobrança,cobranca
+585,2026-09-13,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+586,2026-10-21,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento
+587,2026-11-20,email,"O pacote voltou para o centro de distribuição sem aviso, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",entrega
+588,2026-10-23,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+589,2026-11-02,email,"Fiquei 40 minutos na fila do chat e desligaram, e ainda veio cobrança estranha no cartão",atendimento
+590,2026-11-27,telefone,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega
+591,2026-11-24,rede_social,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto
+592,2026-09-25,chat,O item apresenta defeito e quero a troca,produto
+593,2026-09-30,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+594,2026-09-17,chat,"O desconto prometido não entrou na cobrança É urgente, uso para trabalhar.",cobranca
+595,2026-09-02,email,Prazo de entrega era sexta e já passou uma semana,entrega
+596,2026-10-19,email,"Quero o reembolso do valor cobrado indevidamente, fora que a entrega atrasou bastante Isso já virou processo.",cobranca
+597,2026-11-11,telefone,"Pedi o cancelamento e me jogaram para outra fila É urgente, uso para trabalhar.",cancelamento
+598,2026-11-01,email,Cada atendente passa uma informação diferente Vou procurar o Procon.,atendimento
+599,2026-10-18,telefone,Já abri três chamados e ninguém responde,atendimento
+600,2026-09-29,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega
+601,2026-09-04,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+602,2026-11-13,rede_social,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto
+603,2026-09-29,email,Cancelei mês passado e continuam me cobrando Isso já virou processo.,cancelamento
+604,2026-09-06,telefone,Fiquei 40 minutos na fila do chat e desligaram Isso já virou processo.,atendimento
+605,2026-09-08,email,O desconto prometido não entrou na cobrança,cobranca
+606,2026-11-23,telefone,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca
+607,2026-10-10,rede_social,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto
+608,2026-10-18,chat,Veio com a tela trincada dentro da caixa,produto
+609,2026-09-21,rede_social,O desconto prometido não entrou na cobrança,cobranca
+610,2026-09-11,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega
+611,2026-10-05,rede_social,Chegou um modelo diferente do que eu comprei,produto
+612,2026-10-22,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+613,2026-11-15,email,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca
+614,2026-09-10,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega
+615,2026-09-10,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo É urgente, uso para trabalhar.",cobranca
+616,2026-09-13,rede_social,O item apresenta defeito e quero a troca,produto
+617,2026-10-07,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+618,2026-11-07,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca
+619,2026-11-12,email,O pacote voltou para o centro de distribuição sem aviso,entrega
+620,2026-09-10,rede_social,O produto parou de funcionar com duas semanas de uso,produto
+621,2026-11-26,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+622,2026-11-26,telefone,Paguei o boleto e mesmo assim consta em aberto Vou procurar o Procon.,cobranca
+623,2026-10-22,rede_social,Preciso encerrar o contrato sem multa indevida,cancelamento
+624,2026-11-25,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+625,2026-09-11,telefone,O desconto prometido não entrou na cobrança,cobranca
+626,2026-10-24,telefone,Cada atendente passa uma informação diferente,atendimento
+627,2026-10-26,rede_social,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito Vou procurar o Procon.",atendimento
+628,2026-10-22,email,Preciso encerrar o contrato sem multa indevida Isso já virou processo.,cancelamento
+629,2026-11-03,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca
+630,2026-11-09,chat,Veio com a tela trincada dentro da caixa,produto
+631,2026-10-12,rede_social,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto
+632,2026-11-19,chat,Quero cancelar a assinatura e não acho onde,cancelamento
+633,2026-10-04,chat,O item apresenta defeito e quero a troca,produto
+634,2026-11-05,email,O pacote voltou para o centro de distribuição sem aviso,entrega
+635,2026-10-28,rede_social,"O atendente foi grosseiro e não resolveu nada, estou pensando em cancelar tudo",atendimento
+636,2026-10-20,telefone,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito",atendimento
+637,2026-09-19,chat,Veio um valor a mais na fatura que eu não reconheço Vou procurar o Procon.,cobranca
+638,2026-10-31,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+639,2026-10-16,telefone,Preciso encerrar o contrato sem multa indevida,cancelamento
+640,2026-09-18,email,"Pedi o cancelamento e me jogaram para outra fila, e o atendimento não ajudou em nada",cancelamento
+641,2026-10-24,email,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto
+642,2026-11-17,email,O item apresenta defeito e quero a troca Vou procurar o Procon.,produto
+643,2026-09-18,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento
+644,2026-11-16,rede_social,O desconto prometido não entrou na cobrança,cobranca
+645,2026-09-11,rede_social,O item apresenta defeito e quero a troca,produto
+646,2026-11-24,chat,"Cancelei mês passado e continuam me cobrando, e o atendimento não ajudou em nada",cancelamento
+647,2026-10-19,email,"O desconto prometido não entrou na cobrança, fora que a entrega atrasou bastante",cobranca
+648,2026-09-11,telefone,O produto parou de funcionar com duas semanas de uso,produto
+649,2026-09-29,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega
+650,2026-10-20,telefone,"Cancelei mês passado e continuam me cobrando, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",cancelamento
+651,2026-09-10,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+652,2026-09-13,chat,Prazo de entrega era sexta e já passou uma semana,entrega
+653,2026-10-17,email,"O produto parou de funcionar com duas semanas de uso, e o atendimento não ajudou em nada",produto
+654,2026-11-15,email,"Quero o reembolso do valor cobrado indevidamente, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",cobranca
+655,2026-09-28,telefone,O atendente foi grosseiro e não resolveu nada,atendimento
+656,2026-09-28,email,Cada atendente passa uma informação diferente,atendimento
+657,2026-09-17,rede_social,"Fiquei 40 minutos na fila do chat e desligaram, e ainda veio cobrança estranha no cartão",atendimento
+658,2026-09-29,email,Veio com a tela trincada dentro da caixa,produto
+659,2026-10-14,email,Já abri três chamados e ninguém responde Vou procurar o Procon.,atendimento
+660,2026-11-13,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+661,2026-11-16,email,A bateria não dura nem metade do anunciado,produto
+662,2026-11-22,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca
+663,2026-10-23,email,O atendente foi grosseiro e não resolveu nada,atendimento
+664,2026-09-21,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o produto ainda veio com defeito",cobranca
+665,2026-09-11,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+666,2026-11-19,rede_social,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento
+667,2026-10-03,email,Preciso encerrar o contrato sem multa indevida,cancelamento
+668,2026-09-19,telefone,"O suporte encerrou meu caso sem me avisar É urgente, uso para trabalhar.",atendimento
+669,2026-09-18,telefone,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento
+670,2026-10-16,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento
+671,2026-11-27,telefone,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca
+672,2026-09-09,chat,Prazo de entrega era sexta e já passou uma semana,entrega
+673,2026-11-05,telefone,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto
+674,2026-10-09,telefone,"O produto parou de funcionar com duas semanas de uso, e o atendimento não ajudou em nada",produto
+675,2026-10-18,chat,O atendente foi grosseiro e não resolveu nada,atendimento
+676,2026-11-16,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca
+677,2026-09-21,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento
+678,2026-09-19,email,"A bateria não dura nem metade do anunciado, fora que a entrega atrasou bastante",produto
+679,2026-09-24,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca
+680,2026-10-17,rede_social,O suporte encerrou meu caso sem me avisar Vou procurar o Procon.,atendimento
+681,2026-09-22,rede_social,"Não quero renovar, mas o plano renovou sozinho É urgente, uso para trabalhar.",cancelamento
+682,2026-10-08,telefone,Veio com a tela trincada dentro da caixa,produto
+683,2026-10-17,chat,O desconto prometido não entrou na cobrança,cobranca
+684,2026-09-27,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+685,2026-09-23,email,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega
+686,2026-09-04,rede_social,O desconto prometido não entrou na cobrança,cobranca
+687,2026-10-13,chat,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega
+688,2026-11-26,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+689,2026-10-01,chat,Já abri três chamados e ninguém responde Isso já virou processo.,atendimento
+690,2026-11-14,rede_social,"A transportadora disse que entregou, mas não chegou nada É urgente, uso para trabalhar.",entrega
+691,2026-10-20,rede_social,O desconto prometido não entrou na cobrança,cobranca
+692,2026-09-06,rede_social,Cada atendente passa uma informação diferente,atendimento
+693,2026-11-19,telefone,Prazo de entrega era sexta e já passou uma semana,entrega
+694,2026-11-15,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza Isso já virou processo.,entrega
+695,2026-10-07,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+696,2026-11-13,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+697,2026-11-22,email,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega
+698,2026-10-14,chat,"Cancelei mês passado e continuam me cobrando É urgente, uso para trabalhar.",cancelamento
+699,2026-11-26,chat,Cancelei mês passado e continuam me cobrando,cancelamento
+700,2026-11-18,rede_social,O pacote voltou para o centro de distribuição sem aviso Vou procurar o Procon.,entrega
+701,2026-09-11,rede_social,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto
+702,2026-10-11,telefone,"O pacote voltou para o centro de distribuição sem aviso, estou pensando em cancelar tudo Vou procurar o Procon.",entrega
+703,2026-09-02,chat,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega
+704,2026-11-05,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+705,2026-10-18,email,Prazo de entrega era sexta e já passou uma semana,entrega
+706,2026-11-10,email,Já abri três chamados e ninguém responde,atendimento
+707,2026-10-12,rede_social,Chegou um modelo diferente do que eu comprei,produto
+708,2026-11-10,chat,Veio com a tela trincada dentro da caixa,produto
+709,2026-11-18,email,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca
+710,2026-10-04,telefone,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega
+711,2026-09-17,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+712,2026-11-27,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+713,2026-11-11,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+714,2026-10-05,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+715,2026-09-27,telefone,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento
+716,2026-09-24,telefone,"O atendente foi grosseiro e não resolveu nada É urgente, uso para trabalhar.",atendimento
+717,2026-10-25,rede_social,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto
+718,2026-10-07,telefone,O desconto prometido não entrou na cobrança,cobranca
+719,2026-09-30,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+720,2026-09-09,email,"Não quero renovar, mas o plano renovou sozinho",cancelamento
+721,2026-09-28,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+722,2026-11-14,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+723,2026-09-22,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento
+724,2026-09-21,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega
+725,2026-09-11,chat,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega
+726,2026-09-26,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+727,2026-09-18,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega
+728,2026-10-03,telefone,Já abri três chamados e ninguém responde,atendimento
+729,2026-09-07,chat,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca
+730,2026-09-08,rede_social,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto
+731,2026-11-20,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega
+732,2026-11-11,chat,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega
+733,2026-10-15,email,"A transportadora disse que entregou, mas não chegou nada, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",entrega
+734,2026-09-21,email,"Preciso encerrar o contrato sem multa indevida, e ainda veio cobrança estranha no cartão",cancelamento
+735,2026-09-12,chat,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão",entrega
+736,2026-11-14,email,O desconto prometido não entrou na cobrança,cobranca
+737,2026-11-22,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+738,2026-10-16,email,Quero o reembolso do valor cobrado indevidamente,cobranca
+739,2026-11-03,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento
+740,2026-10-08,telefone,Veio com a tela trincada dentro da caixa,produto
+741,2026-09-19,email,Prazo de entrega era sexta e já passou uma semana Isso já virou processo.,entrega
+742,2026-09-18,rede_social,"Não quero renovar, mas o plano renovou sozinho",cancelamento
+743,2026-10-02,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo É urgente, uso para trabalhar.",cobranca
+744,2026-11-17,email,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca
+745,2026-10-02,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+746,2026-11-14,telefone,Já abri três chamados e ninguém responde,atendimento
+747,2026-11-07,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega
+748,2026-11-28,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+749,2026-09-24,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+750,2026-10-22,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+751,2026-10-06,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca
+752,2026-11-08,email,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega
+753,2026-10-26,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento
+754,2026-11-02,chat,Quero cancelar a assinatura e não acho onde Isso já virou processo.,cancelamento
+755,2026-10-30,rede_social,O desconto prometido não entrou na cobrança,cobranca
+756,2026-09-27,telefone,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca
+757,2026-10-21,email,"O desconto prometido não entrou na cobrança, e o atendimento não ajudou em nada",cobranca
+758,2026-11-21,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+759,2026-11-04,email,"A bateria não dura nem metade do anunciado, e o atendimento não ajudou em nada",produto
+760,2026-09-05,chat,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca
+761,2026-09-22,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento
+762,2026-09-08,telefone,Chegou um modelo diferente do que eu comprei,produto
+763,2026-11-12,rede_social,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito",atendimento
+764,2026-10-11,telefone,"Prazo de entrega era sexta e já passou uma semana, e o produto ainda veio com defeito",entrega
+765,2026-11-07,chat,"O atendente foi grosseiro e não resolveu nada, e ainda veio cobrança estranha no cartão",atendimento
+766,2026-10-02,rede_social,"Quero cancelar a assinatura e não acho onde, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",cancelamento
+767,2026-10-28,rede_social,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento
+768,2026-10-17,rede_social,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca
+769,2026-09-05,rede_social,"O pacote voltou para o centro de distribuição sem aviso, e o produto ainda veio com defeito",entrega
+770,2026-11-01,telefone,"Cobraram duas vezes no meu cartão e ninguém estorna, fora que a entrega atrasou bastante",cobranca
+771,2026-09-30,chat,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega
+772,2026-09-05,telefone,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto
+773,2026-10-20,chat,A bateria não dura nem metade do anunciado,produto
+774,2026-10-14,email,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+775,2026-10-10,chat,Prazo de entrega era sexta e já passou uma semana,entrega
+776,2026-09-15,email,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo",cobranca
+777,2026-09-21,rede_social,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto
+778,2026-09-29,email,O suporte encerrou meu caso sem me avisar,atendimento
+779,2026-11-05,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+780,2026-10-28,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+781,2026-10-22,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada",cobranca
+782,2026-11-11,email,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto
+783,2026-09-02,rede_social,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto
+784,2026-10-24,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento
+785,2026-11-07,telefone,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca
+786,2026-10-05,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+787,2026-10-15,rede_social,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto
+788,2026-09-17,chat,Cancelei mês passado e continuam me cobrando,cancelamento
+789,2026-10-18,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+790,2026-11-14,rede_social,"Fiquei 40 minutos na fila do chat e desligaram É urgente, uso para trabalhar.",atendimento
+791,2026-10-03,email,"A transportadora disse que entregou, mas não chegou nada",entrega
+792,2026-09-06,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+793,2026-11-13,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+794,2026-10-30,telefone,"O suporte encerrou meu caso sem me avisar, e ainda veio cobrança estranha no cartão",atendimento
+795,2026-09-21,rede_social,A bateria não dura nem metade do anunciado,produto
+796,2026-09-27,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+797,2026-10-04,rede_social,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão Isso já virou processo.",entrega
+798,2026-09-30,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca
+799,2026-11-26,chat,O item apresenta defeito e quero a troca,produto
+800,2026-10-06,chat,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega
+801,2026-11-07,email,O produto parou de funcionar com duas semanas de uso,produto
+802,2026-10-08,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+803,2026-10-02,rede_social,"Entregaram no endereço errado e fecharam o chamado, e o atendimento não ajudou em nada",entrega
+804,2026-10-19,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca
+805,2026-09-20,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento
+806,2026-09-09,email,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto
+807,2026-09-15,rede_social,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto
+808,2026-11-25,chat,"Chegou um modelo diferente do que eu comprei, e o atendimento não ajudou em nada",produto
+809,2026-09-07,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+810,2026-10-11,telefone,"Paguei o boleto e mesmo assim consta em aberto, fora que a entrega atrasou bastante É urgente, uso para trabalhar.",cobranca
+811,2026-11-20,telefone,"A transportadora disse que entregou, mas não chegou nada, e o atendimento não ajudou em nada",entrega
+812,2026-09-20,rede_social,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega
+813,2026-09-15,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega
+814,2026-09-21,rede_social,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento
+815,2026-11-03,chat,"Prazo de entrega era sexta e já passou uma semana, e ainda veio cobrança estranha no cartão",entrega
+816,2026-09-22,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca
+817,2026-10-29,rede_social,O suporte encerrou meu caso sem me avisar,atendimento
+818,2026-09-24,chat,Cancelei mês passado e continuam me cobrando,cancelamento
+819,2026-09-14,chat,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento
+820,2026-11-10,chat,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto
+821,2026-10-21,email,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+822,2026-11-05,email,Pedi o cancelamento e me jogaram para outra fila Vou procurar o Procon.,cancelamento
+823,2026-11-06,telefone,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+824,2026-10-11,telefone,Quero o reembolso do valor cobrado indevidamente Isso já virou processo.,cobranca
+825,2026-09-11,rede_social,"O suporte encerrou meu caso sem me avisar, e o produto ainda veio com defeito",atendimento
+826,2026-11-11,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+827,2026-09-12,chat,"O atendente foi grosseiro e não resolveu nada, estou pensando em cancelar tudo",atendimento
+828,2026-10-17,rede_social,"Entregaram no endereço errado e fecharam o chamado, e o atendimento não ajudou em nada Isso já virou processo.",entrega
+829,2026-11-26,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+830,2026-11-07,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega
+831,2026-10-11,email,Cada atendente passa uma informação diferente,atendimento
+832,2026-11-28,email,O item apresenta defeito e quero a troca,produto
+833,2026-11-27,telefone,Veio um valor a mais na fatura que eu não reconheço Vou procurar o Procon.,cobranca
+834,2026-10-15,telefone,O item apresenta defeito e quero a troca,produto
+835,2026-10-30,email,Veio um valor a mais na fatura que eu não reconheço,cobranca
+836,2026-10-28,email,Veio com a tela trincada dentro da caixa Isso já virou processo.,produto
+837,2026-11-19,telefone,"O item apresenta defeito e quero a troca É urgente, uso para trabalhar.",produto
+838,2026-11-13,rede_social,"O atendente foi grosseiro e não resolveu nada É urgente, uso para trabalhar.",atendimento
+839,2026-11-15,rede_social,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto
+840,2026-11-08,rede_social,Cada atendente passa uma informação diferente,atendimento
+841,2026-09-18,email,O suporte encerrou meu caso sem me avisar,atendimento
+842,2026-09-05,rede_social,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega
+843,2026-11-26,chat,Quero cancelar a assinatura e não acho onde,cancelamento
+844,2026-10-10,rede_social,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento
+845,2026-10-27,email,Prazo de entrega era sexta e já passou uma semana Isso já virou processo.,entrega
+846,2026-10-29,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento
+847,2026-10-08,telefone,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto
+848,2026-11-15,chat,O suporte encerrou meu caso sem me avisar,atendimento
+849,2026-10-30,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca
+850,2026-11-07,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca
+851,2026-09-22,chat,Cada atendente passa uma informação diferente,atendimento
+852,2026-09-16,telefone,"Veio com a tela trincada dentro da caixa, estou pensando em cancelar tudo",produto
+853,2026-10-22,telefone,"Entregaram no endereço errado e fecharam o chamado, estou pensando em cancelar tudo",entrega
+854,2026-09-06,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega
+855,2026-11-08,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza, e o produto ainda veio com defeito Isso já virou processo.",entrega
+856,2026-09-30,rede_social,A bateria não dura nem metade do anunciado,produto
+857,2026-10-29,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega
+858,2026-09-28,rede_social,Cada atendente passa uma informação diferente,atendimento
+859,2026-09-01,chat,"Meu pedido atrasou de novo e o rastreio não atualiza, estou pensando em cancelar tudo",entrega
+860,2026-11-16,chat,Meu pedido atrasou de novo e o rastreio não atualiza Vou procurar o Procon.,entrega
+861,2026-11-04,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca
+862,2026-11-11,telefone,Cancelei mês passado e continuam me cobrando,cancelamento
+863,2026-11-15,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+864,2026-11-13,chat,Entregaram no endereço errado e fecharam o chamado,entrega
+865,2026-11-20,chat,Chegou um modelo diferente do que eu comprei,produto
+866,2026-10-08,email,Preciso encerrar o contrato sem multa indevida,cancelamento
+867,2026-10-08,chat,Quero o reembolso do valor cobrado indevidamente,cobranca
+868,2026-10-16,rede_social,Já abri três chamados e ninguém responde,atendimento
+869,2026-09-23,email,O suporte encerrou meu caso sem me avisar,atendimento
+870,2026-09-19,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+871,2026-11-14,telefone,Entregaram no endereço errado e fecharam o chamado,entrega
+872,2026-10-19,chat,"O suporte encerrou meu caso sem me avisar, estou pensando em cancelar tudo",atendimento
+873,2026-10-26,email,"Prazo de entrega era sexta e já passou uma semana É urgente, uso para trabalhar.",entrega
+874,2026-10-09,rede_social,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca
+875,2026-10-02,rede_social,Cada atendente passa uma informação diferente,atendimento
+876,2026-11-07,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega
+877,2026-09-05,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+878,2026-10-16,telefone,Veio com a tela trincada dentro da caixa,produto
+879,2026-10-27,chat,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento
+880,2026-09-27,rede_social,"Quero o reembolso do valor cobrado indevidamente, fora que a entrega atrasou bastante",cobranca
+881,2026-10-28,email,O pacote voltou para o centro de distribuição sem aviso,entrega
+882,2026-10-14,email,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca
+883,2026-11-10,rede_social,"Pedi o cancelamento e me jogaram para outra fila, e o produto ainda veio com defeito",cancelamento
+884,2026-11-20,rede_social,Já abri três chamados e ninguém responde,atendimento
+885,2026-11-18,email,O suporte encerrou meu caso sem me avisar,atendimento
+886,2026-09-07,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento
+887,2026-09-22,chat,Preciso encerrar o contrato sem multa indevida,cancelamento
+888,2026-09-21,email,"Veio um valor a mais na fatura que eu não reconheço, estou pensando em cancelar tudo Vou procurar o Procon.",cobranca
+889,2026-11-20,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca
+890,2026-10-25,rede_social,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto
+891,2026-11-20,chat,O desconto prometido não entrou na cobrança,cobranca
+892,2026-09-17,email,Paguei o boleto e mesmo assim consta em aberto,cobranca
+893,2026-10-08,email,"Chegou um modelo diferente do que eu comprei, estou pensando em cancelar tudo Isso já virou processo.",produto
+894,2026-11-23,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca
+895,2026-10-30,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+896,2026-09-05,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca
+897,2026-10-31,chat,O pacote voltou para o centro de distribuição sem aviso,entrega
+898,2026-11-24,chat,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento
+899,2026-11-19,rede_social,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca
+900,2026-11-10,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca

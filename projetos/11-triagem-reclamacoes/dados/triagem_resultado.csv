@@ -1,0 +1,901 @@
+id,data,canal,texto,categoria_esperada,categoria_prevista,pontos,margem,termos,revisao_humana,motivo_revisao,acertou
+1,2026-09-03,telefone,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+2,2026-10-05,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+3,2026-09-14,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+4,2026-11-20,rede_social,"Não quero renovar, mas o plano renovou sozinho Vou procurar o Procon.",cancelamento,cancelamento,2,2,renovou,sim,procon,sim
+5,2026-11-15,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+6,2026-11-12,telefone,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+7,2026-11-13,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+8,2026-10-28,email,O atendente foi grosseiro e não resolveu nada Isso já virou processo.,atendimento,atendimento,4,4,atendente;grosseiro,sim,processo,sim
+9,2026-11-06,email,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca,cobranca,2,2,fatura,sim,urgente,sim
+10,2026-10-06,telefone,"O produto parou de funcionar com duas semanas de uso, e ainda veio cobrança estranha no cartão Isso já virou processo.",produto,cobranca,3,0,cobranca;cartao,sim,processo,nao
+11,2026-10-10,rede_social,"Já abri três chamados e ninguém responde, e o produto ainda veio com defeito Vou procurar o Procon.",atendimento,produto,3,1,defeito;produto,sim,procon,nao
+12,2026-10-01,telefone,"A bateria não dura nem metade do anunciado, e ainda veio cobrança estranha no cartão",produto,cobranca,3,2,cobranca;cartao,nao,,nao
+13,2026-10-28,chat,"O item apresenta defeito e quero a troca, estou pensando em cancelar tudo",produto,produto,3,1,defeito;troca,sim,margem_curta,sim
+14,2026-09-29,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+15,2026-09-12,telefone,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+16,2026-09-10,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+17,2026-10-08,email,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+18,2026-11-28,email,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+19,2026-10-14,rede_social,"O desconto prometido não entrou na cobrança, fora que a entrega atrasou bastante",cobranca,cobranca,3,1,cobranca;desconto,sim,margem_curta,sim
+20,2026-09-09,email,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+21,2026-11-18,chat,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto,produto,2,2,modelo diferente,sim,procon,sim
+22,2026-11-11,rede_social,"Fiquei 40 minutos na fila do chat e desligaram, fora que a entrega atrasou bastante",atendimento,entrega,2,0,entrega,sim,margem_curta,nao
+23,2026-09-15,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,procon,sim
+24,2026-09-01,telefone,"Não quero renovar, mas o plano renovou sozinho",cancelamento,cancelamento,2,2,renovou,nao,,sim
+25,2026-09-27,chat,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+26,2026-10-24,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+27,2026-11-07,telefone,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+28,2026-11-03,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+29,2026-11-27,telefone,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+30,2026-09-21,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+31,2026-11-08,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+32,2026-09-19,telefone,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+33,2026-11-12,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+34,2026-10-02,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+35,2026-11-12,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+36,2026-10-21,telefone,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto,produto,3,3,parou de funcionar;produto,sim,procon,sim
+37,2026-11-17,email,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega,entrega,4,4,rastreio;pedido atrasou,sim,urgente,sim
+38,2026-09-03,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+39,2026-10-31,telefone,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+40,2026-11-15,chat,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto,produto,3,3,parou de funcionar;produto,sim,processo,sim
+41,2026-09-28,email,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+42,2026-11-08,rede_social,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+43,2026-10-10,rede_social,O item apresenta defeito e quero a troca Vou procurar o Procon.,produto,produto,3,3,defeito;troca,sim,procon,sim
+44,2026-09-06,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+45,2026-09-21,email,"A transportadora disse que entregou, mas não chegou nada Vou procurar o Procon.",entrega,entrega,4,4,entregou;transportadora,sim,procon,sim
+46,2026-10-31,email,"O pacote voltou para o centro de distribuição sem aviso, e o atendimento não ajudou em nada",entrega,atendimento,2,1,atendimento,sim,margem_curta,nao
+47,2026-09-05,telefone,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+48,2026-11-13,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+49,2026-10-25,email,"Preciso encerrar o contrato sem multa indevida É urgente, uso para trabalhar.",cancelamento,cancelamento,2,2,encerrar o contrato,sim,urgente,sim
+50,2026-09-09,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+51,2026-09-08,chat,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+52,2026-11-25,telefone,"Prazo de entrega era sexta e já passou uma semana É urgente, uso para trabalhar.",entrega,entrega,3,3,entrega;prazo,sim,urgente,sim
+53,2026-11-15,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+54,2026-10-31,email,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+55,2026-11-17,email,"Pedi o cancelamento e me jogaram para outra fila, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",cancelamento,cobranca,3,1,cobranca;cartao,sim,procon,nao
+56,2026-10-05,telefone,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+57,2026-10-08,telefone,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega,entrega,4,3,entrega;entregaram,sim,procon,sim
+58,2026-11-12,email,"Quero cancelar a assinatura e não acho onde É urgente, uso para trabalhar.",cancelamento,cancelamento,3,3,cancelar;assinatura,sim,urgente,sim
+59,2026-11-29,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+60,2026-09-11,chat,Quero cancelar a assinatura e não acho onde Isso já virou processo.,cancelamento,cancelamento,3,3,cancelar;assinatura,sim,processo,sim
+61,2026-09-05,telefone,"Quero cancelar a assinatura e não acho onde É urgente, uso para trabalhar.",cancelamento,cancelamento,3,3,cancelar;assinatura,sim,urgente,sim
+62,2026-11-22,chat,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega,entrega,4,3,entrega;entregaram,sim,urgente,sim
+63,2026-11-26,chat,"O atendente foi grosseiro e não resolveu nada É urgente, uso para trabalhar.",atendimento,atendimento,4,4,atendente;grosseiro,sim,urgente,sim
+64,2026-09-08,email,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto,entrega,2,0,entrega,sim,margem_curta,nao
+65,2026-09-06,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+66,2026-11-22,rede_social,"Fiquei 40 minutos na fila do chat e desligaram, e ainda veio cobrança estranha no cartão",atendimento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+67,2026-11-25,chat,"O desconto prometido não entrou na cobrança, e o atendimento não ajudou em nada",cobranca,cobranca,3,1,cobranca;desconto,sim,margem_curta,sim
+68,2026-09-19,email,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+69,2026-11-18,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+70,2026-11-26,email,O atendente foi grosseiro e não resolveu nada Vou procurar o Procon.,atendimento,atendimento,4,4,atendente;grosseiro,sim,procon,sim
+71,2026-11-14,email,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+72,2026-11-26,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+73,2026-10-18,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+74,2026-10-13,chat,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+75,2026-09-09,telefone,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+76,2026-09-21,telefone,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+77,2026-10-14,telefone,"A transportadora disse que entregou, mas não chegou nada É urgente, uso para trabalhar.",entrega,entrega,4,4,entregou;transportadora,sim,urgente,sim
+78,2026-10-22,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+79,2026-09-05,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza, e ainda veio cobrança estranha no cartão",entrega,entrega,4,1,rastreio;pedido atrasou,sim,margem_curta,sim
+80,2026-11-23,telefone,"O produto parou de funcionar com duas semanas de uso É urgente, uso para trabalhar.",produto,produto,3,3,parou de funcionar;produto,sim,urgente,sim
+81,2026-11-07,telefone,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+82,2026-11-12,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto,produto,3,3,defeito;troca,sim,processo,sim
+83,2026-10-14,email,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+84,2026-09-11,rede_social,Já abri três chamados e ninguém responde Vou procurar o Procon.,atendimento,atendimento,2,2,chamado;chamados,sim,procon,sim
+85,2026-09-11,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega,entrega,4,4,rastreio;pedido atrasou,sim,urgente,sim
+86,2026-10-17,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+87,2026-11-07,telefone,"Cancelei mês passado e continuam me cobrando É urgente, uso para trabalhar.",cancelamento,cancelamento,2,2,cancelei,sim,urgente,sim
+88,2026-09-23,email,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca,cobranca,2,2,fatura,sim,urgente,sim
+89,2026-10-14,telefone,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+90,2026-10-19,telefone,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+91,2026-09-24,chat,"O produto parou de funcionar com duas semanas de uso, fora que a entrega atrasou bastante",produto,produto,3,1,parou de funcionar;produto,sim,margem_curta,sim
+92,2026-09-22,chat,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+93,2026-10-29,email,Pedi o cancelamento e me jogaram para outra fila Isso já virou processo.,cancelamento,cancelamento,2,2,cancelamento,sim,processo,sim
+94,2026-10-07,chat,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento,atendimento,2,2,atendente,sim,processo,sim
+95,2026-10-29,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+96,2026-11-21,rede_social,"O produto parou de funcionar com duas semanas de uso, e ainda veio cobrança estranha no cartão",produto,cobranca,3,0,cobranca;cartao,sim,margem_curta,nao
+97,2026-09-25,chat,"O suporte encerrou meu caso sem me avisar É urgente, uso para trabalhar.",atendimento,atendimento,2,2,suporte,sim,urgente,sim
+98,2026-11-02,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+99,2026-09-23,rede_social,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+100,2026-09-01,rede_social,"A transportadora disse que entregou, mas não chegou nada, e o produto ainda veio com defeito",entrega,entrega,4,1,entregou;transportadora,sim,margem_curta,sim
+101,2026-09-28,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+102,2026-09-11,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+103,2026-11-09,email,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+104,2026-11-13,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada",cobranca,cobranca,5,3,cobraram;estorna;cartao,nao,,sim
+105,2026-09-11,email,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto,produto,1,1,bateria,sim,urgente,sim
+106,2026-09-14,chat,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega,entrega,4,1,entregou;transportadora,sim,margem_curta,sim
+107,2026-11-07,telefone,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+108,2026-09-06,email,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+109,2026-09-01,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+110,2026-10-13,email,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+111,2026-11-29,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+112,2026-09-29,rede_social,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+113,2026-11-20,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada",cobranca,cobranca,5,3,cobraram;estorna;cartao,nao,,sim
+114,2026-09-21,email,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto,produto,2,2,trincada,sim,procon,sim
+115,2026-11-12,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+116,2026-11-07,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+117,2026-09-08,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+118,2026-11-09,email,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+119,2026-09-21,rede_social,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+120,2026-09-30,email,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+121,2026-11-14,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+122,2026-11-09,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+123,2026-10-24,telefone,O desconto prometido não entrou na cobrança Vou procurar o Procon.,cobranca,cobranca,3,3,cobranca;desconto,sim,procon,sim
+124,2026-11-27,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+125,2026-11-19,email,"A transportadora disse que entregou, mas não chegou nada, estou pensando em cancelar tudo",entrega,entrega,4,2,entregou;transportadora,nao,,sim
+126,2026-10-18,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+127,2026-09-15,telefone,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo Vou procurar o Procon.",cobranca,cobranca,2,0,reembolso,sim,procon,sim
+128,2026-10-17,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+129,2026-11-29,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+130,2026-10-01,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+131,2026-11-04,email,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+132,2026-11-19,rede_social,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+133,2026-10-21,chat,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+134,2026-11-16,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+135,2026-09-17,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+136,2026-11-12,telefone,"Cada atendente passa uma informação diferente É urgente, uso para trabalhar.",atendimento,atendimento,2,2,atendente,sim,urgente,sim
+137,2026-11-28,rede_social,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+138,2026-09-30,email,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+139,2026-10-20,rede_social,"O desconto prometido não entrou na cobrança, e o atendimento não ajudou em nada",cobranca,cobranca,3,1,cobranca;desconto,sim,margem_curta,sim
+140,2026-09-03,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+141,2026-11-21,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+142,2026-09-15,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+143,2026-09-25,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+144,2026-11-27,chat,"Meu pedido atrasou de novo e o rastreio não atualiza, estou pensando em cancelar tudo",entrega,entrega,4,2,rastreio;pedido atrasou,nao,,sim
+145,2026-10-05,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+146,2026-10-16,email,"O suporte encerrou meu caso sem me avisar, fora que a entrega atrasou bastante Isso já virou processo.",atendimento,entrega,2,0,entrega,sim,processo,nao
+147,2026-09-17,email,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+148,2026-09-30,telefone,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+149,2026-09-29,email,O pacote voltou para o centro de distribuição sem aviso Vou procurar o Procon.,entrega,entrega,1,1,pacote,sim,procon,sim
+150,2026-10-28,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,procon,sim
+151,2026-11-26,rede_social,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+152,2026-11-23,chat,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+153,2026-09-27,email,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+154,2026-11-04,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+155,2026-11-02,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza, estou pensando em cancelar tudo",entrega,entrega,4,2,rastreio;pedido atrasou,nao,,sim
+156,2026-09-05,email,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+157,2026-09-02,rede_social,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+158,2026-10-11,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+159,2026-09-12,chat,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+160,2026-10-31,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+161,2026-10-07,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+162,2026-10-01,email,"Pedi o cancelamento e me jogaram para outra fila, e ainda veio cobrança estranha no cartão",cancelamento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+163,2026-10-29,chat,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+164,2026-11-17,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+165,2026-09-04,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+166,2026-10-02,email,Preciso encerrar o contrato sem multa indevida Isso já virou processo.,cancelamento,cancelamento,2,2,encerrar o contrato,sim,processo,sim
+167,2026-10-23,chat,"Já abri três chamados e ninguém responde, e ainda veio cobrança estranha no cartão",atendimento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+168,2026-11-23,chat,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+169,2026-09-30,telefone,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+170,2026-11-04,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+171,2026-09-19,email,"A transportadora disse que entregou, mas não chegou nada, estou pensando em cancelar tudo",entrega,entrega,4,2,entregou;transportadora,nao,,sim
+172,2026-10-27,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+173,2026-10-19,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto,produto,3,3,defeito;troca,sim,processo,sim
+174,2026-09-09,chat,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+175,2026-11-21,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+176,2026-10-28,telefone,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+177,2026-11-22,email,Entregaram no endereço errado e fecharam o chamado Isso já virou processo.,entrega,entrega,4,3,entrega;entregaram,sim,processo,sim
+178,2026-09-20,email,"Chegou um modelo diferente do que eu comprei, e o atendimento não ajudou em nada",produto,produto,2,0,modelo diferente,sim,margem_curta,sim
+179,2026-11-04,rede_social,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega,entrega,3,3,entrega;prazo,sim,procon,sim
+180,2026-11-10,email,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+181,2026-09-21,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo",cobranca,cobranca,5,3,cobraram;estorna;cartao,nao,,sim
+182,2026-09-23,chat,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega,entrega,4,4,rastreio;pedido atrasou,sim,urgente,sim
+183,2026-10-29,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+184,2026-09-20,telefone,Fiquei 40 minutos na fila do chat e desligaram Vou procurar o Procon.,atendimento,atendimento,2,2,fila do chat,sim,procon,sim
+185,2026-11-02,rede_social,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+186,2026-09-09,email,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto,produto,3,3,parou de funcionar;produto,sim,processo,sim
+187,2026-09-21,telefone,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca,cobranca,2,2,boleto,sim,processo,sim
+188,2026-10-08,chat,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto,produto,1,1,bateria,sim,urgente,sim
+189,2026-09-18,telefone,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega,entrega,4,4,entregou;transportadora,sim,processo,sim
+190,2026-10-14,chat,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+191,2026-11-25,telefone,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega,entrega,1,1,pacote,sim,processo,sim
+192,2026-09-18,email,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+193,2026-09-04,email,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+194,2026-09-30,rede_social,Veio um valor a mais na fatura que eu não reconheço Isso já virou processo.,cobranca,cobranca,2,2,fatura,sim,processo,sim
+195,2026-10-11,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+196,2026-09-01,rede_social,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+197,2026-10-19,chat,"Entregaram no endereço errado e fecharam o chamado, e o produto ainda veio com defeito É urgente, uso para trabalhar.",entrega,entrega,4,1,entrega;entregaram,sim,urgente,sim
+198,2026-11-27,email,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+199,2026-11-22,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+200,2026-11-03,email,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+201,2026-11-19,chat,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+202,2026-11-16,email,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca,cobranca,3,3,cobranca;desconto,sim,processo,sim
+203,2026-10-04,telefone,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+204,2026-11-07,chat,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+205,2026-11-09,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",cobranca,cobranca,5,3,cobraram;estorna;cartao,sim,urgente,sim
+206,2026-09-15,rede_social,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto,entrega,2,0,entrega,sim,margem_curta,nao
+207,2026-11-26,chat,"O produto parou de funcionar com duas semanas de uso, fora que a entrega atrasou bastante",produto,produto,3,1,parou de funcionar;produto,sim,margem_curta,sim
+208,2026-09-23,telefone,"Veio um valor a mais na fatura que eu não reconheço, e o produto ainda veio com defeito",cobranca,produto,3,1,defeito;produto,sim,margem_curta,nao
+209,2026-10-06,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada Vou procurar o Procon.",cobranca,cobranca,5,3,cobraram;estorna;cartao,sim,procon,sim
+210,2026-11-14,rede_social,"Chegou um modelo diferente do que eu comprei, fora que a entrega atrasou bastante Isso já virou processo.",produto,entrega,2,0,entrega,sim,processo,nao
+211,2026-10-07,email,"Não quero renovar, mas o plano renovou sozinho",cancelamento,cancelamento,2,2,renovou,nao,,sim
+212,2026-11-08,email,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+213,2026-10-21,telefone,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+214,2026-10-01,telefone,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+215,2026-09-08,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+216,2026-09-22,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+217,2026-11-03,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+218,2026-09-26,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+219,2026-11-26,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+220,2026-10-31,telefone,Quero cancelar a assinatura e não acho onde Vou procurar o Procon.,cancelamento,cancelamento,3,3,cancelar;assinatura,sim,procon,sim
+221,2026-11-11,chat,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+222,2026-11-17,telefone,"Cobraram duas vezes no meu cartão e ninguém estorna, e o produto ainda veio com defeito",cobranca,cobranca,5,2,cobraram;estorna;cartao,nao,,sim
+223,2026-11-18,rede_social,Cada atendente passa uma informação diferente Vou procurar o Procon.,atendimento,atendimento,2,2,atendente,sim,procon,sim
+224,2026-10-05,email,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+225,2026-11-05,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+226,2026-09-28,email,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento,entrega,2,0,entrega,sim,margem_curta,nao
+227,2026-10-30,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+228,2026-11-03,chat,A bateria não dura nem metade do anunciado Vou procurar o Procon.,produto,produto,1,1,bateria,sim,procon,sim
+229,2026-09-17,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+230,2026-10-13,rede_social,"O pacote voltou para o centro de distribuição sem aviso, estou pensando em cancelar tudo",entrega,cancelamento,2,1,cancelar,sim,margem_curta,nao
+231,2026-11-04,chat,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto,produto,2,2,modelo diferente,sim,procon,sim
+232,2026-10-25,rede_social,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+233,2026-11-17,rede_social,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+234,2026-10-08,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+235,2026-10-18,email,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão",entrega,cobranca,3,2,cobranca;cartao,nao,,nao
+236,2026-11-23,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+237,2026-10-14,telefone,"Cobraram duas vezes no meu cartão e ninguém estorna É urgente, uso para trabalhar.",cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,urgente,sim
+238,2026-11-19,telefone,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto,produto,2,2,trincada,sim,procon,sim
+239,2026-10-25,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+240,2026-11-08,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+241,2026-09-26,email,O pacote voltou para o centro de distribuição sem aviso Vou procurar o Procon.,entrega,entrega,1,1,pacote,sim,procon,sim
+242,2026-09-20,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+243,2026-09-24,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+244,2026-10-26,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+245,2026-09-02,rede_social,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+246,2026-09-07,email,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+247,2026-09-07,telefone,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+248,2026-10-09,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+249,2026-10-22,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+250,2026-11-17,email,"Preciso encerrar o contrato sem multa indevida, e o produto ainda veio com defeito",cancelamento,produto,3,1,defeito;produto,sim,margem_curta,nao
+251,2026-09-30,telefone,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+252,2026-11-28,email,"Pedi o cancelamento e me jogaram para outra fila, fora que a entrega atrasou bastante",cancelamento,entrega,2,0,entrega,sim,margem_curta,nao
+253,2026-10-12,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+254,2026-11-24,email,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+255,2026-09-22,email,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+256,2026-11-24,telefone,"O produto parou de funcionar com duas semanas de uso, e o atendimento não ajudou em nada",produto,produto,3,1,parou de funcionar;produto,sim,margem_curta,sim
+257,2026-10-02,telefone,Quero cancelar a assinatura e não acho onde Vou procurar o Procon.,cancelamento,cancelamento,3,3,cancelar;assinatura,sim,procon,sim
+258,2026-09-24,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+259,2026-09-23,chat,"Prazo de entrega era sexta e já passou uma semana, estou pensando em cancelar tudo",entrega,entrega,3,1,entrega;prazo,sim,margem_curta,sim
+260,2026-10-22,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+261,2026-09-05,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+262,2026-11-26,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+263,2026-09-05,email,"O produto parou de funcionar com duas semanas de uso É urgente, uso para trabalhar.",produto,produto,3,3,parou de funcionar;produto,sim,urgente,sim
+264,2026-10-14,chat,"O desconto prometido não entrou na cobrança É urgente, uso para trabalhar.",cobranca,cobranca,3,3,cobranca;desconto,sim,urgente,sim
+265,2026-10-08,email,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+266,2026-11-18,telefone,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+267,2026-11-07,chat,A bateria não dura nem metade do anunciado Vou procurar o Procon.,produto,produto,1,1,bateria,sim,procon,sim
+268,2026-10-03,rede_social,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega,entrega,1,1,pacote,sim,processo,sim
+269,2026-09-12,chat,"Cobraram duas vezes no meu cartão e ninguém estorna É urgente, uso para trabalhar.",cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,urgente,sim
+270,2026-10-19,telefone,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+271,2026-09-17,chat,"Chegou um modelo diferente do que eu comprei, estou pensando em cancelar tudo",produto,produto,2,0,modelo diferente,sim,margem_curta,sim
+272,2026-09-22,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+273,2026-11-06,chat,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+274,2026-10-17,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+275,2026-09-22,telefone,Prazo de entrega era sexta e já passou uma semana Isso já virou processo.,entrega,entrega,3,3,entrega;prazo,sim,processo,sim
+276,2026-11-09,chat,"O produto parou de funcionar com duas semanas de uso, fora que a entrega atrasou bastante Vou procurar o Procon.",produto,produto,3,1,parou de funcionar;produto,sim,procon,sim
+277,2026-09-15,telefone,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+278,2026-11-17,email,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+279,2026-10-14,telefone,"Paguei o boleto e mesmo assim consta em aberto, fora que a entrega atrasou bastante",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+280,2026-09-03,telefone,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+281,2026-10-25,telefone,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+282,2026-11-10,chat,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega,entrega,3,3,entrega;prazo,sim,procon,sim
+283,2026-09-02,email,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca,cobranca,2,2,reembolso,sim,urgente,sim
+284,2026-10-19,email,Cancelei mês passado e continuam me cobrando Isso já virou processo.,cancelamento,cancelamento,2,2,cancelei,sim,processo,sim
+285,2026-11-22,rede_social,"O atendente foi grosseiro e não resolveu nada, estou pensando em cancelar tudo",atendimento,atendimento,4,2,atendente;grosseiro,nao,,sim
+286,2026-11-19,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+287,2026-11-17,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+288,2026-11-16,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+289,2026-11-13,email,"Já abri três chamados e ninguém responde, e ainda veio cobrança estranha no cartão",atendimento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+290,2026-10-27,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+291,2026-10-25,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+292,2026-09-27,email,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+293,2026-09-10,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+294,2026-10-28,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto,produto,3,3,defeito;troca,sim,processo,sim
+295,2026-10-08,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+296,2026-10-26,chat,"Cada atendente passa uma informação diferente, estou pensando em cancelar tudo",atendimento,atendimento,2,0,atendente,sim,margem_curta,sim
+297,2026-10-23,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+298,2026-10-24,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+299,2026-09-23,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+300,2026-09-10,email,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+301,2026-09-04,email,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+302,2026-11-29,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+303,2026-11-08,rede_social,"Pedi o cancelamento e me jogaram para outra fila É urgente, uso para trabalhar.",cancelamento,cancelamento,2,2,cancelamento,sim,urgente,sim
+304,2026-10-30,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+305,2026-09-15,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+306,2026-11-18,telefone,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+307,2026-11-13,rede_social,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+308,2026-10-05,chat,"Meu pedido atrasou de novo e o rastreio não atualiza, e o produto ainda veio com defeito",entrega,entrega,4,1,rastreio;pedido atrasou,sim,margem_curta,sim
+309,2026-11-25,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+310,2026-11-12,rede_social,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento,atendimento,2,0,chamado;chamados,sim,margem_curta,sim
+311,2026-09-16,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+312,2026-10-25,chat,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+313,2026-10-02,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+314,2026-11-07,rede_social,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+315,2026-10-07,telefone,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+316,2026-11-11,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+317,2026-10-03,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+318,2026-09-27,email,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega,entrega,1,1,pacote,sim,urgente,sim
+319,2026-11-19,chat,Cobraram duas vezes no meu cartão e ninguém estorna Isso já virou processo.,cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,processo,sim
+320,2026-10-02,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+321,2026-10-11,telefone,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega,entrega,3,3,entrega;prazo,sim,procon,sim
+322,2026-10-19,chat,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega,entrega,3,3,entrega;prazo,sim,procon,sim
+323,2026-11-19,email,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+324,2026-10-14,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, fora que a entrega atrasou bastante",cobranca,cobranca,5,3,cobraram;estorna;cartao,nao,,sim
+325,2026-10-24,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+326,2026-09-21,rede_social,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+327,2026-10-04,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+328,2026-09-20,chat,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito",atendimento,produto,3,1,defeito;produto,sim,margem_curta,nao
+329,2026-11-10,email,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+330,2026-10-14,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+331,2026-11-23,rede_social,"Veio com a tela trincada dentro da caixa, estou pensando em cancelar tudo",produto,produto,2,0,trincada,sim,margem_curta,sim
+332,2026-10-11,rede_social,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+333,2026-11-24,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+334,2026-11-20,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+335,2026-11-28,telefone,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+336,2026-11-05,chat,Meu pedido atrasou de novo e o rastreio não atualiza Vou procurar o Procon.,entrega,entrega,4,4,rastreio;pedido atrasou,sim,procon,sim
+337,2026-10-13,chat,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+338,2026-11-07,telefone,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega,entrega,4,3,entrega;entregaram,sim,urgente,sim
+339,2026-09-03,email,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega,entrega,4,1,entregou;transportadora,sim,margem_curta,sim
+340,2026-10-14,email,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+341,2026-09-09,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+342,2026-11-09,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+343,2026-11-21,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+344,2026-11-14,rede_social,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento,atendimento,2,2,atendente,sim,processo,sim
+345,2026-11-28,chat,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+346,2026-09-19,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,procon,sim
+347,2026-09-15,telefone,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto,produto,3,3,parou de funcionar;produto,sim,procon,sim
+348,2026-10-13,rede_social,Paguei o boleto e mesmo assim consta em aberto Vou procurar o Procon.,cobranca,cobranca,2,2,boleto,sim,procon,sim
+349,2026-09-11,rede_social,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+350,2026-09-26,email,"Prazo de entrega era sexta e já passou uma semana, estou pensando em cancelar tudo",entrega,entrega,3,1,entrega;prazo,sim,margem_curta,sim
+351,2026-09-07,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+352,2026-10-30,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+353,2026-09-02,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+354,2026-09-18,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+355,2026-10-16,email,"A transportadora disse que entregou, mas não chegou nada, e o produto ainda veio com defeito",entrega,entrega,4,1,entregou;transportadora,sim,margem_curta,sim
+356,2026-11-17,telefone,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+357,2026-10-30,chat,"O atendente foi grosseiro e não resolveu nada, e o produto ainda veio com defeito",atendimento,atendimento,4,1,atendente;grosseiro,sim,margem_curta,sim
+358,2026-10-11,chat,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca,cobranca,2,2,boleto,sim,processo,sim
+359,2026-09-10,rede_social,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+360,2026-10-25,email,Veio com a tela trincada dentro da caixa Isso já virou processo.,produto,produto,2,2,trincada,sim,processo,sim
+361,2026-09-13,chat,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+362,2026-11-20,email,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento,atendimento,2,0,chamado;chamados,sim,margem_curta,sim
+363,2026-11-27,chat,"Prazo de entrega era sexta e já passou uma semana, e ainda veio cobrança estranha no cartão",entrega,cobranca,3,0,cobranca;cartao,sim,margem_curta,nao
+364,2026-11-16,chat,"Quero o reembolso do valor cobrado indevidamente, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,reembolso,sim,margem_curta,sim
+365,2026-11-03,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+366,2026-09-19,email,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca,cobranca,2,2,reembolso,sim,urgente,sim
+367,2026-09-21,email,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,procon,sim
+368,2026-11-01,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+369,2026-10-08,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+370,2026-09-15,chat,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+371,2026-09-03,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+372,2026-11-12,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+373,2026-09-08,telefone,"Fiquei 40 minutos na fila do chat e desligaram É urgente, uso para trabalhar.",atendimento,atendimento,2,2,fila do chat,sim,urgente,sim
+374,2026-11-16,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+375,2026-11-26,chat,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega,entrega,4,1,entregou;transportadora,sim,margem_curta,sim
+376,2026-09-24,chat,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+377,2026-10-07,chat,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+378,2026-09-08,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+379,2026-10-31,chat,"Não quero renovar, mas o plano renovou sozinho",cancelamento,cancelamento,2,2,renovou,nao,,sim
+380,2026-11-21,email,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo",cobranca,cobranca,5,3,cobraram;estorna;cartao,nao,,sim
+381,2026-09-25,rede_social,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+382,2026-11-15,chat,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+383,2026-10-02,email,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,fatura,sim,margem_curta,sim
+384,2026-11-15,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+385,2026-09-22,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+386,2026-11-17,email,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+387,2026-10-12,email,"Veio com a tela trincada dentro da caixa, e ainda veio cobrança estranha no cartão",produto,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+388,2026-10-05,rede_social,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+389,2026-10-22,chat,"O pacote voltou para o centro de distribuição sem aviso, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",entrega,atendimento,2,1,atendimento,sim,urgente,nao
+390,2026-09-05,chat,"Chegou um modelo diferente do que eu comprei, e ainda veio cobrança estranha no cartão",produto,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+391,2026-09-05,email,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+392,2026-10-27,email,"Veio um valor a mais na fatura que eu não reconheço, estou pensando em cancelar tudo",cobranca,cobranca,2,0,fatura,sim,margem_curta,sim
+393,2026-11-02,email,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+394,2026-09-28,telefone,"Paguei o boleto e mesmo assim consta em aberto É urgente, uso para trabalhar.",cobranca,cobranca,2,2,boleto,sim,urgente,sim
+395,2026-11-07,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+396,2026-11-25,email,"Não quero renovar, mas o plano renovou sozinho Isso já virou processo.",cancelamento,cancelamento,2,2,renovou,sim,processo,sim
+397,2026-11-23,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+398,2026-09-12,telefone,"A transportadora disse que entregou, mas não chegou nada, estou pensando em cancelar tudo É urgente, uso para trabalhar.",entrega,entrega,4,2,entregou;transportadora,sim,urgente,sim
+399,2026-10-10,chat,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega,entrega,4,3,entrega;entregaram,sim,urgente,sim
+400,2026-09-28,telefone,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+401,2026-10-28,telefone,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão",entrega,cobranca,3,2,cobranca;cartao,nao,,nao
+402,2026-09-04,email,"O item apresenta defeito e quero a troca, e o atendimento não ajudou em nada",produto,produto,3,1,defeito;troca,sim,margem_curta,sim
+403,2026-09-22,rede_social,"Não quero renovar, mas o plano renovou sozinho",cancelamento,cancelamento,2,2,renovou,nao,,sim
+404,2026-10-14,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+405,2026-11-20,telefone,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+406,2026-11-01,telefone,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+407,2026-11-02,rede_social,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+408,2026-10-06,telefone,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega,entrega,1,1,pacote,sim,urgente,sim
+409,2026-10-29,chat,"O desconto prometido não entrou na cobrança, fora que a entrega atrasou bastante",cobranca,cobranca,3,1,cobranca;desconto,sim,margem_curta,sim
+410,2026-11-18,telefone,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+411,2026-09-27,chat,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca,cobranca,2,2,boleto,sim,processo,sim
+412,2026-11-18,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+413,2026-11-23,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+414,2026-09-15,email,Já abri três chamados e ninguém responde Isso já virou processo.,atendimento,atendimento,2,2,chamado;chamados,sim,processo,sim
+415,2026-09-06,email,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+416,2026-10-02,telefone,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+417,2026-09-26,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+418,2026-10-02,rede_social,"O suporte encerrou meu caso sem me avisar, fora que a entrega atrasou bastante",atendimento,entrega,2,0,entrega,sim,margem_curta,nao
+419,2026-10-31,chat,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca,cobranca,2,2,fatura,sim,urgente,sim
+420,2026-11-08,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+421,2026-10-22,chat,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega,entrega,4,3,entrega;entregaram,sim,procon,sim
+422,2026-10-19,chat,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+423,2026-09-23,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+424,2026-10-02,email,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca,cobranca,2,2,fatura,sim,urgente,sim
+425,2026-10-23,telefone,"A transportadora disse que entregou, mas não chegou nada, e o atendimento não ajudou em nada",entrega,entrega,4,2,entregou;transportadora,nao,,sim
+426,2026-09-14,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+427,2026-11-14,email,"Prazo de entrega era sexta e já passou uma semana É urgente, uso para trabalhar.",entrega,entrega,3,3,entrega;prazo,sim,urgente,sim
+428,2026-09-08,email,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+429,2026-11-05,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+430,2026-11-06,rede_social,"Entregaram no endereço errado e fecharam o chamado, e o atendimento não ajudou em nada",entrega,entrega,4,1,entrega;entregaram,sim,margem_curta,sim
+431,2026-10-29,email,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega,entrega,3,3,entrega;prazo,sim,procon,sim
+432,2026-09-18,chat,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+433,2026-09-25,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+434,2026-09-27,email,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+435,2026-09-01,email,"O pacote voltou para o centro de distribuição sem aviso, estou pensando em cancelar tudo É urgente, uso para trabalhar.",entrega,cancelamento,2,1,cancelar,sim,urgente,nao
+436,2026-09-09,rede_social,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+437,2026-10-09,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+438,2026-09-25,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+439,2026-09-27,chat,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+440,2026-10-08,email,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento,atendimento,2,2,atendente,sim,processo,sim
+441,2026-09-18,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+442,2026-11-22,rede_social,O atendente foi grosseiro e não resolveu nada Isso já virou processo.,atendimento,atendimento,4,4,atendente;grosseiro,sim,processo,sim
+443,2026-10-09,chat,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,procon,sim
+444,2026-11-06,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+445,2026-10-14,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, e o produto ainda veio com defeito É urgente, uso para trabalhar.",cobranca,cobranca,5,2,cobraram;estorna;cartao,sim,urgente,sim
+446,2026-09-13,telefone,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+447,2026-09-09,telefone,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+448,2026-11-13,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+449,2026-09-22,telefone,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+450,2026-11-01,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+451,2026-11-05,email,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+452,2026-11-21,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto,produto,3,3,defeito;troca,sim,processo,sim
+453,2026-10-26,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+454,2026-10-13,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+455,2026-09-25,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+456,2026-11-14,email,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+457,2026-09-12,rede_social,"O atendente foi grosseiro e não resolveu nada, e o produto ainda veio com defeito Vou procurar o Procon.",atendimento,atendimento,4,1,atendente;grosseiro,sim,procon,sim
+458,2026-11-20,chat,"A bateria não dura nem metade do anunciado, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",produto,cobranca,3,2,cobranca;cartao,sim,procon,nao
+459,2026-11-05,rede_social,"Prazo de entrega era sexta e já passou uma semana, e ainda veio cobrança estranha no cartão",entrega,cobranca,3,0,cobranca;cartao,sim,margem_curta,nao
+460,2026-09-01,email,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+461,2026-10-16,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+462,2026-10-16,email,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+463,2026-09-27,chat,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca,cobranca,3,3,cobranca;desconto,sim,processo,sim
+464,2026-11-22,chat,Pedi o cancelamento e me jogaram para outra fila Vou procurar o Procon.,cancelamento,cancelamento,2,2,cancelamento,sim,procon,sim
+465,2026-10-19,email,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+466,2026-10-27,telefone,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+467,2026-09-23,telefone,"O item apresenta defeito e quero a troca, e ainda veio cobrança estranha no cartão",produto,cobranca,3,0,cobranca;cartao,sim,margem_curta,nao
+468,2026-09-07,email,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+469,2026-10-26,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+470,2026-10-26,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+471,2026-11-20,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+472,2026-09-02,chat,"Não quero renovar, mas o plano renovou sozinho",cancelamento,cancelamento,2,2,renovou,nao,,sim
+473,2026-10-28,rede_social,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento,entrega,2,0,entrega,sim,margem_curta,nao
+474,2026-09-29,rede_social,O desconto prometido não entrou na cobrança Vou procurar o Procon.,cobranca,cobranca,3,3,cobranca;desconto,sim,procon,sim
+475,2026-09-09,telefone,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+476,2026-10-18,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+477,2026-09-07,chat,"Quero cancelar a assinatura e não acho onde, e ainda veio cobrança estranha no cartão",cancelamento,cobranca,3,0,cobranca;cartao,sim,margem_curta,nao
+478,2026-09-07,telefone,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega,entrega,4,4,entregou;transportadora,sim,processo,sim
+479,2026-11-07,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+480,2026-09-30,rede_social,"O atendente foi grosseiro e não resolveu nada, fora que a entrega atrasou bastante",atendimento,atendimento,4,2,atendente;grosseiro,nao,,sim
+481,2026-11-09,chat,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+482,2026-10-19,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+483,2026-11-19,rede_social,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca,cobranca,2,2,boleto,sim,processo,sim
+484,2026-10-23,rede_social,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo",cobranca,cobranca,2,0,reembolso,sim,margem_curta,sim
+485,2026-10-28,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+486,2026-09-03,chat,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+487,2026-10-07,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+488,2026-10-12,rede_social,"A transportadora disse que entregou, mas não chegou nada Vou procurar o Procon.",entrega,entrega,4,4,entregou;transportadora,sim,procon,sim
+489,2026-10-30,chat,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo",cobranca,cobranca,2,0,reembolso,sim,margem_curta,sim
+490,2026-09-06,rede_social,"Veio um valor a mais na fatura que eu não reconheço, e o produto ainda veio com defeito Vou procurar o Procon.",cobranca,produto,3,1,defeito;produto,sim,procon,nao
+491,2026-09-02,telefone,"Preciso encerrar o contrato sem multa indevida, e o produto ainda veio com defeito",cancelamento,produto,3,1,defeito;produto,sim,margem_curta,nao
+492,2026-09-09,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+493,2026-09-19,rede_social,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+494,2026-10-16,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+495,2026-09-20,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+496,2026-09-06,rede_social,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega,entrega,4,3,entrega;entregaram,sim,procon,sim
+497,2026-11-05,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+498,2026-10-10,email,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+499,2026-11-24,chat,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+500,2026-10-17,email,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+501,2026-10-28,telefone,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+502,2026-09-10,telefone,"O desconto prometido não entrou na cobrança, estou pensando em cancelar tudo",cobranca,cobranca,3,1,cobranca;desconto,sim,margem_curta,sim
+503,2026-11-08,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+504,2026-10-10,chat,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto,produto,2,2,trincada,sim,procon,sim
+505,2026-10-06,email,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega,entrega,4,4,entregou;transportadora,sim,processo,sim
+506,2026-09-28,telefone,"Cancelei mês passado e continuam me cobrando, e ainda veio cobrança estranha no cartão É urgente, uso para trabalhar.",cancelamento,cobranca,3,1,cobranca;cartao,sim,urgente,nao
+507,2026-11-29,email,"Prazo de entrega era sexta e já passou uma semana, e o produto ainda veio com defeito Vou procurar o Procon.",entrega,entrega,3,0,entrega;prazo,sim,procon,sim
+508,2026-11-27,telefone,Entregaram no endereço errado e fecharam o chamado Isso já virou processo.,entrega,entrega,4,3,entrega;entregaram,sim,processo,sim
+509,2026-10-08,chat,"Pedi o cancelamento e me jogaram para outra fila, e ainda veio cobrança estranha no cartão",cancelamento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+510,2026-11-09,email,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+511,2026-10-14,email,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca,cobranca,2,2,reembolso,sim,urgente,sim
+512,2026-11-21,email,Quero o reembolso do valor cobrado indevidamente Isso já virou processo.,cobranca,cobranca,2,2,reembolso,sim,processo,sim
+513,2026-10-21,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+514,2026-09-06,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+515,2026-10-19,email,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento,atendimento,2,2,atendente,sim,processo,sim
+516,2026-09-23,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+517,2026-09-15,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+518,2026-11-24,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+519,2026-10-19,email,Entregaram no endereço errado e fecharam o chamado Isso já virou processo.,entrega,entrega,4,3,entrega;entregaram,sim,processo,sim
+520,2026-09-05,rede_social,Paguei o boleto e mesmo assim consta em aberto Vou procurar o Procon.,cobranca,cobranca,2,2,boleto,sim,procon,sim
+521,2026-09-18,telefone,"O suporte encerrou meu caso sem me avisar É urgente, uso para trabalhar.",atendimento,atendimento,2,2,suporte,sim,urgente,sim
+522,2026-09-09,chat,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+523,2026-10-18,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+524,2026-11-24,telefone,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+525,2026-09-10,telefone,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega,entrega,4,3,entrega;entregaram,sim,procon,sim
+526,2026-11-03,telefone,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto,produto,2,2,modelo diferente,sim,procon,sim
+527,2026-10-23,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+528,2026-09-28,rede_social,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+529,2026-10-20,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+530,2026-11-08,email,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,fatura,sim,margem_curta,sim
+531,2026-09-13,email,"Meu pedido atrasou de novo e o rastreio não atualiza, e o produto ainda veio com defeito Isso já virou processo.",entrega,entrega,4,1,rastreio;pedido atrasou,sim,processo,sim
+532,2026-09-29,email,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+533,2026-09-13,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+534,2026-11-28,email,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+535,2026-10-17,email,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+536,2026-09-02,rede_social,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca,cobranca,2,2,fatura,sim,urgente,sim
+537,2026-09-05,chat,"O produto parou de funcionar com duas semanas de uso, e ainda veio cobrança estranha no cartão",produto,cobranca,3,0,cobranca;cartao,sim,margem_curta,nao
+538,2026-09-07,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+539,2026-09-12,chat,"Quero cancelar a assinatura e não acho onde É urgente, uso para trabalhar.",cancelamento,cancelamento,3,3,cancelar;assinatura,sim,urgente,sim
+540,2026-09-20,telefone,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca,cobranca,3,3,cobranca;desconto,sim,processo,sim
+541,2026-10-21,chat,"Veio um valor a mais na fatura que eu não reconheço, fora que a entrega atrasou bastante",cobranca,cobranca,2,0,fatura,sim,margem_curta,sim
+542,2026-10-29,rede_social,O desconto prometido não entrou na cobrança Vou procurar o Procon.,cobranca,cobranca,3,3,cobranca;desconto,sim,procon,sim
+543,2026-11-23,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+544,2026-11-22,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+545,2026-09-19,email,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+546,2026-10-04,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+547,2026-10-01,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+548,2026-09-03,rede_social,Pedi o cancelamento e me jogaram para outra fila Vou procurar o Procon.,cancelamento,cancelamento,2,2,cancelamento,sim,procon,sim
+549,2026-10-03,rede_social,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+550,2026-10-14,email,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+551,2026-09-09,rede_social,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto,produto,2,2,modelo diferente,sim,procon,sim
+552,2026-10-21,chat,"Fiquei 40 minutos na fila do chat e desligaram, fora que a entrega atrasou bastante",atendimento,entrega,2,0,entrega,sim,margem_curta,nao
+553,2026-10-01,chat,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+554,2026-09-05,rede_social,O item apresenta defeito e quero a troca Isso já virou processo.,produto,produto,3,3,defeito;troca,sim,processo,sim
+555,2026-11-17,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+556,2026-11-26,email,"Fiquei 40 minutos na fila do chat e desligaram, fora que a entrega atrasou bastante",atendimento,entrega,2,0,entrega,sim,margem_curta,nao
+557,2026-09-11,telefone,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+558,2026-10-03,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+559,2026-11-06,rede_social,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto,produto,2,2,trincada,sim,urgente,sim
+560,2026-10-30,telefone,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+561,2026-11-19,chat,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+562,2026-10-02,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+563,2026-10-23,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna É urgente, uso para trabalhar.",cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,urgente,sim
+564,2026-11-25,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+565,2026-09-15,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+566,2026-10-16,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+567,2026-10-08,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+568,2026-10-22,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+569,2026-11-21,telefone,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+570,2026-09-01,chat,"O pacote voltou para o centro de distribuição sem aviso, e o produto ainda veio com defeito",entrega,produto,3,2,defeito;produto,nao,,nao
+571,2026-09-09,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+572,2026-09-14,email,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+573,2026-11-04,rede_social,"O suporte encerrou meu caso sem me avisar, fora que a entrega atrasou bastante",atendimento,entrega,2,0,entrega,sim,margem_curta,nao
+574,2026-09-09,telefone,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega,entrega,4,3,entrega;entregaram,sim,urgente,sim
+575,2026-09-01,email,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+576,2026-11-29,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+577,2026-10-12,email,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+578,2026-11-11,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+579,2026-10-11,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+580,2026-09-11,email,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+581,2026-11-14,rede_social,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+582,2026-09-25,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+583,2026-09-22,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+584,2026-11-22,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+585,2026-09-13,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+586,2026-10-21,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento,atendimento,2,2,chamado;chamados,sim,urgente,sim
+587,2026-11-20,email,"O pacote voltou para o centro de distribuição sem aviso, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",entrega,atendimento,2,1,atendimento,sim,urgente,nao
+588,2026-10-23,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+589,2026-11-02,email,"Fiquei 40 minutos na fila do chat e desligaram, e ainda veio cobrança estranha no cartão",atendimento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+590,2026-11-27,telefone,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega,entrega,1,1,pacote,sim,processo,sim
+591,2026-11-24,rede_social,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto,entrega,2,0,entrega,sim,margem_curta,nao
+592,2026-09-25,chat,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+593,2026-09-30,telefone,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+594,2026-09-17,chat,"O desconto prometido não entrou na cobrança É urgente, uso para trabalhar.",cobranca,cobranca,3,3,cobranca;desconto,sim,urgente,sim
+595,2026-09-02,email,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+596,2026-10-19,email,"Quero o reembolso do valor cobrado indevidamente, fora que a entrega atrasou bastante Isso já virou processo.",cobranca,cobranca,2,0,reembolso,sim,processo,sim
+597,2026-11-11,telefone,"Pedi o cancelamento e me jogaram para outra fila É urgente, uso para trabalhar.",cancelamento,cancelamento,2,2,cancelamento,sim,urgente,sim
+598,2026-11-01,email,Cada atendente passa uma informação diferente Vou procurar o Procon.,atendimento,atendimento,2,2,atendente,sim,procon,sim
+599,2026-10-18,telefone,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+600,2026-09-29,telefone,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+601,2026-09-04,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+602,2026-11-13,rede_social,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto,produto,2,2,trincada,sim,procon,sim
+603,2026-09-29,email,Cancelei mês passado e continuam me cobrando Isso já virou processo.,cancelamento,cancelamento,2,2,cancelei,sim,processo,sim
+604,2026-09-06,telefone,Fiquei 40 minutos na fila do chat e desligaram Isso já virou processo.,atendimento,atendimento,2,2,fila do chat,sim,processo,sim
+605,2026-09-08,email,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+606,2026-11-23,telefone,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,fatura,sim,margem_curta,sim
+607,2026-10-10,rede_social,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto,produto,3,3,parou de funcionar;produto,sim,procon,sim
+608,2026-10-18,chat,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+609,2026-09-21,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+610,2026-09-11,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+611,2026-10-05,rede_social,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+612,2026-10-22,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+613,2026-11-15,email,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca,cobranca,2,2,boleto,sim,processo,sim
+614,2026-09-10,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+615,2026-09-10,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo É urgente, uso para trabalhar.",cobranca,cobranca,5,3,cobraram;estorna;cartao,sim,urgente,sim
+616,2026-09-13,rede_social,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+617,2026-10-07,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+618,2026-11-07,rede_social,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+619,2026-11-12,email,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+620,2026-09-10,rede_social,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+621,2026-11-26,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+622,2026-11-26,telefone,Paguei o boleto e mesmo assim consta em aberto Vou procurar o Procon.,cobranca,cobranca,2,2,boleto,sim,procon,sim
+623,2026-10-22,rede_social,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+624,2026-11-25,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+625,2026-09-11,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+626,2026-10-24,telefone,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+627,2026-10-26,rede_social,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito Vou procurar o Procon.",atendimento,produto,3,1,defeito;produto,sim,procon,nao
+628,2026-10-22,email,Preciso encerrar o contrato sem multa indevida Isso já virou processo.,cancelamento,cancelamento,2,2,encerrar o contrato,sim,processo,sim
+629,2026-11-03,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+630,2026-11-09,chat,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+631,2026-10-12,rede_social,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto,produto,3,3,parou de funcionar;produto,sim,procon,sim
+632,2026-11-19,chat,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+633,2026-10-04,chat,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+634,2026-11-05,email,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+635,2026-10-28,rede_social,"O atendente foi grosseiro e não resolveu nada, estou pensando em cancelar tudo",atendimento,atendimento,4,2,atendente;grosseiro,nao,,sim
+636,2026-10-20,telefone,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito",atendimento,produto,3,1,defeito;produto,sim,margem_curta,nao
+637,2026-09-19,chat,Veio um valor a mais na fatura que eu não reconheço Vou procurar o Procon.,cobranca,cobranca,2,2,fatura,sim,procon,sim
+638,2026-10-31,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+639,2026-10-16,telefone,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+640,2026-09-18,email,"Pedi o cancelamento e me jogaram para outra fila, e o atendimento não ajudou em nada",cancelamento,atendimento,2,0,atendimento,sim,margem_curta,nao
+641,2026-10-24,email,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto,produto,3,3,parou de funcionar;produto,sim,processo,sim
+642,2026-11-17,email,O item apresenta defeito e quero a troca Vou procurar o Procon.,produto,produto,3,3,defeito;troca,sim,procon,sim
+643,2026-09-18,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+644,2026-11-16,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+645,2026-09-11,rede_social,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+646,2026-11-24,chat,"Cancelei mês passado e continuam me cobrando, e o atendimento não ajudou em nada",cancelamento,atendimento,2,0,atendimento,sim,margem_curta,nao
+647,2026-10-19,email,"O desconto prometido não entrou na cobrança, fora que a entrega atrasou bastante",cobranca,cobranca,3,1,cobranca;desconto,sim,margem_curta,sim
+648,2026-09-11,telefone,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+649,2026-09-29,rede_social,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+650,2026-10-20,telefone,"Cancelei mês passado e continuam me cobrando, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",cancelamento,cobranca,3,1,cobranca;cartao,sim,procon,nao
+651,2026-09-10,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+652,2026-09-13,chat,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+653,2026-10-17,email,"O produto parou de funcionar com duas semanas de uso, e o atendimento não ajudou em nada",produto,produto,3,1,parou de funcionar;produto,sim,margem_curta,sim
+654,2026-11-15,email,"Quero o reembolso do valor cobrado indevidamente, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",cobranca,cobranca,2,0,reembolso,sim,urgente,sim
+655,2026-09-28,telefone,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+656,2026-09-28,email,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+657,2026-09-17,rede_social,"Fiquei 40 minutos na fila do chat e desligaram, e ainda veio cobrança estranha no cartão",atendimento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+658,2026-09-29,email,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+659,2026-10-14,email,Já abri três chamados e ninguém responde Vou procurar o Procon.,atendimento,atendimento,2,2,chamado;chamados,sim,procon,sim
+660,2026-11-13,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+661,2026-11-16,email,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+662,2026-11-22,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+663,2026-10-23,email,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+664,2026-09-21,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, e o produto ainda veio com defeito",cobranca,cobranca,5,2,cobraram;estorna;cartao,nao,,sim
+665,2026-09-11,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+666,2026-11-19,rede_social,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento,atendimento,2,2,suporte,sim,processo,sim
+667,2026-10-03,email,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+668,2026-09-19,telefone,"O suporte encerrou meu caso sem me avisar É urgente, uso para trabalhar.",atendimento,atendimento,2,2,suporte,sim,urgente,sim
+669,2026-09-18,telefone,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento,entrega,2,0,entrega,sim,margem_curta,nao
+670,2026-10-16,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+671,2026-11-27,telefone,Cobraram duas vezes no meu cartão e ninguém estorna Vou procurar o Procon.,cobranca,cobranca,5,5,cobraram;estorna;cartao,sim,procon,sim
+672,2026-09-09,chat,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+673,2026-11-05,telefone,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto,produto,2,2,modelo diferente,sim,procon,sim
+674,2026-10-09,telefone,"O produto parou de funcionar com duas semanas de uso, e o atendimento não ajudou em nada",produto,produto,3,1,parou de funcionar;produto,sim,margem_curta,sim
+675,2026-10-18,chat,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+676,2026-11-16,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+677,2026-09-21,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+678,2026-09-19,email,"A bateria não dura nem metade do anunciado, fora que a entrega atrasou bastante",produto,entrega,2,1,entrega,sim,margem_curta,nao
+679,2026-09-24,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+680,2026-10-17,rede_social,O suporte encerrou meu caso sem me avisar Vou procurar o Procon.,atendimento,atendimento,2,2,suporte,sim,procon,sim
+681,2026-09-22,rede_social,"Não quero renovar, mas o plano renovou sozinho É urgente, uso para trabalhar.",cancelamento,cancelamento,2,2,renovou,sim,urgente,sim
+682,2026-10-08,telefone,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+683,2026-10-17,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+684,2026-09-27,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+685,2026-09-23,email,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega,entrega,4,3,entrega;entregaram,sim,urgente,sim
+686,2026-09-04,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+687,2026-10-13,chat,"A transportadora disse que entregou, mas não chegou nada, e ainda veio cobrança estranha no cartão",entrega,entrega,4,1,entregou;transportadora,sim,margem_curta,sim
+688,2026-11-26,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+689,2026-10-01,chat,Já abri três chamados e ninguém responde Isso já virou processo.,atendimento,atendimento,2,2,chamado;chamados,sim,processo,sim
+690,2026-11-14,rede_social,"A transportadora disse que entregou, mas não chegou nada É urgente, uso para trabalhar.",entrega,entrega,4,4,entregou;transportadora,sim,urgente,sim
+691,2026-10-20,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+692,2026-09-06,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+693,2026-11-19,telefone,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+694,2026-11-15,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza Isso já virou processo.,entrega,entrega,4,4,rastreio;pedido atrasou,sim,processo,sim
+695,2026-10-07,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+696,2026-11-13,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+697,2026-11-22,email,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega,entrega,1,1,pacote,sim,processo,sim
+698,2026-10-14,chat,"Cancelei mês passado e continuam me cobrando É urgente, uso para trabalhar.",cancelamento,cancelamento,2,2,cancelei,sim,urgente,sim
+699,2026-11-26,chat,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+700,2026-11-18,rede_social,O pacote voltou para o centro de distribuição sem aviso Vou procurar o Procon.,entrega,entrega,1,1,pacote,sim,procon,sim
+701,2026-09-11,rede_social,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto,produto,2,2,modelo diferente,sim,procon,sim
+702,2026-10-11,telefone,"O pacote voltou para o centro de distribuição sem aviso, estou pensando em cancelar tudo Vou procurar o Procon.",entrega,cancelamento,2,1,cancelar,sim,procon,nao
+703,2026-09-02,chat,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega,entrega,1,1,pacote,sim,urgente,sim
+704,2026-11-05,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+705,2026-10-18,email,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+706,2026-11-10,email,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+707,2026-10-12,rede_social,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+708,2026-11-10,chat,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+709,2026-11-18,email,Paguei o boleto e mesmo assim consta em aberto Isso já virou processo.,cobranca,cobranca,2,2,boleto,sim,processo,sim
+710,2026-10-04,telefone,"Entregaram no endereço errado e fecharam o chamado É urgente, uso para trabalhar.",entrega,entrega,4,3,entrega;entregaram,sim,urgente,sim
+711,2026-09-17,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+712,2026-11-27,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+713,2026-11-11,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+714,2026-10-05,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+715,2026-09-27,telefone,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento,atendimento,2,2,suporte,sim,processo,sim
+716,2026-09-24,telefone,"O atendente foi grosseiro e não resolveu nada É urgente, uso para trabalhar.",atendimento,atendimento,4,4,atendente;grosseiro,sim,urgente,sim
+717,2026-10-25,rede_social,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto,produto,2,2,trincada,sim,procon,sim
+718,2026-10-07,telefone,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+719,2026-09-30,telefone,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+720,2026-09-09,email,"Não quero renovar, mas o plano renovou sozinho",cancelamento,cancelamento,2,2,renovou,nao,,sim
+721,2026-09-28,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+722,2026-11-14,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+723,2026-09-22,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento,atendimento,2,2,chamado;chamados,sim,urgente,sim
+724,2026-09-21,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+725,2026-09-11,chat,O pacote voltou para o centro de distribuição sem aviso Isso já virou processo.,entrega,entrega,1,1,pacote,sim,processo,sim
+726,2026-09-26,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+727,2026-09-18,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+728,2026-10-03,telefone,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+729,2026-09-07,chat,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+730,2026-09-08,rede_social,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto,produto,1,1,bateria,sim,urgente,sim
+731,2026-11-20,rede_social,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+732,2026-11-11,chat,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega,entrega,4,4,rastreio;pedido atrasou,sim,urgente,sim
+733,2026-10-15,email,"A transportadora disse que entregou, mas não chegou nada, e o atendimento não ajudou em nada É urgente, uso para trabalhar.",entrega,entrega,4,2,entregou;transportadora,sim,urgente,sim
+734,2026-09-21,email,"Preciso encerrar o contrato sem multa indevida, e ainda veio cobrança estranha no cartão",cancelamento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+735,2026-09-12,chat,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão",entrega,cobranca,3,2,cobranca;cartao,nao,,nao
+736,2026-11-14,email,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+737,2026-11-22,email,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+738,2026-10-16,email,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+739,2026-11-03,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento,atendimento,2,2,chamado;chamados,sim,urgente,sim
+740,2026-10-08,telefone,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+741,2026-09-19,email,Prazo de entrega era sexta e já passou uma semana Isso já virou processo.,entrega,entrega,3,3,entrega;prazo,sim,processo,sim
+742,2026-09-18,rede_social,"Não quero renovar, mas o plano renovou sozinho",cancelamento,cancelamento,2,2,renovou,nao,,sim
+743,2026-10-02,rede_social,"Cobraram duas vezes no meu cartão e ninguém estorna, estou pensando em cancelar tudo É urgente, uso para trabalhar.",cobranca,cobranca,5,3,cobraram;estorna;cartao,sim,urgente,sim
+744,2026-11-17,email,"Paguei o boleto e mesmo assim consta em aberto, estou pensando em cancelar tudo",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+745,2026-10-02,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+746,2026-11-14,telefone,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+747,2026-11-07,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza É urgente, uso para trabalhar.",entrega,entrega,4,4,rastreio;pedido atrasou,sim,urgente,sim
+748,2026-11-28,rede_social,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+749,2026-09-24,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+750,2026-10-22,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+751,2026-10-06,rede_social,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+752,2026-11-08,email,Entregaram no endereço errado e fecharam o chamado Vou procurar o Procon.,entrega,entrega,4,3,entrega;entregaram,sim,procon,sim
+753,2026-10-26,telefone,"Já abri três chamados e ninguém responde É urgente, uso para trabalhar.",atendimento,atendimento,2,2,chamado;chamados,sim,urgente,sim
+754,2026-11-02,chat,Quero cancelar a assinatura e não acho onde Isso já virou processo.,cancelamento,cancelamento,3,3,cancelar;assinatura,sim,processo,sim
+755,2026-10-30,rede_social,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+756,2026-09-27,telefone,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca,cobranca,3,3,cobranca;desconto,sim,processo,sim
+757,2026-10-21,email,"O desconto prometido não entrou na cobrança, e o atendimento não ajudou em nada",cobranca,cobranca,3,1,cobranca;desconto,sim,margem_curta,sim
+758,2026-11-21,chat,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+759,2026-11-04,email,"A bateria não dura nem metade do anunciado, e o atendimento não ajudou em nada",produto,atendimento,2,1,atendimento,sim,margem_curta,nao
+760,2026-09-05,chat,"Veio um valor a mais na fatura que eu não reconheço É urgente, uso para trabalhar.",cobranca,cobranca,2,2,fatura,sim,urgente,sim
+761,2026-09-22,rede_social,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+762,2026-09-08,telefone,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+763,2026-11-12,rede_social,"Cada atendente passa uma informação diferente, e o produto ainda veio com defeito",atendimento,produto,3,1,defeito;produto,sim,margem_curta,nao
+764,2026-10-11,telefone,"Prazo de entrega era sexta e já passou uma semana, e o produto ainda veio com defeito",entrega,entrega,3,0,entrega;prazo,sim,margem_curta,sim
+765,2026-11-07,chat,"O atendente foi grosseiro e não resolveu nada, e ainda veio cobrança estranha no cartão",atendimento,atendimento,4,1,atendente;grosseiro,sim,margem_curta,sim
+766,2026-10-02,rede_social,"Quero cancelar a assinatura e não acho onde, e ainda veio cobrança estranha no cartão Vou procurar o Procon.",cancelamento,cobranca,3,0,cobranca;cartao,sim,procon,nao
+767,2026-10-28,rede_social,"Cancelei mês passado e continuam me cobrando, fora que a entrega atrasou bastante",cancelamento,entrega,2,0,entrega,sim,margem_curta,nao
+768,2026-10-17,rede_social,O desconto prometido não entrou na cobrança Isso já virou processo.,cobranca,cobranca,3,3,cobranca;desconto,sim,processo,sim
+769,2026-09-05,rede_social,"O pacote voltou para o centro de distribuição sem aviso, e o produto ainda veio com defeito",entrega,produto,3,2,defeito;produto,nao,,nao
+770,2026-11-01,telefone,"Cobraram duas vezes no meu cartão e ninguém estorna, fora que a entrega atrasou bastante",cobranca,cobranca,5,3,cobraram;estorna;cartao,nao,,sim
+771,2026-09-30,chat,Prazo de entrega era sexta e já passou uma semana Vou procurar o Procon.,entrega,entrega,3,3,entrega;prazo,sim,procon,sim
+772,2026-09-05,telefone,O produto parou de funcionar com duas semanas de uso Vou procurar o Procon.,produto,produto,3,3,parou de funcionar;produto,sim,procon,sim
+773,2026-10-20,chat,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+774,2026-10-14,email,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+775,2026-10-10,chat,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+776,2026-09-15,email,"Quero o reembolso do valor cobrado indevidamente, estou pensando em cancelar tudo",cobranca,cobranca,2,0,reembolso,sim,margem_curta,sim
+777,2026-09-21,rede_social,O produto parou de funcionar com duas semanas de uso Isso já virou processo.,produto,produto,3,3,parou de funcionar;produto,sim,processo,sim
+778,2026-09-29,email,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+779,2026-11-05,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+780,2026-10-28,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+781,2026-10-22,chat,"Cobraram duas vezes no meu cartão e ninguém estorna, e o atendimento não ajudou em nada",cobranca,cobranca,5,3,cobraram;estorna;cartao,nao,,sim
+782,2026-11-11,email,Chegou um modelo diferente do que eu comprei Vou procurar o Procon.,produto,produto,2,2,modelo diferente,sim,procon,sim
+783,2026-09-02,rede_social,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto,produto,2,2,trincada,sim,urgente,sim
+784,2026-10-24,rede_social,O atendente foi grosseiro e não resolveu nada,atendimento,atendimento,4,4,atendente;grosseiro,nao,,sim
+785,2026-11-07,telefone,"Paguei o boleto e mesmo assim consta em aberto, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,boleto,sim,margem_curta,sim
+786,2026-10-05,rede_social,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+787,2026-10-15,rede_social,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto,produto,1,1,bateria,sim,urgente,sim
+788,2026-09-17,chat,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+789,2026-10-18,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+790,2026-11-14,rede_social,"Fiquei 40 minutos na fila do chat e desligaram É urgente, uso para trabalhar.",atendimento,atendimento,2,2,fila do chat,sim,urgente,sim
+791,2026-10-03,email,"A transportadora disse que entregou, mas não chegou nada",entrega,entrega,4,4,entregou;transportadora,nao,,sim
+792,2026-09-06,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+793,2026-11-13,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+794,2026-10-30,telefone,"O suporte encerrou meu caso sem me avisar, e ainda veio cobrança estranha no cartão",atendimento,cobranca,3,1,cobranca;cartao,sim,margem_curta,nao
+795,2026-09-21,rede_social,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+796,2026-09-27,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+797,2026-10-04,rede_social,"O pacote voltou para o centro de distribuição sem aviso, e ainda veio cobrança estranha no cartão Isso já virou processo.",entrega,cobranca,3,2,cobranca;cartao,sim,processo,nao
+798,2026-09-30,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+799,2026-11-26,chat,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+800,2026-10-06,chat,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega,entrega,1,1,pacote,sim,urgente,sim
+801,2026-11-07,email,O produto parou de funcionar com duas semanas de uso,produto,produto,3,3,parou de funcionar;produto,nao,,sim
+802,2026-10-08,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+803,2026-10-02,rede_social,"Entregaram no endereço errado e fecharam o chamado, e o atendimento não ajudou em nada",entrega,entrega,4,1,entrega;entregaram,sim,margem_curta,sim
+804,2026-10-19,rede_social,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+805,2026-09-20,rede_social,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+806,2026-09-09,email,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto,produto,1,1,bateria,sim,urgente,sim
+807,2026-09-15,rede_social,Veio com a tela trincada dentro da caixa Vou procurar o Procon.,produto,produto,2,2,trincada,sim,procon,sim
+808,2026-11-25,chat,"Chegou um modelo diferente do que eu comprei, e o atendimento não ajudou em nada",produto,produto,2,0,modelo diferente,sim,margem_curta,sim
+809,2026-09-07,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+810,2026-10-11,telefone,"Paguei o boleto e mesmo assim consta em aberto, fora que a entrega atrasou bastante É urgente, uso para trabalhar.",cobranca,cobranca,2,0,boleto,sim,urgente,sim
+811,2026-11-20,telefone,"A transportadora disse que entregou, mas não chegou nada, e o atendimento não ajudou em nada",entrega,entrega,4,2,entregou;transportadora,nao,,sim
+812,2026-09-20,rede_social,"A transportadora disse que entregou, mas não chegou nada Isso já virou processo.",entrega,entrega,4,4,entregou;transportadora,sim,processo,sim
+813,2026-09-15,rede_social,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+814,2026-09-21,rede_social,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento,atendimento,2,2,suporte,sim,processo,sim
+815,2026-11-03,chat,"Prazo de entrega era sexta e já passou uma semana, e ainda veio cobrança estranha no cartão",entrega,cobranca,3,0,cobranca;cartao,sim,margem_curta,nao
+816,2026-09-22,telefone,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+817,2026-10-29,rede_social,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+818,2026-09-24,chat,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+819,2026-09-14,chat,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento,atendimento,2,0,chamado;chamados,sim,margem_curta,sim
+820,2026-11-10,chat,"Veio com a tela trincada dentro da caixa, fora que a entrega atrasou bastante",produto,entrega,2,0,entrega,sim,margem_curta,nao
+821,2026-10-21,email,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+822,2026-11-05,email,Pedi o cancelamento e me jogaram para outra fila Vou procurar o Procon.,cancelamento,cancelamento,2,2,cancelamento,sim,procon,sim
+823,2026-11-06,telefone,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+824,2026-10-11,telefone,Quero o reembolso do valor cobrado indevidamente Isso já virou processo.,cobranca,cobranca,2,2,reembolso,sim,processo,sim
+825,2026-09-11,rede_social,"O suporte encerrou meu caso sem me avisar, e o produto ainda veio com defeito",atendimento,produto,3,1,defeito;produto,sim,margem_curta,nao
+826,2026-11-11,chat,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+827,2026-09-12,chat,"O atendente foi grosseiro e não resolveu nada, estou pensando em cancelar tudo",atendimento,atendimento,4,2,atendente;grosseiro,nao,,sim
+828,2026-10-17,rede_social,"Entregaram no endereço errado e fecharam o chamado, e o atendimento não ajudou em nada Isso já virou processo.",entrega,entrega,4,1,entrega;entregaram,sim,processo,sim
+829,2026-11-26,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+830,2026-11-07,rede_social,Prazo de entrega era sexta e já passou uma semana,entrega,entrega,3,3,entrega;prazo,nao,,sim
+831,2026-10-11,email,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+832,2026-11-28,email,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+833,2026-11-27,telefone,Veio um valor a mais na fatura que eu não reconheço Vou procurar o Procon.,cobranca,cobranca,2,2,fatura,sim,procon,sim
+834,2026-10-15,telefone,O item apresenta defeito e quero a troca,produto,produto,3,3,defeito;troca,nao,,sim
+835,2026-10-30,email,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+836,2026-10-28,email,Veio com a tela trincada dentro da caixa Isso já virou processo.,produto,produto,2,2,trincada,sim,processo,sim
+837,2026-11-19,telefone,"O item apresenta defeito e quero a troca É urgente, uso para trabalhar.",produto,produto,3,3,defeito;troca,sim,urgente,sim
+838,2026-11-13,rede_social,"O atendente foi grosseiro e não resolveu nada É urgente, uso para trabalhar.",atendimento,atendimento,4,4,atendente;grosseiro,sim,urgente,sim
+839,2026-11-15,rede_social,"A bateria não dura nem metade do anunciado É urgente, uso para trabalhar.",produto,produto,1,1,bateria,sim,urgente,sim
+840,2026-11-08,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+841,2026-09-18,email,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+842,2026-09-05,rede_social,"O pacote voltou para o centro de distribuição sem aviso É urgente, uso para trabalhar.",entrega,entrega,1,1,pacote,sim,urgente,sim
+843,2026-11-26,chat,Quero cancelar a assinatura e não acho onde,cancelamento,cancelamento,3,3,cancelar;assinatura,nao,,sim
+844,2026-10-10,rede_social,Cada atendente passa uma informação diferente Isso já virou processo.,atendimento,atendimento,2,2,atendente,sim,processo,sim
+845,2026-10-27,email,Prazo de entrega era sexta e já passou uma semana Isso já virou processo.,entrega,entrega,3,3,entrega;prazo,sim,processo,sim
+846,2026-10-29,email,Fiquei 40 minutos na fila do chat e desligaram,atendimento,atendimento,2,2,fila do chat,nao,,sim
+847,2026-10-08,telefone,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto,produto,2,2,trincada,sim,urgente,sim
+848,2026-11-15,chat,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+849,2026-10-30,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+850,2026-11-07,telefone,Veio um valor a mais na fatura que eu não reconheço,cobranca,cobranca,2,2,fatura,nao,,sim
+851,2026-09-22,chat,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+852,2026-09-16,telefone,"Veio com a tela trincada dentro da caixa, estou pensando em cancelar tudo",produto,produto,2,0,trincada,sim,margem_curta,sim
+853,2026-10-22,telefone,"Entregaram no endereço errado e fecharam o chamado, estou pensando em cancelar tudo",entrega,entrega,4,2,entrega;entregaram,nao,,sim
+854,2026-09-06,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+855,2026-11-08,telefone,"Meu pedido atrasou de novo e o rastreio não atualiza, e o produto ainda veio com defeito Isso já virou processo.",entrega,entrega,4,1,rastreio;pedido atrasou,sim,processo,sim
+856,2026-09-30,rede_social,A bateria não dura nem metade do anunciado,produto,produto,1,1,bateria,sim,margem_curta,sim
+857,2026-10-29,telefone,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+858,2026-09-28,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+859,2026-09-01,chat,"Meu pedido atrasou de novo e o rastreio não atualiza, estou pensando em cancelar tudo",entrega,entrega,4,2,rastreio;pedido atrasou,nao,,sim
+860,2026-11-16,chat,Meu pedido atrasou de novo e o rastreio não atualiza Vou procurar o Procon.,entrega,entrega,4,4,rastreio;pedido atrasou,sim,procon,sim
+861,2026-11-04,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+862,2026-11-11,telefone,Cancelei mês passado e continuam me cobrando,cancelamento,cancelamento,2,2,cancelei,nao,,sim
+863,2026-11-15,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+864,2026-11-13,chat,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+865,2026-11-20,chat,Chegou um modelo diferente do que eu comprei,produto,produto,2,2,modelo diferente,nao,,sim
+866,2026-10-08,email,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+867,2026-10-08,chat,Quero o reembolso do valor cobrado indevidamente,cobranca,cobranca,2,2,reembolso,nao,,sim
+868,2026-10-16,rede_social,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+869,2026-09-23,email,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+870,2026-09-19,chat,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+871,2026-11-14,telefone,Entregaram no endereço errado e fecharam o chamado,entrega,entrega,4,3,entrega;entregaram,nao,,sim
+872,2026-10-19,chat,"O suporte encerrou meu caso sem me avisar, estou pensando em cancelar tudo",atendimento,atendimento,2,0,suporte,sim,margem_curta,sim
+873,2026-10-26,email,"Prazo de entrega era sexta e já passou uma semana É urgente, uso para trabalhar.",entrega,entrega,3,3,entrega;prazo,sim,urgente,sim
+874,2026-10-09,rede_social,"Veio um valor a mais na fatura que eu não reconheço, e o atendimento não ajudou em nada",cobranca,cobranca,2,0,fatura,sim,margem_curta,sim
+875,2026-10-02,rede_social,Cada atendente passa uma informação diferente,atendimento,atendimento,2,2,atendente,nao,,sim
+876,2026-11-07,chat,Meu pedido atrasou de novo e o rastreio não atualiza,entrega,entrega,4,4,rastreio;pedido atrasou,nao,,sim
+877,2026-09-05,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+878,2026-10-16,telefone,Veio com a tela trincada dentro da caixa,produto,produto,2,2,trincada,nao,,sim
+879,2026-10-27,chat,"Já abri três chamados e ninguém responde, estou pensando em cancelar tudo",atendimento,atendimento,2,0,chamado;chamados,sim,margem_curta,sim
+880,2026-09-27,rede_social,"Quero o reembolso do valor cobrado indevidamente, fora que a entrega atrasou bastante",cobranca,cobranca,2,0,reembolso,sim,margem_curta,sim
+881,2026-10-28,email,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+882,2026-10-14,email,Quero o reembolso do valor cobrado indevidamente Vou procurar o Procon.,cobranca,cobranca,2,2,reembolso,sim,procon,sim
+883,2026-11-10,rede_social,"Pedi o cancelamento e me jogaram para outra fila, e o produto ainda veio com defeito",cancelamento,produto,3,1,defeito;produto,sim,margem_curta,nao
+884,2026-11-20,rede_social,Já abri três chamados e ninguém responde,atendimento,atendimento,2,2,chamado;chamados,nao,,sim
+885,2026-11-18,email,O suporte encerrou meu caso sem me avisar,atendimento,atendimento,2,2,suporte,nao,,sim
+886,2026-09-07,chat,Pedi o cancelamento e me jogaram para outra fila,cancelamento,cancelamento,2,2,cancelamento,nao,,sim
+887,2026-09-22,chat,Preciso encerrar o contrato sem multa indevida,cancelamento,cancelamento,2,2,encerrar o contrato,nao,,sim
+888,2026-09-21,email,"Veio um valor a mais na fatura que eu não reconheço, estou pensando em cancelar tudo Vou procurar o Procon.",cobranca,cobranca,2,0,fatura,sim,procon,sim
+889,2026-11-20,chat,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+890,2026-10-25,rede_social,"Veio com a tela trincada dentro da caixa É urgente, uso para trabalhar.",produto,produto,2,2,trincada,sim,urgente,sim
+891,2026-11-20,chat,O desconto prometido não entrou na cobrança,cobranca,cobranca,3,3,cobranca;desconto,nao,,sim
+892,2026-09-17,email,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+893,2026-10-08,email,"Chegou um modelo diferente do que eu comprei, estou pensando em cancelar tudo Isso já virou processo.",produto,produto,2,0,modelo diferente,sim,processo,sim
+894,2026-11-23,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
+895,2026-10-30,email,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+896,2026-09-05,telefone,Cobraram duas vezes no meu cartão e ninguém estorna,cobranca,cobranca,5,5,cobraram;estorna;cartao,nao,,sim
+897,2026-10-31,chat,O pacote voltou para o centro de distribuição sem aviso,entrega,entrega,1,1,pacote,sim,margem_curta,sim
+898,2026-11-24,chat,O suporte encerrou meu caso sem me avisar Isso já virou processo.,atendimento,atendimento,2,2,suporte,sim,processo,sim
+899,2026-11-19,rede_social,"Quero o reembolso do valor cobrado indevidamente É urgente, uso para trabalhar.",cobranca,cobranca,2,2,reembolso,sim,urgente,sim
+900,2026-11-10,telefone,Paguei o boleto e mesmo assim consta em aberto,cobranca,cobranca,2,2,boleto,nao,,sim
