@@ -14,6 +14,17 @@ Dados sintéticos, sem nenhum paciente real. Simulei 3.000 agendamentos de agost
 
 A base está em `dados/atendimentos.csv` e as consultas em `sql/`.
 
+## E quem espera muito mais que a média?
+
+Média mistura quem esperou 10 minutos com quem esperou quase 2 horas, então rodei os percentis de quem foi atendido (`python/percentis_espera.py`, só biblioteca padrão; conferi os números por um segundo método antes de escrever aqui):
+
+| recorte | atendidos | média | p50 | p90 | p95 | acima de 60 min |
+|---|---|---|---|---|---|---|
+| manhã | 1.290 | 36,7 | 36 | 61 | 68 | 10,4% |
+| tarde | 1.302 | 51,6 | 51 | 74,9 | 80 | 30,3% |
+
+O que me chamou atenção não foi a média, foi a cauda: à tarde, quase 1 em cada 3 atendidos passou de uma hora esperando, o triplo da manhã. E não é uma especialidade puxando o número: o p90 fica entre 67 e 71 minutos nas cinco, bem parecido. Ou seja, o problema da tarde não é um consultório específico, é o turno inteiro deslizando. Se eu fosse acompanhar isso num painel, trocaria a "espera média" por "% acima de 60 minutos por turno": é o número que o paciente sente e o que menos se esconde atrás de um dia bom.
+
 ## Análise: o que vi, o que aprendi e como eu atacaria o problema
 
 O que vi: a espera não piora por especialidade, piora por horário. Isso aponta para acúmulo ao longo do dia: atraso da manhã empurra a tarde, e a agenda da tarde já nasce cheia. A falta de 13,6% agrava, porque vaga vazia de manhã vira encaixe à tarde.
